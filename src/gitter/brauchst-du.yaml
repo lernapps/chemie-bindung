@@ -1,0 +1,108 @@
+title:
+  de: "Das brauchst du hier"
+  en: "What you need here"
+description:
+  de: "Wiederholung: Teilchenarten und Metalle."
+  en: "Recap: kinds of particles and metals."
+recap: ["chemie/atome-ionen-und-molekuele-unterscheiden", "chemie/metalle-und-nichtmetalle"]
+recapTitles:
+  chemie/atome-ionen-und-molekuele-unterscheiden:
+    de: "Atome, Ionen und Moleküle"
+    en: "Atoms, ions and molecules"
+  chemie/metalle-und-nichtmetalle:
+    de: "Metalle und Nichtmetalle"
+    en: "Metals and non-metals"
+blocks:
+  - type: "text"
+    text:
+      de: |
+        Kannst du das schon?
+
+        - **Atome, Ionen und Moleküle:** Ich kann Atome, Ionen und Moleküle unterscheiden und an Beispielen zeigen, aus welchen Teilchen ein Stoff besteht.
+        - **Metalle und Nichtmetalle:** Ich kann Metalle, Nichtmetalle und Grenzfälle an ihren Eigenschaften und ihrem Platz im Periodensystem erkennen.
+      en: |
+        Can you do this already?
+
+        - **Atoms, ions and molecules:** I can tell atoms, ions and molecules apart and show with examples which particles a substance is made of.
+        - **Metals and non-metals:** I can recognise metals, non-metals and borderline cases by their properties and their place in the periodic table.
+  - type: "single-choice"
+    id: "teilchenarten"
+    text:
+      de: "Welches dieser Teilchen ist ein Ion?"
+      en: "Which of these particles is an ion?"
+    options:
+      - text:
+          de: "O₂"
+          en: "O₂"
+        correct: false
+        info:
+          de: "Zwei Atome hängen zusammen, aber eine Ladung trägt das Teilchen nicht."
+          en: "Two atoms are joined, but the particle carries no charge."
+      - text:
+          de: "Mg²⁺"
+          en: "Mg²⁺"
+        correct: true
+        info:
+          de: "Das Zeichen 2+ zeigt eine Ladung."
+          en: "The sign 2+ shows a charge."
+      - text:
+          de: "Ne"
+          en: "Ne"
+        correct: false
+        info:
+          de: "Ein einzelnes Atom ohne Ladungszeichen ist neutral."
+          en: "A single atom without a charge sign is neutral."
+      - text:
+          de: "NH₃"
+          en: "NH₃"
+        correct: false
+        info:
+          de: "Mehrere Atome ohne Ladungszeichen: Das ist ein neutrales Teilchen."
+          en: "Several atoms without a charge sign: this is a neutral particle."
+    explanation:
+      de: "Ein Ion erkennst du an seiner Ladung: hochgestellt steht + oder −."
+      en: "You recognise an ion by its charge: a raised + or −."
+  - type: "multiple-choice"
+    id: "metalle"
+    text:
+      de: "Welche dieser Elemente sind Metalle?"
+      en: "Which of these elements are metals?"
+    options:
+      - text:
+          de: "Calcium"
+          en: "Calcium"
+        correct: true
+        info:
+          de: "Calcium steht links im Periodensystem."
+          en: "Calcium is on the left of the periodic table."
+      - text:
+          de: "Schwefel"
+          en: "Sulfur"
+        correct: false
+        info:
+          de: "Schwefel ist spröde und leitet keinen Strom."
+          en: "Sulfur is brittle and does not conduct."
+      - text:
+          de: "Aluminium"
+          en: "Aluminium"
+        correct: true
+        info:
+          de: "Aluminium glänzt, ist verformbar und leitet."
+          en: "Aluminium is shiny, can be shaped and conducts."
+      - text:
+          de: "Chlor"
+          en: "Chlorine"
+        correct: false
+        info:
+          de: "Chlor ist ein Gas und steht rechts im Periodensystem."
+          en: "Chlorine is a gas and is on the right of the periodic table."
+      - text:
+          de: "Kalium"
+          en: "Potassium"
+        correct: true
+        info:
+          de: "Kalium steht in der ersten Spalte."
+          en: "Potassium is in the first column."
+    explanation:
+      de: "Metalle stehen links und in der Mitte, Nichtmetalle rechts oben. Wasserstoff ist eine Ausnahme."
+      en: "Metals are on the left and in the middle, non-metals at the top right. Hydrogen is an exception."

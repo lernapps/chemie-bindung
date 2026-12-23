@@ -1,0 +1,368 @@
+title:
+  de: "Ionenbindung"
+  en: "Ionic bonding"
+description:
+  de: "Was Ionen zusammenhält und welche Stoffe so gebunden sind."
+  en: "What holds ions together and which substances are bonded like this."
+competencies: ["ionenbindung"]
+blocks:
+  - type: "text"
+    text:
+      de: "Am Ende kannst du sagen, was Ionen zusammenhält, welche Stoffe so gebunden sind und wie ihre Formel entsteht. Ein **Ion** ist ein geladenes Teilchen. **Metalle** und **Nichtmetalle** kennst du schon."
+      en: "By the end you can say what holds ions together, which substances are bonded like this and how their formula comes about. An **ion** is a charged particle. You already know **metals** and **non-metals**."
+  - type: "section"
+    id: "beobachten"
+    title:
+      de: "Das beobachtest du"
+      en: "What you observe"
+    blocks:
+      - type: "text"
+        text:
+          de: "Alex ist neugierig: Zucker und Kochsalz (Natriumchlorid) sehen ähnlich aus. Was passiert, wenn man beide kräftig erhitzt? Rate bei jedem Stoff, dann tippe auf **Nächster Schritt**. Nur ansehen, nicht nachmachen: Die Flamme und das Glas sind sehr heiß."
+          en: "Alex is curious: sugar and table salt (sodium chloride) look alike. What happens if you heat both strongly? Guess for each one, then press **Next step**. Watch only, do not copy this: the flame and the glass are very hot."
+      - type: "vue-component"
+        component: "VersuchAnzeige"
+        props:
+          gefaess: "reagenzglas"
+          geraete: ["brenner"]
+          sicherheit: ["schutzbrille"]
+          texte:
+            bild:
+              de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter."
+              en: "Set-up of the experiment. The sentence below says what you see."
+            ebene:
+              de: "Stoff"
+              en: "Substance"
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: "Zurück"
+              en: "Back"
+            weiter:
+              de: "Nächster Schritt"
+              en: "Next step"
+            sicherheit:
+              schutzbrille:
+                de: "Schutzbrille tragen"
+                en: "Wear safety goggles"
+            brennerAn:
+              de: "Brenner an"
+              en: "Burner on"
+            brennerAus:
+              de: "Brenner aus"
+              en: "Burner off"
+          schritte:
+            - satz:
+                de: "Zucker im Glas. Gleich brennt die Flamme darunter. Was passiert? Rate."
+                en: "Sugar in the tube. The flame will soon burn below it. What happens? Guess."
+              inhalt:
+                feststoff: "weiss"
+              stand:
+                brenner: false
+            - satz:
+                de: "Der Zucker schmilzt schnell und wird braun."
+                en: "The sugar melts quickly and turns brown."
+              inhalt:
+                fluessig: 0.25
+                farbe: "gelb"
+                feststoff: "braun"
+              stand:
+                brenner: true
+            - satz:
+                de: "Jetzt Kochsalz in einem neuen Glas. Schmilzt es auch? Rate."
+                en: "Now table salt in a new tube. Will it melt too? Guess."
+              inhalt:
+                feststoff: "weiss"
+              stand:
+                brenner: false
+            - satz:
+                de: "Das Salz bleibt fest und weiß, auch nach längerem Erhitzen."
+                en: "The salt stays solid and white, even after longer heating."
+              inhalt:
+                feststoff: "weiss"
+              stand:
+                brenner: true
+        nojs:
+          de: "Versuch: Erhitzter Zucker schmilzt schnell und wird braun. Kochsalz bleibt in derselben Flamme fest."
+          en: "Experiment: heated sugar quickly melts and turns brown. Table salt stays solid in the same flame."
+      - type: "text"
+        text:
+          de: "**Stoff:** Kochsalz schmilzt erst bei 801 °C (Schmelztemperatur). Seine Teilchen halten also sehr fest zusammen. Womit?"
+          en: "**Substance:** table salt melts only at 801 °C (melting temperature). So its particles hold together very tightly. How?"
+  - type: "section"
+    id: "erklaeren"
+    title:
+      de: "So erklärst du es"
+      en: "How to explain it"
+    blocks:
+      - type: "definition"
+        term:
+          de: "Ionenbindung"
+          en: "Ionic bonding"
+        explanation:
+          de: "Der Zusammenhalt durch die Anziehung zwischen positiven und negativen Ionen. Sie wirkt nach allen Seiten."
+          en: "Holding together through the attraction between positive and negative ions. It acts in all directions."
+      - type: "text"
+        text:
+          de: |
+            Kochsalz besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Alex stellt sich vor, so klein zu werden, dass vier Ionen wie Murmeln vor der Nase liegen. Dafür gibt es den Bindungsbaukasten.
+
+            **Das siehst du:** oben ein Na⁺ und ein Cl⁻, unten zwei Na⁺. **Das bedienst du:** *Loslassen* gibt die Ionen frei, *Zurücksetzen* stellt den Anfang wieder her. Rate vorher: Welches Paar kommt zusammen?
+          en: |
+            Table salt is made of sodium ions Na⁺ and chloride ions Cl⁻. Alex imagines being so small that four ions lie there like marbles. That is what the bonding kit is for.
+
+            **What you see:** one Na⁺ and one Cl⁻ above, two Na⁺ below. **What you use:** *Let go* sets the ions free, *Reset* brings back the start. Guess first: which pair comes together?
+      - type: "vue-component"
+        component: "IonengitterAnzeige"
+        props:
+          ansicht: "anziehung"
+          marke:
+            de: "Teilchen"
+            en: "Particles"
+          bild:
+            de: "Vier Ionen: oben Na⁺ und Cl⁻, unten zwei Na⁺."
+            en: "Four ions: Na⁺ and Cl⁻ above, two Na⁺ below."
+          saetze:
+            - de: "Oben zwei verschiedene Ladungen, unten zwei gleiche. Was passiert?"
+              en: "Two different charges above, two equal ones below. What happens?"
+            - de: "Verschiedene Ladungen ziehen sich an. Gleiche Ladungen stoßen sich ab."
+              en: "Opposite charges attract. Equal charges repel."
+          knoepfe:
+            - de: "Loslassen"
+              en: "Let go"
+          zurueck:
+            de: "Zurücksetzen"
+            en: "Reset"
+        nojs:
+          de: "Bild: Na⁺ und Cl⁻ ziehen sich an. Zwei Na⁺ stoßen sich ab."
+          en: "Picture: Na⁺ and Cl⁻ attract. Two Na⁺ repel."
+      - type: "text"
+        text:
+          de: |
+            Ein Ion zieht nicht nur **einen** Partner an. Die Anziehung wirkt nach allen Seiten, auf jedes Ion mit der anderen Ladung in der Nähe. Deshalb lagern sich sehr viele Ionen zusammen.
+
+            Stoffe aus solchen Ionen heißen **Salze**. Meist entstehen sie aus einem Metall und einem Nichtmetall: Die Metall-Ionen sind positiv, die Nichtmetall-Ionen negativ.
+
+            Ein Salz ist insgesamt ungeladen. Die **Verhältnisformel** nennt das kleinste Zahlenverhältnis, bei dem sich die Ladungen aufheben. Magnesiumchlorid: Ein Mg²⁺ braucht zwei Cl⁻, also **MgCl₂**. Kochsalz: **NaCl**.
+          en: |
+            An ion does not attract just **one** partner. The attraction acts in all directions, on every nearby ion of the other charge. That is why very many ions gather together.
+
+            Substances made of such ions are called **salts**. Mostly they form from a metal and a non-metal: the metal ions are positive, the non-metal ions negative.
+
+            A salt as a whole has no charge. The **ratio formula** gives the smallest whole-number ratio in which the charges cancel. Magnesium chloride: one Mg²⁺ needs two Cl⁻, so **MgCl₂**. Table salt: **NaCl**.
+      - type: "note"
+        title:
+          de: "Merke"
+          en: "Remember"
+        blocks:
+          - type: "text"
+            text:
+              de: "Ionenbindung: Plus und Minus ziehen sich nach allen Seiten an, weil die Ladung eines Ions in jede Richtung wirkt. Darum bildet ein Salz kein einzelnes Paar, und seine Formel nennt nur ein Verhältnis."
+              en: "Ionic bonding: plus and minus attract in all directions, because the charge of an ion acts in every direction. So a salt does not form a single pair, and its formula only gives a ratio."
+  - type: "section"
+    id: "uebung"
+    title:
+      de: "Übung"
+      en: "Practice"
+    blocks:
+      - type: "multiple-choice"
+        id: "salze-erkennen"
+        text:
+          de: "Welche dieser Stoffe sind Salze, also durch Ionenbindung zusammengehalten?"
+          en: "Which of these substances are salts, that is held together by ionic bonding?"
+        options:
+          - text:
+              de: "Kaliumiodid (aus Kalium und Iod)"
+              en: "Potassium iodide (from potassium and iodine)"
+            correct: true
+            info:
+              de: "Kalium ist ein Metall, Iod ein Nichtmetall."
+              en: "Potassium is a metal, iodine a non-metal."
+          - text:
+              de: "Kohlenstoffdioxid (aus Kohlenstoff und Sauerstoff)"
+              en: "Carbon dioxide (from carbon and oxygen)"
+            correct: false
+            info:
+              de: "Prüfe: Ist hier ein Metall beteiligt?"
+              en: "Check: is a metal involved here?"
+          - text:
+              de: "Calciumoxid (aus Calcium und Sauerstoff)"
+              en: "Calcium oxide (from calcium and oxygen)"
+            correct: true
+            info:
+              de: "Ein Metall und ein Nichtmetall."
+              en: "A metal and a non-metal."
+          - text:
+              de: "Bronze (aus Kupfer und Zinn)"
+              en: "Bronze (from copper and tin)"
+            correct: false
+            info:
+              de: "Zwei Metalle. Keines davon bildet hier negative Ionen."
+              en: "Two metals. Neither forms negative ions here."
+          - text:
+              de: "Wasser (aus Wasserstoff und Sauerstoff)"
+              en: "Water (from hydrogen and oxygen)"
+            correct: false
+            info:
+              de: "Wasserstoff und Sauerstoff sind beide Nichtmetalle."
+              en: "Hydrogen and oxygen are both non-metals."
+          - text:
+              de: "Magnesiumfluorid (aus Magnesium und Fluor)"
+              en: "Magnesium fluoride (from magnesium and fluorine)"
+            correct: true
+            info:
+              de: "Magnesium ist ein Metall, Fluor ein Nichtmetall."
+              en: "Magnesium is a metal, fluorine a non-metal."
+        explanation:
+          de: "Sieh dir die Elemente an: Metall und Nichtmetall zusammen geben meist ein Salz."
+          en: "Look at the elements: a metal together with a non-metal usually gives a salt."
+      - type: "multiple-choice"
+        id: "formel-ausgleich"
+        text:
+          de: "Ionen: K⁺, Na⁺, Mg²⁺, Ca²⁺, Al³⁺, F⁻, Cl⁻, O²⁻. Bei welchen Formeln heben sich die Ladungen auf?"
+          en: "Ions: K⁺, Na⁺, Mg²⁺, Ca²⁺, Al³⁺, F⁻, Cl⁻, O²⁻. In which formulas do the charges cancel?"
+        options:
+          - text:
+              de: "K₂O"
+              en: "K₂O"
+            correct: true
+            info:
+              de: "Zählst du Plus und Minus, kommt null heraus."
+              en: "Count plus and minus: the sum is zero."
+          - text:
+              de: "CaCl"
+              en: "CaCl"
+            correct: false
+            info:
+              de: "Vergleiche die Ladung von Ca²⁺ mit der von Cl⁻."
+              en: "Compare the charge of Ca²⁺ with that of Cl⁻."
+          - text:
+              de: "AlF₃"
+              en: "AlF₃"
+            correct: true
+            info:
+              de: "Drei einfache Minus gleichen drei Plus aus."
+              en: "Three single minus charges balance three plus charges."
+          - text:
+              de: "Al₃O₂"
+              en: "Al₃O₂"
+            correct: false
+            info:
+              de: "Rechne die Ladungen beider Sorten einzeln zusammen und vergleiche."
+              en: "Add up the charges of each kind separately and compare."
+          - text:
+              de: "MgO"
+              en: "MgO"
+            correct: true
+            info:
+              de: "Beide Ionen sind zweifach geladen."
+              en: "Both ions carry a double charge."
+          - text:
+              de: "Na₂Cl"
+              en: "Na₂Cl"
+            correct: false
+            info:
+              de: "Zähle die positiven und die negativen Ladungen."
+              en: "Count the positive and the negative charges."
+        explanation:
+          de: "Anzahl mal Ladung muss für beide Ionensorten gleich sein."
+          en: "Number times charge must be the same for both kinds of ions."
+      - type: "number"
+        id: "aluminiumoxid-zahl"
+        text:
+          de: "Ein Kristall aus Aluminiumoxid (Al³⁺ und O²⁻) enthält 30 Al³⁺. Wie viele O²⁻ enthält er?"
+          en: "A crystal of aluminium oxide (Al³⁺ and O²⁻) contains 30 Al³⁺. How many O²⁻ does it contain?"
+        answer: 45
+        tolerance: 0
+        mistakes:
+          - answer: 30
+            message:
+              de: "Die Ladungen sind verschieden groß. Ein Verhältnis 1 : 1 gleicht sie nicht aus."
+              en: "The charges differ in size. A ratio of 1 : 1 does not balance them."
+          - answer: 20
+            message:
+              de: "Du hast das Verhältnis vertauscht. Welches Ion trägt mehr Ladung, und wovon braucht man deshalb weniger?"
+              en: "You swapped the ratio. Which ion carries more charge, so which kind is needed less often?"
+          - answer: 90
+            message:
+              de: "90 sind die positiven Ladungen. Wie viele O²⁻ tragen zusammen so viel Minus?"
+              en: "90 is the number of positive charges. How many O²⁻ together carry that much minus?"
+          - answer: 60
+            message:
+              de: "Du hast mit 2 malgenommen. Rechne zuerst alle positiven Ladungen aus, dann teile durch die Ladung von O²⁻."
+              en: "You multiplied by 2. First work out all positive charges, then divide by the charge of O²⁻."
+        hint:
+          de: "Rechne zuerst alle positiven Ladungen zusammen."
+          en: "First add up all positive charges."
+        explanation:
+          de: "Die Summe aller Plus muss so groß sein wie die Summe aller Minus."
+          en: "All the plus charges together must equal all the minus charges together."
+      - type: "single-choice"
+        id: "ein-oder-viele"
+        text:
+          de: "In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?"
+          en: "In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?"
+        options:
+          - text:
+              de: "Zum linken: Es entstand zusammen mit ihm."
+              en: "To the left one: it was formed together with it."
+            correct: false
+            info:
+              de: "Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?"
+              en: "An ion does not remember whom it was formed with. What counts for attraction?"
+          - text:
+              de: "Zu keinem allein: Beide ziehen es gleich stark an."
+              en: "To neither alone: both attract it equally."
+            correct: true
+            info:
+              de: "Gleiche Ladung, gleicher Abstand, gleiche Anziehung."
+              en: "Same charge, same distance, same attraction."
+          - text:
+              de: "Zu dem, mit dem es ein NaCl-Molekül bildet."
+              en: "To the one with which it forms an NaCl molecule."
+            correct: false
+            info:
+              de: "NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht."
+              en: "NaCl only gives a ratio. There are no molecules in salt."
+          - text:
+              de: "Es pendelt: erst zum einen, dann zum anderen."
+              en: "It swings: first to one, then to the other."
+            correct: false
+            info:
+              de: "Die Anziehung wirkt von beiden Seiten zur selben Zeit."
+              en: "The attraction acts from both sides at the same time."
+        explanation:
+          de: "Die Anziehung wirkt nach allen Seiten."
+          en: "The attraction acts in all directions."
+        links:
+          - title:
+              de: "Ionenbindung (Serlo)"
+              en: "Ionic bonding (Serlo, German)"
+            url: "https://de.serlo.org/chemie/157270/ionenbindung"
+      - type: "number"
+        id: "calciumfluorid-zahl"
+        text:
+          de: "Calciumfluorid besteht aus Ca²⁺ und F⁻. Eine Probe enthält 50 F⁻. Wie viele Ca²⁺ enthält sie?"
+          en: "Calcium fluoride is made of Ca²⁺ and F⁻. A sample contains 50 F⁻. How many Ca²⁺ does it contain?"
+        answer: 25
+        tolerance: 0
+        mistakes:
+          - answer: 50
+            message:
+              de: "Ein Ca²⁺ trägt zwei Plus, ein F⁻ nur ein Minus. Wie viele F⁻ gleicht eines aus?"
+              en: "One Ca²⁺ carries two plus charges, one F⁻ only one minus. How many F⁻ does one balance?"
+          - answer: 100
+            message:
+              de: "Du hast verdoppelt. Von welchem Ion braucht man weniger?"
+              en: "You doubled. Which ion is needed less often?"
+        hint:
+          de: "Wie viele F⁻ braucht ein einziges Ca²⁺?"
+          en: "How many F⁻ does a single Ca²⁺ need?"
+        explanation:
+          de: "Die Ladungen müssen sich aufheben."
+          en: "The charges have to cancel."
+  - type: "text"
+    text:
+      de: "Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Schlag zerspringt, zeigt das Ionengitter."
+      en: "Many ions arrange themselves regularly. The ionic lattice shows what that looks like and why salt shatters when struck."
