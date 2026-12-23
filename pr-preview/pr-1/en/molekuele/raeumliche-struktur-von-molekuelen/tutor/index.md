@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Molecular geometry”
 
-Why water is bent and methane is a tetrahedron.
+What shape small molecules such as water and methane have, and why.
 
 By the end you can say what shape a small **molecule** has (a particle of atoms firmly joined together). You
 need the **Lewis structure**: each line is a pair of electrons. A pair that does not join atoms is a **lone

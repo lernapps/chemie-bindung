@@ -39,7 +39,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Ionic lattice”
 
-Why salt shatters and conducts electricity only when dissolved or melted.
+Why salt shatters and when it conducts electricity.
 
 By the end you can explain why salt is brittle and when it conducts electricity. You need **ions**, which are
 charged particles. Table salt (sodium chloride) is made of sodium ions Na⁺ and chloride ions Cl⁻.
@@ -129,15 +129,15 @@ A copper wire bends without breaking. Metals are also built regularly. What is d
 
 ### Exercise bruch-kette
 
-- Task: Alex hits a salt crystal. Which chain explains why it shatters?
+- Task: The pieces of a broken salt crystal have flat faces. Which chain explains that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The blow makes the ions lose their charge → nothing holds them any more → the crystal falls apart. – A blow takes no charge from the ions. Think about what changes when they only change places.
-  - ✗ The ions attract each other only weakly → the blow pulls them apart → the crystal falls apart. – The attraction is strong, as the high melting temperature shows.
-  - ✓ A layer slides → equal charges face each other → they repel → the crystal splits. – Only the shift brings equal charges together.
-  - ✗ Salt consists of NaCl molecules → the blow breaks each molecule → the crystal falls apart. – In the lattice no Cl⁻ belongs to just one Na⁺. There are no molecules.
-- Solution: A layer slides → equal charges face each other → they repel → the crystal splits.
-- Explanation: The shift brings different neighbours together.
+  - ✗ NaCl molecules are flat → they lie on each other like sheets → the blow parts sheet from sheet. – There are no molecules in salt. What is the lattice made of?
+  - ✗ The hammer is flat → it melts the spot it hits → the spot sets again as a flat face. – A blow does not melt salt. The faces also run right through the crystal.
+  - ✓ A whole layer slides → equal charges meet all along the border → the parts separate along a plane. – The repulsion acts everywhere in the same plane.
+  - ✗ Single ions jump out → they lose their charge → a flat face is left behind. – A blow takes no charge away. What happens to whole layers?
+- Solution: A whole layer slides → equal charges meet all along the border → the parts separate along a plane.
+- Explanation: The regular layers of the lattice set where the crystal splits.
 - Link: [../?via=tutor#bruch-kette](../?via=tutor#bruch-kette)
 
 ### Exercise kaliumchlorid-leitet

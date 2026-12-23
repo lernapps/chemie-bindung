@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Ionengitter“
 
-Warum Salz zerspringt und erst gelöst oder geschmolzen Strom leitet.
+Warum Salz zerspringt und wann es Strom leitet.
 
 Am Ende kannst du erklären, warum Salz spröde ist und wann es Strom leitet. Dafür brauchst du **Ionen**, also
 geladene Teilchen. Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻.
@@ -131,15 +131,15 @@ Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmä�
 
 ### Aufgabe bruch-kette
 
-- Aufgabe: Alex schlägt auf einen Salzkristall. Welche Kette erklärt, warum er zerspringt?
+- Aufgabe: Die Bruchstücke eines Salzkristalls haben glatte Flächen. Welche Kette erklärt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Ionen verlieren beim Schlag ihre Ladung → nichts hält sie mehr → der Kristall zerfällt. – Ein Schlag nimmt keine Ladung weg. Was ändert sich, wenn Ionen den Platz wechseln?
-  - ✗ Die Ionen ziehen sich nur schwach an → der Schlag reißt sie auseinander → der Kristall zerfällt. – Die Anziehung ist stark, das zeigt die hohe Schmelztemperatur.
-  - ✓ Eine Schicht rutscht → gleiche Ladungen liegen sich gegenüber → sie stoßen sich ab → der Kristall spaltet. – Erst das Verschieben bringt gleiche Ladungen zusammen.
-  - ✗ Salz besteht aus NaCl-Molekülen → der Schlag zerbricht jedes Molekül → der Kristall zerfällt. – Im Gitter gehört kein Cl⁻ nur zu einem Na⁺. Es gibt keine Moleküle.
-- Lösung: Eine Schicht rutscht → gleiche Ladungen liegen sich gegenüber → sie stoßen sich ab → der Kristall spaltet.
-- Erklärung: Durch das Verschieben kommen andere Nachbarn zusammen.
+  - ✗ NaCl-Moleküle sind flach → sie liegen wie Blätter übereinander → der Schlag trennt Blatt von Blatt. – Im Salz gibt es keine Moleküle. Woraus besteht das Gitter?
+  - ✗ Der Hammer ist flach → er schmilzt die getroffene Stelle → sie erstarrt wieder als glatte Fläche. – Ein Schlag schmilzt Kochsalz nicht. Die Flächen entstehen auch quer durch den Kristall.
+  - ✓ Eine ganze Schicht rutscht → entlang der Grenze treffen gleiche Ladungen aufeinander → die Teile trennen sich in einer Ebene. – Die Abstoßung wirkt überall in derselben Ebene.
+  - ✗ Einzelne Ionen springen heraus → sie verlieren ihre Ladung → zurück bleibt eine ebene Fläche. – Ein Schlag nimmt keine Ladung weg. Was passiert mit ganzen Schichten?
+- Lösung: Eine ganze Schicht rutscht → entlang der Grenze treffen gleiche Ladungen aufeinander → die Teile trennen sich in einer Ebene.
+- Erklärung: Die regelmäßigen Schichten des Gitters geben die Bruchfläche vor.
 - Link: [../?via=tutor#bruch-kette](../?via=tutor#bruch-kette)
 
 ### Aufgabe kaliumchlorid-leitet

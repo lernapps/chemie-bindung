@@ -75,8 +75,7 @@ strong. Van der Waals forces grow with size.
 
 A water molecule can form up to four hydrogen bonds, because it has two H atoms and two lone pairs.
 
-All are much weaker than the bond **inside** a molecule. When water boils, molecules part from each other.
-The bonds inside stay: steam consists of water molecules.
+All are much weaker than a covalent bond **inside** a molecule.
 
 **Remember: Remember**
 
@@ -92,6 +91,8 @@ is needed to part them.
 - Exercise `kraft-zuordnen` (below)
 
 - Exercise `schwefelwasserstoff-kette` (below)
+
+- Exercise `gleiche-formel` (below)
 
 **Why is water a liquid?** At room temperature the collisions are not enough to break all hydrogen bonds between
 the molecules. The molecules stay close and slide past one another.
@@ -143,3 +144,16 @@ the molecules. The molecules stay close and slide past one another.
 - Solution: S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature.
 - Explanation: Compare the partial charges first, then the kind of attraction.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
+
+### Exercise gleiche-formel
+
+- Task: Ethanol (CH₃–CH₂–O–H) and dimethyl ether (CH₃–O–CH₃) both have the formula C₂H₆O. Ethanol boils at 78 °C, dimethyl ether already at −25 °C. Which explanation is correct?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Only the ether has no lone pairs on O. So its molecules hardly attract each other. – Draw the Lewis structure: how many bonds and lone pairs does O have in each?
+  - ✓ Only ethanol has an H on the O. So its molecules form hydrogen bonds with each other. – A bridge needs an H on O, N or F and a lone pair.
+  - ✗ Ethanol has the heavier molecules. So much stronger Van der Waals forces act in it. – Compare the formulas: do the molecules differ in mass?
+  - ✗ In ethanol the bonds inside the molecule are stronger. So boiling it needs more heat. – What comes apart on boiling: atoms or whole molecules?
+- Solution: Only ethanol has an H on the O. So its molecules form hydrogen bonds with each other.
+- Explanation: Same atoms, joined differently: where the H sits decides the forces between the molecules.
+- Link: [../?via=tutor#gleiche-formel](../?via=tutor#gleiche-formel)

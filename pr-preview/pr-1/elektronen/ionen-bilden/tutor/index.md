@@ -46,7 +46,7 @@ Am Ende kannst du erklären, wie aus Atomen **Ionen** (geladene Teilchen) entste
 
 ### Das beobachtest du
 
-Alex darf zuschauen: Die Lehrkraft zeigt im Abzug, wie Natrium in Chlor verbrennt. Chlor einzuatmen ist
+Alex darf zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
 lebensgefährlich. Natrium ätzt und entzündet sich mit Wasser. Das macht nur eine Fachkraft, nie du selbst. Auf
 der Chlorflasche steht auch das Totenkopf-Zeichen für Lebensgefahr; in der Anzeige unten fehlt es.
 
@@ -127,13 +127,13 @@ Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-At
 
 ### Aufgabe natrium-ion
 
-- Aufgabe: Welche Aussagen über ein Na⁺-Ion im Salz stimmen?
+- Aufgabe: Ein Magnesium-Atom hat 12 Protonen und zwei Außenelektronen. Welche Aussagen über das Mg²⁺-Ion stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es reagiert mit Wasser so heftig wie das Metall Natrium. – Teilchen mit anderer Elektronenzahl verhalten sich anders. Was isst du mit dem Frühstücksei?
-  - ✓ Es hat 11 Protonen. – Der Kern hat sich nicht geändert.
-  - ✗ Es hat 12 Protonen und ist deshalb positiv. – Beim Reagieren ändert sich nur die Elektronenhülle.
+  - ✗ Es reagiert genauso wie das Metall Magnesium. – Teilchen mit anderer Elektronenzahl verhalten sich anders.
+  - ✓ Es hat 10 Elektronen. – Zwei von zwölf sind abgegeben.
+  - ✗ Es hat 10 Protonen. – Beim Reagieren ändert sich nur die Elektronenhülle.
   - ✓ Seine äußerste Schale hat acht Elektronen. – Die alte äußerste Schale ist leer, darunter liegt eine volle.
-- Lösung: Es hat 11 Protonen.; Seine äußerste Schale hat acht Elektronen.
+- Lösung: Es hat 10 Elektronen.; Seine äußerste Schale hat acht Elektronen.
 - Erklärung: Ion und Atom haben denselben Kern, aber verschiedene Elektronenzahlen.
 - Link: [../?via=tutor#natrium-ion](../?via=tutor#natrium-ion)

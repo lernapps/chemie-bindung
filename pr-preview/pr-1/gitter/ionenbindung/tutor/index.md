@@ -53,8 +53,6 @@ Interaktiv: Versuch: Erhitzter Zucker schmilzt schnell und wird braun. Kochsalz 
 
 ### So erklärst du es
 
-- **Ionenbindung**: Der Zusammenhalt durch die Anziehung zwischen positiven und negativen Ionen. Sie wirkt nach allen Seiten.
-
 Kochsalz besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Alex stellt sich vor, so klein zu werden, dass vier Ionen wie Murmeln vor der Nase liegen. Dafür gibt es den Bindungsbaukasten.
 
 **Das siehst du:** oben ein Na⁺ und ein Cl⁻, unten zwei Na⁺. **Das bedienst du:** *Loslassen* gibt die Ionen frei, *Zurücksetzen* stellt den Anfang wieder her. Rate vorher: Welches Paar kommt zusammen?
@@ -66,6 +64,8 @@ Ein Ion zieht nicht nur **einen** Partner an. Die Anziehung wirkt nach allen Sei
 Stoffe aus solchen Ionen heißen **Salze**. Meist entstehen sie aus einem Metall und einem Nichtmetall: Die Metall-Ionen sind positiv, die Nichtmetall-Ionen negativ.
 
 Ein Salz ist insgesamt ungeladen. Die **Verhältnisformel** nennt das kleinste Zahlenverhältnis, bei dem sich die Ladungen aufheben. Magnesiumchlorid: Ein Mg²⁺ braucht zwei Cl⁻, also **MgCl₂**. Kochsalz: **NaCl**.
+
+- **Ionenbindung**: Der Zusammenhalt durch die Anziehung zwischen positiven und negativen Ionen. Sie wirkt nach allen Seiten.
 
 **Merke: Merke**
 
@@ -102,15 +102,15 @@ Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Sc
 
 ### Aufgabe ein-oder-viele
 
-- Aufgabe: In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?
+- Aufgabe: Jemand behauptet: „Im Salz hält jedes Na⁺ nur sein eigenes Cl⁻ fest. Zwischen diesen Paaren zieht fast nichts.“ Welche Beobachtung spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zum linken: Es entstand zusammen mit ihm. – Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?
-  - ✓ Zu keinem allein: Beide ziehen es gleich stark an. – Gleiche Ladung, gleicher Abstand, gleiche Anziehung.
-  - ✗ Zu dem, mit dem es ein NaCl-Molekül bildet. – NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht.
-  - ✗ Es pendelt: erst zum einen, dann zum anderen. – Die Anziehung wirkt von beiden Seiten zur selben Zeit.
-- Lösung: Zu keinem allein: Beide ziehen es gleich stark an.
-- Erklärung: Die Anziehung wirkt nach allen Seiten.
+  - ✗ Kochsalz sieht weiß aus, ähnlich wie Zucker. – Farbe zeigt keinen Zusammenhalt.
+  - ✓ Kochsalz schmilzt erst bei 801 °C. – Lose Paare ließen sich leicht trennen.
+  - ✗ Kochsalz löst sich gut in Wasser. – Auch Zucker löst sich.
+  - ✗ Kochsalz hat die Formel NaCl. – Die Formel nennt nur ein Verhältnis.
+- Lösung: Kochsalz schmilzt erst bei 801 °C.
+- Erklärung: Der ganze Kristall hält fest zusammen.
 - Link: [../?via=tutor#ein-oder-viele](../?via=tutor#ein-oder-viele)
 
 ### Aufgabe formel-ausgleich

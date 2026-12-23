@@ -75,22 +75,26 @@ just a small end that has O atoms. The chain is almost non-polar: the water pref
 
 **Remember: Remember**
 
-When substances made of molecules melt, mainly the molecules come apart, not the atoms inside a molecule.
-That is why little heat is often enough.
+Always ask about the particles first, because they decide how strongly the substance holds together and
+whether charges can move. The property follows from that.
 
 ### Practice
 
 - Exercise `schmelz-kette` (below)
 
-- Exercise `vorhersage-x` (below)
-
-Now Alex tests substance X in the lab. Compare each finding with your prediction.
+Substance X is unknown. You only know: it is a lattice of K⁺ and Cl⁻ ions. Write four guesses on paper: what
+happens when it is hit, at the lamp (dry), over the burner and in water? Then Alex tests X in the lab.
+Compare each finding with your guess.
 
 Interactive: Experiment: X shatters when hit, does not conduct when dry, stays solid over the burner, dissolves in water and then conducts.
+
+- Exercise `vorhersage-x` (below)
 
 - Exercise `loeslich-vorhersagen` (below)
 
 - Exercise `bau-profil` (below)
+
+- Exercise `pulver-plan` (below)
 
 Now you can answer the three opening questions: salt is brittle because shifted ions repel each other. Metal can
 be shaped because the sea of electrons still holds shifted atomic cores together. Water is liquid at room
@@ -110,15 +114,15 @@ temperature because hydrogen bonds hold the molecules together without fixing th
 
 ### Exercise vorhersage-x
 
-- Task: Substance X is unknown. You only know: it is a lattice of K⁺ and Cl⁻ ions. Predict what is true. Then you test it in the lab.
+- Task: Substance Y has not been tested. It is a lattice of Na⁺ and I⁻ ions. What do you predict for Y?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ It shatters when hit. – Shifted layers bring equal charges together.
   - ✗ It conducts even as a dry solid. – Think about whether the ions can move in the lattice.
-  - ✓ Over the burner it stays solid for a long time. – Ions attract each other strongly.
-  - ✓ Dissolved in water it conducts electricity. – Once dissolved the ions can move.
-  - ✗ It is a metal because potassium is a metal. – In the lattice potassium is an ion K⁺, not a metal.
-- Solution: It shatters when hit.; Over the burner it stays solid for a long time.; Dissolved in water it conducts electricity.
+  - ✓ When molten it conducts electricity. – In the melt the ions can move.
+  - ✗ It melts even in warm water. – Compare how strongly ions and how strongly molecules attract each other.
+  - ✗ It is a metal because sodium is a metal. – In the lattice sodium is an ion Na⁺, not a metal.
+- Solution: It shatters when hit.; When molten it conducts electricity.
 - Explanation: From the structure (ionic lattice) follow brittleness, a high melting temperature and conduction only with mobile ions.
 - Link: [../?via=tutor#vorhersage-x](../?via=tutor#vorhersage-x)
 
@@ -143,3 +147,16 @@ temperature because hydrogen bonds hold the molecules together without fixing th
 - Explanation: Dissolving does not mean conducting: that needs ions. Not every salt dissolves well. What conducts as a solid has free electrons, and such a metal does not shatter.
 - The app's hint: Ask for each substance: which particles are they, how strongly do they hold, what can move, and can water get hold?
 - Link: [../?via=tutor#bau-profil](../?via=tutor#bau-profil)
+
+### Exercise pulver-plan
+
+- Task: Three white powders without labels: table salt, sugar and magnesium oxide. Which plan identifies all three for sure?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ First heat each strongly, then test each one dry at the lamp. – Does any of them conduct when dry?
+  - ✓ First put each into water, then test each mixture at the lamp. – Two findings separate three substances.
+  - ✗ First hit each with a hammer, then heat each strongly. – What shatters, and what stays solid?
+  - ✗ First test each dry at the lamp, then put each into water and just look. – Which two disappear in water?
+- Solution: First put each into water, then test each mixture at the lamp.
+- Explanation: Solubility and conductivity give three different findings.
+- Link: [../?via=tutor#pulver-plan](../?via=tutor#pulver-plan)

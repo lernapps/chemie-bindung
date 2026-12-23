@@ -75,22 +75,26 @@ einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Das Wasser bleibt l
 
 **Merke: Merke**
 
-Schmelzen Molekülstoffe, lösen sich vor allem die Moleküle voneinander, nicht die Atome im Molekül.
-Darum reicht dafür oft wenig Wärme.
+Frage immer zuerst nach den Teilchen, weil davon abhängt, wie stark sie zusammenhalten und ob Ladungen
+wandern können. Erst dann folgt die Eigenschaft.
 
 ### Übung
 
 - Aufgabe `schmelz-kette` (unten)
 
-- Aufgabe `vorhersage-x` (unten)
-
-Jetzt prüft Alex Stoff X im Labor. Vergleiche jeden Befund mit deiner Vorhersage.
+Stoff X ist unbekannt. Du weißt nur: Er ist ein Gitter aus K⁺- und Cl⁻-Ionen. Schreibe auf Papier vier
+Vermutungen auf: Was passiert beim Schlag, an der Lampe (trocken), über dem Brenner und in Wasser? Dann
+prüft Alex X im Labor. Vergleiche jeden Befund mit deiner Vermutung.
 
 Interaktiv: Versuch: X zerspringt beim Schlag, leitet trocken nicht, bleibt über dem Brenner fest, löst sich in Wasser und leitet dann.
+
+- Aufgabe `vorhersage-x` (unten)
 
 - Aufgabe `loeslich-vorhersagen` (unten)
 
 - Aufgabe `bau-profil` (unten)
+
+- Aufgabe `pulver-plan` (unten)
 
 Jetzt kannst du die drei Anfangsfragen beantworten: Salz ist spröde, weil verschobene Ionen sich abstoßen. Metall
 ist verformbar, weil das Elektronengas auch verschobene Atomrümpfe zusammenhält. Wasser ist bei Raumtemperatur
@@ -110,15 +114,15 @@ flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest a
 
 ### Aufgabe vorhersage-x
 
-- Aufgabe: Stoff X ist unbekannt. Du weißt nur: Er ist ein Gitter aus K⁺- und Cl⁻-Ionen. Sage voraus, was stimmt. Danach prüfst du es im Labor.
+- Aufgabe: Stoff Y wurde nicht getestet. Er ist ein Gitter aus Na⁺- und I⁻-Ionen. Was sagst du für Y voraus?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er zerspringt bei einem Schlag. – Verschobene Schichten bringen gleiche Ladungen zusammen.
   - ✗ Er leitet schon als trockener Feststoff. – Überlege, ob die Ionen im Gitter wandern können.
-  - ✓ Über dem Brenner bleibt er lange fest. – Ionen ziehen sich stark an.
-  - ✓ In Wasser gelöst leitet er Strom. – Gelöst sind die Ionen beweglich.
-  - ✗ Er ist ein Metall, weil Kalium ein Metall ist. – Im Gitter liegt Kalium als Ion K⁺ vor, nicht als Metall.
-- Lösung: Er zerspringt bei einem Schlag.; Über dem Brenner bleibt er lange fest.; In Wasser gelöst leitet er Strom.
+  - ✓ Geschmolzen leitet er Strom. – In der Schmelze sind die Ionen beweglich.
+  - ✗ Er schmilzt schon in warmem Wasser. – Vergleiche, wie stark sich Ionen und wie stark sich Moleküle anziehen.
+  - ✗ Er ist ein Metall, weil Natrium ein Metall ist. – Im Gitter liegt Natrium als Ion Na⁺ vor, nicht als Metall.
+- Lösung: Er zerspringt bei einem Schlag.; Geschmolzen leitet er Strom.
 - Erklärung: Aus dem Bau (Ionengitter) folgen Sprödigkeit, hohe Schmelztemperatur und Leitfähigkeit nur mit beweglichen Ionen.
 - Link: [../?via=tutor#vorhersage-x](../?via=tutor#vorhersage-x)
 
@@ -143,3 +147,16 @@ flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest a
 - Erklärung: Was sich löst, leitet noch nicht: Dafür braucht es Ionen. Nicht jedes Salz löst sich gut. Was fest leitet, hat freie Elektronen, und ein solches Metall zerspringt nicht.
 - Tipp der App: Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und kann Wasser anpacken?
 - Link: [../?via=tutor#bau-profil](../?via=tutor#bau-profil)
+
+### Aufgabe pulver-plan
+
+- Aufgabe: Drei weiße Pulver ohne Etikett: Kochsalz, Zucker und Magnesiumoxid. Welcher Plan ordnet alle drei sicher zu?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Erst jedes stark erhitzen, dann jedes trocken an der Lampe prüfen. – Leitet einer davon trocken?
+  - ✓ Erst jedes in Wasser geben, dann jede Mischung an der Lampe prüfen. – Zwei Befunde trennen drei Stoffe.
+  - ✗ Erst auf jedes mit dem Hammer schlagen, dann jedes stark erhitzen. – Was zerspringt, und was bleibt fest?
+  - ✗ Erst jedes trocken an der Lampe prüfen, dann jedes in Wasser geben und nur hinschauen. – Was verschwindet beides im Wasser?
+- Lösung: Erst jedes in Wasser geben, dann jede Mischung an der Lampe prüfen.
+- Erklärung: Löslichkeit und Leitfähigkeit ergeben drei verschiedene Befunde.
+- Link: [../?via=tutor#pulver-plan](../?via=tutor#pulver-plan)

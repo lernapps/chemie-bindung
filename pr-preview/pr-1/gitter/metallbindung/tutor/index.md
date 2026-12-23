@@ -39,9 +39,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Metallbindung“
 
-Warum Metalle Strom leiten und sich verformen lassen.
+Was Metalle zusammenhält und was sie von Salz unterscheidet.
 
-Am Ende kannst du erklären, warum Metalle Strom leiten und sich verformen lassen, obwohl Salz zerspringt. Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen in der äußersten Schale eines Atoms.
+Am Ende kannst du erklären, wie sich Metalle bei Strom und Hammerschlag verhalten und warum. Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen in der äußersten Schale eines Atoms.
 
 ### Das beobachtest du
 
@@ -113,15 +113,15 @@ Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen 
 
 ### Aufgabe blech-kette
 
-- Aufgabe: Kupfer lässt sich zu einer Schale hämmern, ohne zu reißen. Welche Kette erklärt das?
+- Aufgabe: Gedankenversuch: Alex nimmt im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Atome sind weich → der Hammer drückt jedes Atom flach → das Blech wird breit. – Weich ist der Stoff, nicht das Atom. Was passiert mit den Plätzen der Teilchen?
-  - ✓ Rümpfe verschieben sich → Elektronengas umgibt sie auch dort → der Zusammenhalt bleibt. – Der Zusammenhalt hängt nicht an bestimmten Nachbarn.
-  - ✗ Jedes Elektron bleibt bei seinem Atom → Atompaare gleiten → nichts zerreißt. – Im Metall gehört ein Außenelektron nicht mehr zu einem Atom.
-  - ✗ Rümpfe verschieben sich → gleiche Ladungen stoßen sich ab → das Blech dehnt sich. – Abstoßung allein würde das Stück sprengen. Was liegt zwischen den Rümpfen?
-- Lösung: Rümpfe verschieben sich → Elektronengas umgibt sie auch dort → der Zusammenhalt bleibt.
-- Erklärung: Der Vergleich mit dem Salz hilft: Dort fehlt etwas zwischen den gleichen Ladungen.
+  - ✗ Das Stück bleibt fest, weil sich die Atomrümpfe weiter anziehen. – Welche Ladung haben alle Rümpfe? Was tun gleiche Ladungen?
+  - ✓ Das Stück fällt auseinander, weil sich die Atomrümpfe nur noch abstoßen. – Die Elektronen dazwischen waren der Zusammenhalt.
+  - ✗ Das Stück wird weicher, weil jedes Atom jetzt weniger wiegt. – Das Gewicht hält nichts zusammen. Achte auf die Ladungen.
+  - ✗ Das Stück bleibt fest, weil jeder Atomrumpf an seinem Platz sitzt. – Was hält einen Rumpf an seinem Platz, wenn nur noch positive Ladungen da sind?
+- Lösung: Das Stück fällt auseinander, weil sich die Atomrümpfe nur noch abstoßen.
+- Erklärung: Das Elektronengas hält die positiven Rümpfe zusammen, auch wenn sie sich verschieben.
 - Link: [../?via=tutor#blech-kette](../?via=tutor#blech-kette)
 
 ### Aufgabe metall-beobachtung

@@ -53,8 +53,6 @@ Interactive: Experiment: heated sugar quickly melts and turns brown. Table salt 
 
 ### How to explain it
 
-- **Ionic bonding**: Holding together through the attraction between positive and negative ions. It acts in all directions.
-
 Table salt is made of sodium ions Na⁺ and chloride ions Cl⁻. Alex imagines being so small that four ions lie there like marbles. That is what the bonding kit is for.
 
 **What you see:** one Na⁺ and one Cl⁻ above, two Na⁺ below. **What you use:** *Let go* sets the ions free, *Reset* brings back the start. Guess first: which pair comes together?
@@ -66,6 +64,8 @@ An ion does not attract just **one** partner. The attraction acts in all directi
 Substances made of such ions are called **salts**. Mostly they form from a metal and a non-metal: the metal ions are positive, the non-metal ions negative.
 
 A salt as a whole has no charge. The **ratio formula** gives the smallest whole-number ratio in which the charges cancel. Magnesium chloride: one Mg²⁺ needs two Cl⁻, so **MgCl₂**. Table salt: **NaCl**.
+
+- **Ionic bonding**: Holding together through the attraction between positive and negative ions. It acts in all directions.
 
 **Remember: Remember**
 
@@ -102,15 +102,15 @@ Many ions arrange themselves regularly. The ionic lattice shows what that looks 
 
 ### Exercise ein-oder-viele
 
-- Task: In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?
+- Task: Someone claims: “In salt each Na⁺ holds only its own Cl⁻. Between these pairs there is hardly any attraction.” Which observation speaks against this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ To the left one: it was formed together with it. – An ion does not remember whom it was formed with. What counts for attraction?
-  - ✓ To neither alone: both attract it equally. – Same charge, same distance, same attraction.
-  - ✗ To the one with which it forms an NaCl molecule. – NaCl only gives a ratio. There are no molecules in salt.
-  - ✗ It swings: first to one, then to the other. – The attraction acts from both sides at the same time.
-- Solution: To neither alone: both attract it equally.
-- Explanation: The attraction acts in all directions.
+  - ✗ Table salt looks white, much like sugar. – The colour says nothing about how tightly the particles hold.
+  - ✓ Table salt melts only at 801 °C. – If the pairs hardly held each other, they would part easily.
+  - ✗ Table salt dissolves well in water. – Sugar dissolves too.
+  - ✗ Table salt has the formula NaCl. – The formula only gives a ratio.
+- Solution: Table salt melts only at 801 °C.
+- Explanation: The attraction acts in all directions, so the whole crystal holds tightly.
 - Link: [../?via=tutor#ein-oder-viele](../?via=tutor#ein-oder-viele)
 
 ### Exercise formel-ausgleich

@@ -75,8 +75,7 @@ geordnet. Van-der-Waals-Kräfte wachsen mit der Größe.
 
 Ein Wasser-Molekül kann bis zu vier Wasserstoffbrücken bilden, weil es zwei H-Atome und zwei freie Paare hat.
 
-Alle sind viel schwächer als die Bindung **im** Molekül. Beim Sieden trennen sich Moleküle voneinander. Die
-Bindungen im Molekül bleiben: Der Dampf besteht aus Wasser-Molekülen.
+Alle sind viel schwächer als eine Elektronenpaarbindung **im** Molekül.
 
 **Merke: Merke**
 
@@ -92,6 +91,8 @@ sie zu trennen.
 - Aufgabe `kraft-zuordnen` (unten)
 
 - Aufgabe `schwefelwasserstoff-kette` (unten)
+
+- Aufgabe `gleiche-formel` (unten)
 
 **Warum ist Wasser flüssig?** Bei Raumtemperatur reichen die Stöße nicht, um alle Wasserstoffbrücken zwischen
 den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten aneinander vorbei.
@@ -143,3 +144,16 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 - Lösung: S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur.
 - Erklärung: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
+
+### Aufgabe gleiche-formel
+
+- Aufgabe: Ethanol (CH₃–CH₂–O–H) und Dimethylether (CH₃–O–CH₃) haben beide die Formel C₂H₆O. Ethanol siedet bei 78 °C, Dimethylether schon bei −25 °C. Welche Erklärung stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nur beim Ether fehlen am O die freien Paare. Darum ziehen sich seine Moleküle kaum an. – Zeichne die Lewis-Formel: Wie viele Bindungen und Paare hat O in beiden?
+  - ✓ Nur bei Ethanol hängt ein H am O. Darum bilden seine Moleküle untereinander Wasserstoffbrücken. – Für eine Brücke braucht es ein H an O, N oder F und ein freies Paar.
+  - ✗ Ethanol hat die schwereren Moleküle. Darum wirken bei ihm viel stärkere Van-der-Waals-Kräfte. – Vergleiche die Formeln: Unterscheiden sich die Moleküle im Gewicht?
+  - ✗ Bei Ethanol sind die Bindungen im Molekül fester. Darum braucht sein Sieden mehr Wärme. – Was trennt sich beim Sieden: Atome oder ganze Moleküle?
+- Lösung: Nur bei Ethanol hängt ein H am O. Darum bilden seine Moleküle untereinander Wasserstoffbrücken.
+- Erklärung: Gleiche Atome, anders verbunden: Wo das H sitzt, entscheidet über die Kräfte zwischen den Molekülen.
+- Link: [../?via=tutor#gleiche-formel](../?via=tutor#gleiche-formel)

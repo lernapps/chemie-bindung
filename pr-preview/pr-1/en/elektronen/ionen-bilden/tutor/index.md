@@ -46,7 +46,7 @@ electrons in the outermost shell of an atom.
 
 ### What you observe
 
-Alex may watch: in the fume cupboard the teacher shows sodium burning in chlorine. Breathing in chlorine
+Alex may watch: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
 can kill. Sodium is corrosive and catches fire with water. Only a trained person does this, never you. The
 chlorine cylinder also carries the skull and crossbones for danger to life; the display below lacks it.
 
@@ -127,13 +127,13 @@ Non-metal atoms readily take in electrons. But what if two non-metal atoms meet 
 
 ### Exercise natrium-ion
 
-- Task: Which statements about an Na⁺ ion in salt are true?
+- Task: A magnesium atom has 12 protons and two outer electrons. Which statements about the Mg²⁺ ion are true?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ It reacts with water as violently as sodium metal. – A particle with a different number of electrons behaves differently. What do you sprinkle on a boiled egg?
-  - ✓ It has 11 protons. – The nucleus has not changed.
-  - ✗ It has 12 protons and is therefore positive. – A reaction changes only the electrons.
+  - ✗ It reacts just like magnesium metal. – A particle with a different number of electrons behaves differently.
+  - ✓ It has 10 electrons. – Two of twelve have been given away.
+  - ✗ It has 10 protons. – A reaction changes only the electrons.
   - ✓ Its outermost shell has eight electrons. – The former outermost shell is empty, a full one lies underneath.
-- Solution: It has 11 protons.; Its outermost shell has eight electrons.
+- Solution: It has 10 electrons.; Its outermost shell has eight electrons.
 - Explanation: An ion and its atom have the same nucleus but different numbers of electrons.
 - Link: [../?via=tutor#natrium-ion](../?via=tutor#natrium-ion)

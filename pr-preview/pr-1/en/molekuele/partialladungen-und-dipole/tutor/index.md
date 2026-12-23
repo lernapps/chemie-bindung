@@ -131,7 +131,7 @@ Water molecules have a δ− side and δ+ sides. What happens when they come clo
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ H₂ (two equal atoms) – Equal atoms pull equally hard.
   - ✓ HCl (two different atoms) – Cl pulls harder, and there is only one bond.
-  - ✗ CO₂ (straight) – Polar bonds, but their effects point in opposite directions.
+  - ✗ CCl₄ (tetrahedron) – Four polar bonds, but in this shape their effects cancel.
   - ✓ NH₃ (shallow pyramid) – All H atoms sit on one side.
   - ✗ CH₄ (tetrahedron) – The C–H bond is hardly polar, and the shape is the same all round.
 - Solution: HCl (two different atoms); NH₃ (shallow pyramid)

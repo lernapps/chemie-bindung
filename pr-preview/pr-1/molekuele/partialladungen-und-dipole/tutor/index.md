@@ -132,7 +132,7 @@ Wasser-Moleküle haben eine δ−-Seite und δ+-Seiten. Was geschieht, wenn sie 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ H₂ (zwei gleiche Atome) – Gleiche Atome ziehen gleich stark.
   - ✓ HCl (zwei verschiedene Atome) – Cl zieht stärker, und es gibt nur eine Bindung.
-  - ✗ CO₂ (gerade) – Polare Bindungen, doch ihre Wirkungen zeigen in entgegengesetzte Richtungen.
+  - ✗ CCl₄ (Tetraeder) – Vier polare Bindungen, doch ihre Wirkungen heben sich bei dieser Form auf.
   - ✓ NH₃ (flache Pyramide) – Die H-Atome sitzen alle auf einer Seite.
   - ✗ CH₄ (Tetraeder) – Die C–H-Bindung ist kaum polar, und die Form ist rundum gleich.
 - Lösung: HCl (zwei verschiedene Atome); NH₃ (flache Pyramide)

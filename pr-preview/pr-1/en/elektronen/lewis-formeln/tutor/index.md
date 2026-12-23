@@ -83,7 +83,7 @@ the drawing because they count towards eight.
 
 - Exercise `formeln-lesen` (below)
 
-- Exercise `wasserstoffperoxid-zeichnen` (below)
+- Exercise `ameisensaeure-zeichnen` (below)
 
 Now you know why salt water conducts and sugar water does not: salt is made of ions, sugar of molecules without
 charge. But a Lewis structure is flat. What does a water molecule look like in space?
@@ -123,14 +123,15 @@ charge. But a Lewis structure is flat. What does a water molecule look like in s
 - The app's hint: Add up all outer electrons; H brings one. Half of that is the number of lines. How many of them join atoms?
 - Link: [../?via=tutor#formeln-lesen](../?via=tutor#formeln-lesen)
 
-### Exercise wasserstoffperoxid-zeichnen
+### Exercise ameisensaeure-zeichnen
 
-- Task: Draw the Lewis structure of H₂O₂ on paper. The atoms are joined like this: H, O, O, H. O has 6 outer electrons. Then count the electrons at each atom.
+- Task: Draw the Lewis structure of formic acid CH₂O₂ on paper. One H and two O are joined to the C atom, and one of these O carries the second H. C has 4 outer electrons, O has 6. Then check every atom.
 - Answer format: type it in their own words, or write it on paper and take a photo of the sheet
 - A good answer has (P1, P2 … as the app names them):
-  - P1 (content) There is exactly one line between neighbouring atoms. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
-  - P2 (content) Each O atom has two lone pairs. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
-  - P3 (content) Each O counts eight electrons and each H two. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
-- Model answer: 14 outer electrons in total, so 7 lines: H−O−O−H with two lone pairs on each O.
+  - P1 (content) The structure has 9 lines for 18 outer electrons. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+  - P2 (content) There is a double line between C and the O without H. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+  - P3 (content) Each O has two lone pairs; C and H have none. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+  - P4 (content) C and each O count eight electrons, each H two. Source: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+- Model answer: H−C(=O)−O−H: a double bond to one O, a single bond to the other, two lone pairs on each O. 9 lines altogether.
 - How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
-- Link: [../?via=tutor#wasserstoffperoxid-zeichnen](../?via=tutor#wasserstoffperoxid-zeichnen)
+- Link: [../?via=tutor#ameisensaeure-zeichnen](../?via=tutor#ameisensaeure-zeichnen)

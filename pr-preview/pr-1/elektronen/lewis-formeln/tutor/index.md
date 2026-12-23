@@ -84,7 +84,7 @@ gehören dazu, weil sie bei acht mitzählen.
 
 - Aufgabe `formeln-lesen` (unten)
 
-- Aufgabe `wasserstoffperoxid-zeichnen` (unten)
+- Aufgabe `ameisensaeure-zeichnen` (unten)
 
 Jetzt weißt du, warum Salzwasser leitet und Zuckerwasser nicht: Salz besteht aus Ionen, Zucker aus ungeladenen
 Molekülen. Doch eine Lewis-Formel ist flach. Wie sieht ein Wasser-Molekül im Raum aus?
@@ -124,14 +124,15 @@ Molekülen. Doch eine Lewis-Formel ist flach. Wie sieht ein Wasser-Molekül im R
 - Tipp der App: Zähle alle Außenelektronen, H bringt eines mit. Die Hälfte davon sind die Striche. Wie viele davon verbinden Atome?
 - Link: [../?via=tutor#formeln-lesen](../?via=tutor#formeln-lesen)
 
-### Aufgabe wasserstoffperoxid-zeichnen
+### Aufgabe ameisensaeure-zeichnen
 
-- Aufgabe: Zeichne auf Papier die Lewis-Formel von H₂O₂. Die Atome sind so verbunden: H, O, O, H. O hat 6 Außenelektronen. Zähle danach an jedem Atom die Elektronen.
+- Aufgabe: Zeichne auf Papier die Lewis-Formel der Ameisensäure CH₂O₂. Am C-Atom hängen ein H und zwei O, eines dieser O trägt das zweite H. C hat 4, O hat 6 Außenelektronen. Prüfe danach jedes Atom.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Zwischen den Atomen steht jeweils genau ein Strich. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
-  - P2 (Inhalt) Jedes O-Atom hat zwei freie Paare. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
-  - P3 (Inhalt) Jedes O zählt acht Elektronen und jedes H zwei. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
-- Musterantwort: Insgesamt 14 Außenelektronen, also 7 Striche: H−O−O−H mit zwei freien Paaren an jedem O.
+  - P1 (Inhalt) Die Formel hat 9 Striche für 18 Außenelektronen. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+  - P2 (Inhalt) Zwischen C und dem O ohne H steht ein Doppelstrich. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+  - P3 (Inhalt) Jedes O hat zwei freie Paare, C und H haben keine. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+  - P4 (Inhalt) C und O zählen je acht Elektronen, jedes H zwei. Quelle: [/elektronen/lewis-formeln/#erklaeren](../../../elektronen/lewis-formeln/#erklaeren)
+- Musterantwort: H−C(=O)−O−H: Doppelbindung zum einen O, Einfachbindung zum anderen, je zwei freie Paare an beiden O. Zusammen 9 Striche.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#wasserstoffperoxid-zeichnen](../?via=tutor#wasserstoffperoxid-zeichnen)
+- Link: [../?via=tutor#ameisensaeure-zeichnen](../?via=tutor#ameisensaeure-zeichnen)

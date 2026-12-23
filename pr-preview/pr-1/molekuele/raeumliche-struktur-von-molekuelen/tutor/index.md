@@ -39,7 +39,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Räumlicher Bau von Molekülen“
 
-Warum Wasser gewinkelt und Methan ein Tetraeder ist.
+Welche Form kleine Moleküle wie Wasser und Methan haben und warum.
 
 Am Ende kannst du sagen, welche Form ein kleines **Molekül** hat (ein Teilchen aus Atomen, die fest
 verbunden sind). Du brauchst die **Lewis-Formel**: Jeder Strich ist ein Elektronenpaar. Ein Paar, das nicht

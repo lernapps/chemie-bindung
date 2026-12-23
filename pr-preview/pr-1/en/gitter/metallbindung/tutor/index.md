@@ -39,9 +39,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Metallic bonding”
 
-Why metals conduct electricity and can be shaped.
+What holds metals together and how they differ from salt.
 
-By the end you can explain why metals conduct electricity and can be shaped, although salt shatters. A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the outermost shell of an atom.
+By the end you can explain how metals behave with electricity and under a hammer, and why. A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the outermost shell of an atom.
 
 ### What you observe
 
@@ -113,15 +113,15 @@ Back to the substance: salt is brittle and metal can be shaped because their par
 
 ### Exercise blech-kette
 
-- Task: Copper can be hammered into a bowl without tearing. Which chain explains that?
+- Task: Thought experiment: in the model Alex takes all free electrons out of a piece of copper. What do you expect?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The atoms are soft → the hammer squashes each atom → the sheet gets wider. – The substance is soft, not the atom. What happens to the places of the particles?
-  - ✓ Cores move → the electrons surround them there too → they keep holding together. – Holding together does not depend on particular neighbours.
-  - ✗ Each electron stays with its atom → atoms slide in pairs → nothing tears. – In a metal an outer electron no longer belongs to one atom.
-  - ✗ Cores move → equal charges repel → the sheet stretches. – Repulsion alone would blow the piece apart. What lies between the cores?
-- Solution: Cores move → the electrons surround them there too → they keep holding together.
-- Explanation: Compare with salt: there something is missing between equal charges.
+  - ✗ The piece stays solid because the atomic cores still attract each other. – What charge do all the cores have? What do equal charges do?
+  - ✓ The piece falls apart because the atomic cores now only repel each other. – The electrons in between were what held it together.
+  - ✗ The piece gets softer because each atom now weighs less. – Weight does not hold anything together. Look at the charges.
+  - ✗ The piece stays solid because each atomic core sits in its place. – What keeps a core in place if only positive charges are left?
+- Solution: The piece falls apart because the atomic cores now only repel each other.
+- Explanation: The sea of electrons holds the positive cores together, even when they move.
 - Link: [../?via=tutor#blech-kette](../?via=tutor#blech-kette)
 
 ### Exercise metall-beobachtung
