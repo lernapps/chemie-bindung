@@ -48,7 +48,7 @@ By the end you can say what shape a small molecule has.
 
 ### What you observe
 
-Alex does research with you. Alex ties balloons together at one point and lets go. Guess first: do four balloons lie flat like a cross?
+Alex from your lab group ties balloons together at one point and lets go. Guess first: do four balloons lie flat like a cross?
 Try it yourself. The picture comes with the
 explanation.
 

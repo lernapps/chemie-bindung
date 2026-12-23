@@ -47,7 +47,7 @@ By the end you can explain how such particles form from atoms. They are called *
 
 ### What you observe
 
-You and Alex may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
+You may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
 can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
 trained person does this, never you.
 
@@ -86,7 +86,7 @@ number of electrons changes. The protons stay.
 
 - Exercise `natrium-ion` (below)
 
-Non-metal atoms readily take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.
+Non-metal atoms often take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.
 
 ### Exercise magnesium-chlor
 

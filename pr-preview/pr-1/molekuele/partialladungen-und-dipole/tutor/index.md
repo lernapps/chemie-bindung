@@ -48,7 +48,7 @@ Am Ende erkennst du, ob ein Molekül eine Plusseite und eine Minusseite hat.
 
 ### Das beobachtest du
 
-Heute experimentierst du zusammen mit Alex. Alex reibt einen Luftballon an den Haaren und hält ihn neben einen dünnen Wasserstrahl. Rate zuerst:
+Alex aus deiner Laborgruppe reibt einen Luftballon an den Haaren und hält ihn neben einen dünnen Wasserstrahl. Rate zuerst:
 Passiert etwas? Probiere es selbst am Wasserhahn. Das
 Ergebnis steht bei der Erklärung.
 

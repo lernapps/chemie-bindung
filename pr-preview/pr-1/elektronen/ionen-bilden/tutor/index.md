@@ -47,7 +47,7 @@ Am Ende kannst du erklären, wie solche Teilchen aus Atomen entstehen. Sie heiß
 
 ### Das beobachtest du
 
-Du darfst mit Alex im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
+Du darfst im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
 lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
 macht nur eine Fachkraft, nie du selbst.
 
@@ -85,7 +85,7 @@ sich nur die Zahl der Elektronen ändert. Die Protonen bleiben.
 
 - Aufgabe `natrium-ion` (unten)
 
-Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
+Nichtmetall-Atome nehmen oft Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
 
 ### Aufgabe magnesium-chlor
 

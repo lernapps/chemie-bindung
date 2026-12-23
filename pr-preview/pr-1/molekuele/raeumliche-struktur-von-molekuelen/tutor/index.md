@@ -48,7 +48,7 @@ Am Ende kannst du sagen, welche Form ein kleines Molekül hat.
 
 ### Das beobachtest du
 
-Alex forscht mit dir. Alex knotet Luftballons an einem Punkt zusammen und lässt sie los. Rate zuerst: Liegen vier Ballons flach
+Alex aus deiner Laborgruppe knotet Luftballons an einem Punkt zusammen und lässt sie los. Rate zuerst: Liegen vier Ballons flach
 wie ein Kreuz? Probiere es selbst. Das Bild dazu kommt
 bei der Erklärung.
 

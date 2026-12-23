@@ -49,7 +49,7 @@ also explain why.
 
 ### What you observe
 
-In the lab Alex, on your team, tests whether electricity flows through solids, using two metal rods on a safe power supply (6 V ~) and a lamp. Guess, then press **Next step**.
+Alex from your lab group tests whether electricity flows through solids, using two metal rods on a safe power supply (6 V ~) and a lamp. Guess, then press **Next step**.
 
 Interactive: Experiment: with solid salt the lamp stays off. With solid copper it lights up.
 

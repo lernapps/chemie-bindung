@@ -48,7 +48,7 @@ You also test your prediction.
 
 ### What you observe
 
-**Substance:** Alex sits across the lab bench from you. Alex puts fact files side by side. Two white substances look almost the same: table salt and
+**Substance:** Alex from your lab group puts fact files side by side. Two white substances look almost the same: table salt and
 **stearic acid**, which can be found in candles. When warmed or put into water, they behave quite
 differently.
 
@@ -74,7 +74,7 @@ Interactive: Picture: on the water molecule the oxygen is δ−, the H atoms δ+
 
 Water attracts ions and molecules with such partial charges and can take them in between its own molecules.
 Sugar molecules have many spots made of an O and an H atom (O-H groups) and dissolve well. Stearic acid is a long chain of C and H atoms with
-just a small end that has O atoms. The chain is almost non-polar: the water prefers to stay together.
+just a small end that has O atoms. The chain is almost non-polar: water molecules hold on to each other more strongly than to the chain.
 
 **Remember: Remember**
 
@@ -135,7 +135,7 @@ temperature because hydrogen bonds hold the molecules together without fixing th
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Ethanol: small molecules with an O-H group. – The O-H group is attracted by water.
-  - ✗ A substance of long chains that contain only C and H atoms. – Look for places with partial charges where water could get hold.
+  - ✗ A substance of long chains that contain only C and H atoms. – Look for places with partial charges where water molecules can attach.
   - ✓ Potassium bromide: a lattice of K⁺ and Br⁻. – Water molecules attract the ions and surround them.
   - ✗ A silver spoon: a metal lattice. – Think about whether water separates the sea of electrons from the atomic cores.
 - Solution: Ethanol: small molecules with an O-H group.; Potassium bromide: a lattice of K⁺ and Br⁻.

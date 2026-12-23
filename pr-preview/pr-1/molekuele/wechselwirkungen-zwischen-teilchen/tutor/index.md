@@ -48,7 +48,7 @@ Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist.
 
 ### Das beobachtest du
 
-**Stoff:** Zu deinem Laborteam gehört Alex. Alex tropft Wasser auf eine Münze. Die Tropfen bilden einen hohen Hügel, bevor etwas
+**Stoff:** Alex aus deiner Laborgruppe tropft Wasser auf eine Münze. Die Tropfen bilden einen hohen Hügel, bevor etwas
 herunterläuft. Wasser hält zusammen.
 
 Und wann siedet es? Diese drei Stoffe haben fast gleich schwere Moleküle:

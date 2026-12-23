@@ -42,14 +42,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 What holds ions together and which substances are bonded like this.
 
 Chemistry often happens in a lab. There people study substances. Imagine you do research there with
-Alex. Table salt is on your bench. You both want to know: what holds a grain of salt together?
+Alex from your lab group. Table salt is on your bench. You both want to know: what holds a grain of salt together?
 
 An **ion** is a charged particle. By the end you can say what holds ions together. You also know which
 substances are built like this.
 
 ### What you observe
 
-Alex is curious: sugar and table salt (sodium chloride) look alike. What happens if you heat both strongly? Guess for each one, then press **Next step**. Watch only, do not copy this: the flame and the glass are very hot.
+Sugar and table salt (sodium chloride) look alike. What happens if you heat both strongly? Guess for each one, then press **Next step**. Watch only, do not copy this: the flame and the glass are very hot.
 
 Interactive: Experiment: heated sugar quickly melts and turns brown. Table salt stays solid in the same flame.
 

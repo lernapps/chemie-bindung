@@ -49,7 +49,7 @@ An atom has **protons** (+) in its nucleus and **electrons** (−) around it in 
 both, so it has no charge. The electrons of the outermost shell are called **outer electrons**.
 
 **Noble gases** such as neon or argon hardly ever react. They have eight outer electrons (helium two). Other
-atoms react because they have not got this state yet.
+atoms have fewer outer electrons and react more easily.
 
 - Exercise `aussenelektronen` (below)
 

@@ -48,7 +48,7 @@ By the end you can draw and read **Lewis structures**.
 
 ### What you observe
 
-**Substance:** Alex is studying chemistry, just like you. Before it is opened, Alex's bag of crisps often holds nitrogen. The crisps stay fresh in it
+**Substance:** Before it is opened, a bag of crisps often holds nitrogen. The crisps stay fresh in it
 for a long time, because nitrogen hardly reacts. In air, that is with oxygen, they go stale over time.
 
 ### How to explain it

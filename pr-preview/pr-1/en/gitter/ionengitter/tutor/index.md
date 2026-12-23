@@ -54,7 +54,8 @@ each filling, guess first, then press **Next step**.
 
 Interactive: Experiment: in dry salt and in pure water the lamp stays off. In salt water it lights up.
 
-**Substance:** Then a hammer hits a large salt crystal. Safety goggles protect the eyes. It does not bend. It shatters into pieces
+**Substance:** Then Alex from your lab group hits a large salt crystal with a hammer, wearing safety
+goggles. The crystal does not bend. It shatters into pieces
 with flat faces. A substance like this is called **brittle**.
 
 ### How to explain it

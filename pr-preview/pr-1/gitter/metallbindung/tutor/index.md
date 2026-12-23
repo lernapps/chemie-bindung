@@ -49,7 +49,7 @@ auch, warum.
 
 ### Das beobachtest du
 
-Im Labor prüft Alex, mit dir im Team, ob Strom durch feste Stoffe fließt. Dazu dienen zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Rate, dann tippe auf **Nächster Schritt**.
+Alex aus deiner Laborgruppe prüft, ob Strom durch feste Stoffe fließt. Dazu dienen zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Rate, dann tippe auf **Nächster Schritt**.
 
 Interaktiv: Versuch: Mit festem Salz bleibt die Lampe aus. Mit festem Kupfer leuchtet sie.
 

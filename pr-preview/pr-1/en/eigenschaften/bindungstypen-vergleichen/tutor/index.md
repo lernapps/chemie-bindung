@@ -47,7 +47,7 @@ A **bond** holds particles together. By the end you can sort substances by their
 
 ### What you observe
 
-**Substance:** In the chemistry lab you work with Alex. Alex takes table salt, a piece of copper and rock sugar and, wearing safety goggles, hits them. Salt and sugar
+**Substance:** Alex from your lab group takes table salt, a piece of copper and rock sugar and, wearing safety goggles, hits them. Salt and sugar
 shatter, the copper only gets flatter. Two rods on a 6 V power supply show: through dry copper the lamp
 lights up, through dry salt or sugar it does not. Now they are heated. Guess before each result, then press
 **Next step**.
@@ -62,9 +62,13 @@ Interactive: Experiment: salt dissolves and the lamp lights up. Copper does not 
 
 - **Solubility**: The largest amount of a substance that can be dissolved in a given amount of water (or another liquid).
 
-You know three kinds. **Ionic bonding:** positive and negative ions attract. **Metallic bonding:**
-a sea of electrons holds atomic cores together. **Covalent bond:** atoms share pairs and form
-**molecules**. Alex brings out all three parts of the bonding kit. Press the button under each
+You know three kinds:
+
+- **Ionic bonding:** positive and negative ions attract.
+- **Metallic bonding:** a sea of electrons holds atomic cores together.
+- **Covalent bond:** atoms share pairs and form **molecules**.
+
+Alex brings out all three parts of the bonding kit. Press the button under each
 picture and compare: what holds the particles together? *Reset* starts again.
 
 First the salt, with *Order them* and *Think in 3D*.

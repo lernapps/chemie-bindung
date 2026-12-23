@@ -42,14 +42,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Was Ionen zusammenhält und welche Stoffe so gebunden sind.
 
 Chemie findet oft in einem Labor statt. Dort untersucht man Stoffe. Stell dir vor, du forschst dort
-mit Alex. Auf eurem Tisch steht Kochsalz. Ihr wollt wissen: Was hält so ein Salzkorn zusammen?
+mit Alex aus deiner Laborgruppe. Auf eurem Tisch steht Kochsalz. Ihr wollt wissen: Was hält so ein Salzkorn zusammen?
 
 Ein **Ion** ist ein geladenes Teilchen. Am Ende kannst du sagen, was Ionen zusammenhält. Du weißt
 auch, welche Stoffe so aufgebaut sind.
 
 ### Das beobachtest du
 
-Alex ist neugierig: Zucker und Kochsalz (Natriumchlorid) sehen ähnlich aus. Was passiert, wenn man beide kräftig erhitzt? Rate bei jedem Stoff, dann tippe auf **Nächster Schritt**. Nur ansehen, nicht nachmachen: Die Flamme und das Glas sind sehr heiß.
+Zucker und Kochsalz (Natriumchlorid) sehen ähnlich aus. Was passiert, wenn man beide kräftig erhitzt? Rate bei jedem Stoff, dann tippe auf **Nächster Schritt**. Nur ansehen, nicht nachmachen: Die Flamme und das Glas sind sehr heiß.
 
 Interaktiv: Versuch: Erhitzter Zucker schmilzt schnell und wird braun. Kochsalz bleibt in derselben Flamme fest.
 

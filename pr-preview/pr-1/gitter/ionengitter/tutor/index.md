@@ -55,7 +55,8 @@ zuerst, dann tippe auf **Nächster Schritt**.
 
 Interaktiv: Versuch: In trockenem Salz und in reinem Wasser bleibt die Lampe aus. In Salzwasser leuchtet sie.
 
-**Stoff:** Dann schlägt ein Hammer auf einen großen Salzkristall. Eine Schutzbrille schützt dabei die Augen. Er verbiegt sich nicht. Er
+**Stoff:** Dann schlägt Alex aus deiner Laborgruppe mit einem Hammer auf einen großen Salzkristall und trägt
+dabei eine Schutzbrille. Der Kristall verbiegt sich nicht. Er
 zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spröde**.
 
 ### So erklärst du es

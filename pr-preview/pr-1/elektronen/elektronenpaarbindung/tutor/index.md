@@ -48,20 +48,20 @@ Am Ende kannst du erklären, wie sich Atome Elektronen teilen.
 
 ### Das beobachtest du
 
-Alex, mit dir im Labor, löst Zucker in reinem Wasser. Fließt jetzt Strom hindurch? Rate vor jedem Schritt.
+Alex aus deiner Laborgruppe löst Zucker in reinem Wasser. Fließt jetzt Strom hindurch? Rate vor jedem Schritt.
 
 Interaktiv: Versuch: In Zuckerwasser bleibt die Lampe aus. In Salzwasser leuchtet sie.
 
 ### So erklärst du es
 
 Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen
-Teilchen aus mehreren Atomen. Du weißt schon: Atome wollen eine Schale wie ein **Edelgas**. Das
-sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
-Atome darin zusammen?
+Teilchen aus mehreren Atomen. Du weißt schon: Atome sind besonders stabil, wenn ihre Schale wie bei
+einem **Edelgas** besetzt ist. Das sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
+Atome in einem Molekül zusammen?
 
 - **Elektronenpaarbindung**: Zwei Atome teilen ein oder mehrere Elektronenpaare. Jedes geteilte Paar zählt bei beiden Atomen mit und hält sie zusammen.
 
-Ein Chlor-Atom hat sieben Außenelektronen. Treffen zwei, will jedes eines dazu, keines gibt ab.
+Ein Chlor-Atom hat sieben Außenelektronen. Treffen zwei, fehlt jedem eines, und keines gibt ab.
 
 **Das siehst du:** zwei Chlor-Atome, jeder Punkt ein Außenelektron. **Das bedienst du:** *Teilen* schiebt
 die Atome zusammen. Zähle danach, was bei jedem Atom liegt, die zwei in der Mitte mit.
@@ -111,7 +111,7 @@ Punkte zu zählen wird schnell unübersichtlich. Chemikerinnen und Chemiker zeic
 - Tipp der App: Jedes H-Atom bringt dem P-Atom ein Elektron dazu.
 - Typische Fehler und was die App sagt:
   - 5: Nicht jedes Außenelektron muss geteilt werden. Wie viele fehlen dem Phosphor?
-  - 8: Acht will das P-Atom am Ende haben. Fünf hat es schon.
+  - 8: Mit acht ist die Schale voll. Fünf hat das P-Atom schon.
   - 1: Nach einem geteilten Paar zählt das P-Atom erst sechs.
 - Link: [../?via=tutor#phosphor-bindungen](../?via=tutor#phosphor-bindungen)
 

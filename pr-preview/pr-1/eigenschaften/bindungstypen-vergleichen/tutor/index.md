@@ -47,7 +47,7 @@ Eine **Bindung** hält Teilchen zusammen. Am Ende kannst du Stoffe nach ihrer Bi
 
 ### Das beobachtest du
 
-**Stoff:** Im Chemielabor arbeitest du mit Alex. Alex nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt, mit Schutzbrille, darauf. Salz und Zucker
+**Stoff:** Alex aus deiner Laborgruppe nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt, mit Schutzbrille, darauf. Salz und Zucker
 zerspringen, das Kupfer wird nur flacher. Zwei Stäbe an einer 6-V-Stromquelle zeigen: Durch das trockene
 Kupfer leuchtet die Lampe, durch trockenes Salz oder Zucker nicht. Jetzt wird erhitzt. Rate vor jedem
 Ergebnis, dann tippe auf **Nächster Schritt**.
@@ -62,9 +62,13 @@ Interaktiv: Versuch: Salz löst sich, die Lampe leuchtet. Kupfer löst sich nich
 
 - **Löslichkeit**: Wie viel von einem Stoff sich höchstens in einer bestimmten Menge Wasser (oder einer anderen Flüssigkeit) lösen lässt.
 
-Drei Arten kennst du. **Ionenbindung:** Plus- und Minus-Ionen ziehen sich an. **Metallbindung:**
-Elektronengas hält Atomrümpfe zusammen. **Elektronenpaarbindung:** Atome teilen Paare und bilden
-**Moleküle**. Alex holt den Bindungsbaukasten aus allen drei Abteilungen. Tippe in jedem Bild auf
+Drei Arten kennst du:
+
+- **Ionenbindung:** Plus- und Minus-Ionen ziehen sich an.
+- **Metallbindung:** Elektronengas hält Atomrümpfe zusammen.
+- **Elektronenpaarbindung:** Atome teilen Paare und bilden **Moleküle**.
+
+Alex holt den Bindungsbaukasten aus allen drei Abteilungen. Tippe in jedem Bild auf
 den Knopf darunter und vergleiche: Was hält die Teilchen zusammen? *Zurücksetzen* beginnt neu.
 
 Zuerst das Salz mit *Ordnen* und *Weiterdenken in 3D*.

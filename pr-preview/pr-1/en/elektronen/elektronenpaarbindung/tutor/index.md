@@ -48,20 +48,20 @@ By the end you can explain how atoms share electrons.
 
 ### What you observe
 
-Alex, in the lab with you, dissolves sugar in pure water. Does electricity flow through it now? Guess before each step.
+Alex from your lab group dissolves sugar in pure water. Does electricity flow through it now? Guess before each step.
 
 Interactive: Experiment: in sugar water the lamp stays off. In salt water it lights up.
 
 ### How to explain it
 
 Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without
-charge, made of several atoms. You know already: atoms tend towards a shell like a **noble gas**.
-That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
-holds the atoms in them together?
+charge, made of several atoms. You know already: atoms are especially stable when their shell is filled
+like that of a **noble gas**. That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
+holds the atoms in a molecule together?
 
 - **Covalent bond**: Two atoms share one or more pairs of electrons. Each shared pair counts for both atoms and holds them together.
 
-A chlorine atom has seven outer electrons. When two meet, each wants one more and neither gives one away.
+A chlorine atom has seven outer electrons. When two meet, each is one short and neither gives one away.
 
 **What you see:** two chlorine atoms, each dot an outer electron. **What you use:** *Share* pushes the atoms
 together. Then count what each atom has, including the two in the middle.
@@ -111,7 +111,7 @@ Counting dots soon gets confusing. Chemists draw it in a shorter way. The Lewis 
 - The app's hint: Each H atom adds one electron for the P atom.
 - Typical mistakes and what the app says:
   - 5: Not every outer electron has to be shared. How many is phosphorus short?
-  - 8: Eight is what the P atom wants in the end. It already has five.
+  - 8: Eight fills the shell. The P atom already has five.
   - 1: After one shared pair the P atom counts only six.
 - Link: [../?via=tutor#phosphor-bindungen](../?via=tutor#phosphor-bindungen)
 

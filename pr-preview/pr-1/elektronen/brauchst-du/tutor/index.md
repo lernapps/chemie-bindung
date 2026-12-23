@@ -49,7 +49,7 @@ Ein Atom hat im Kern **Protonen** (+) und außen herum **Elektronen** (−) in S
 beiden, deshalb ist es ungeladen. Die Elektronen der äußersten Schale heißen **Außenelektronen**.
 
 **Edelgase** wie Neon oder Argon reagieren fast nie. Sie haben acht Außenelektronen (Helium zwei). Andere Atome
-reagieren, weil ihnen dieser Zustand noch fehlt.
+haben weniger Außenelektronen und reagieren leichter.
 
 - Aufgabe `aussenelektronen` (unten)
 

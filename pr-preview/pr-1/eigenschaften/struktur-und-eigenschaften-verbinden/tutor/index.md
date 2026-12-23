@@ -49,7 +49,7 @@ voraus. Du prüfst deine Vorhersage auch.
 
 ### Das beobachtest du
 
-**Stoff:** Am Labortisch gegenüber sitzt Alex. Alex legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
+**Stoff:** Alex aus deiner Laborgruppe legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
 **Stearinsäure**, die in Kerzen stecken kann. Beim Erwärmen und im Wasser verhalten sie sich ganz
 verschieden.
 
@@ -75,7 +75,7 @@ Interaktiv: Bild: Am Wasser-Molekül ist der Sauerstoff δ−, die H-Atome sind 
 
 Wasser zieht Ionen und Moleküle mit solchen Teilladungen an und kann sie zwischen sich aufnehmen. Zucker-Moleküle
 haben viele Stellen aus einem O- und einem H-Atom (O-H-Gruppen) und lösen sich gut. Stearinsäure ist eine lange Kette aus C- und H-Atomen mit nur
-einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Das Wasser bleibt lieber unter sich.
+einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Wasser-Moleküle halten untereinander stärker zusammen als an der Kette.
 
 **Merke: Merke**
 
@@ -136,7 +136,7 @@ flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest a
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ethanol: kleine Moleküle mit einer O-H-Gruppe. – Die O-H-Gruppe wird vom Wasser angezogen.
-  - ✗ Ein Stoff aus langen Ketten, die nur C- und H-Atome enthalten. – Suche nach Stellen mit Teilladungen, an denen Wasser anpacken könnte.
+  - ✗ Ein Stoff aus langen Ketten, die nur C- und H-Atome enthalten. – Suche nach Stellen mit Teilladungen, an denen sich Wasser-Moleküle anlagern können.
   - ✓ Kaliumbromid: ein Gitter aus K⁺ und Br⁻. – Wasser-Moleküle ziehen die Ionen an und umgeben sie.
   - ✗ Ein Silberlöffel: ein Metallgitter. – Überlege, ob Wasser das Elektronengas und die Atomrümpfe trennt.
 - Lösung: Ethanol: kleine Moleküle mit einer O-H-Gruppe.; Kaliumbromid: ein Gitter aus K⁺ und Br⁻.
@@ -149,7 +149,7 @@ flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest a
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Gitter aus Mg²⁺ und O²⁻ – schmilzt heiß, spröde, kaum löslich; Kleine Moleküle mit O-H-Gruppe – flüssig, mischbar, leitet kaum; Lange Ketten nur aus C und H – weich, unlöslich, nie Strom; Atomrümpfe in einem Elektronengas – leitet fest, lässt sich walzen
 - Erklärung: Was sich löst, leitet noch nicht: Dafür braucht es Ionen. Nicht jedes Salz löst sich gut. Was fest leitet, hat freie Elektronen, und ein solches Metall zerspringt nicht.
-- Tipp der App: Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und kann Wasser anpacken?
+- Tipp der App: Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und können sich Wasser-Moleküle anlagern?
 - Link: [../?via=tutor#bau-profil](../?via=tutor#bau-profil)
 
 ### Aufgabe pulver-plan

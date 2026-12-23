@@ -48,7 +48,7 @@ Am Ende kannst du **Lewis-Formeln** zeichnen und lesen.
 
 ### Das beobachtest du
 
-**Stoff:** Alex lernt Chemie so wie du. In Alex' Chipstüte ist vor dem Öffnen oft Stickstoff. Die Chips werden darin lange nicht ranzig,
+**Stoff:** In einer Chipstüte ist vor dem Öffnen oft Stickstoff. Die Chips werden darin lange nicht ranzig,
 denn Stickstoff reagiert kaum. In Luft, also mit Sauerstoff, verderben sie mit der Zeit.
 
 ### So erklärst du es
