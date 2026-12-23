@@ -120,13 +120,13 @@ Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmä�
 - Aufgabe: Zwei Reihen mit je acht Ionen liegen übereinander, Plus und Minus abwechselnd, ungleiche Ladungen gegenüber. Die obere Reihe rutscht um einen Platz nach rechts. Wie viele Paare gleicher Ladung liegen nun direkt übereinander?
 - Antwortformat: eine Zahl eintippen
 - Lösung: 7
-- Erklärung: Nach einem Platz treffen sich überall dort gleiche Ladungen, wo sich die Reihen noch überlappen. An jedem Ende ragt ein Ion über.
+- Erklärung: Wo sich die Reihen überlappen, treffen gleiche Ladungen. An den Enden ragt je ein Ion über.
 - Tipp der App: Zeichne beide Reihen mit + und − auf Papier.
 - Typische Fehler und was die App sagt:
-  - 8: Schau an die Enden der Reihen. Hat nach dem Rutschen noch jedes Ion ein Gegenüber?
-  - 6: Zähle noch einmal. An jedem Ende der Doppelreihe steht nur ein einziges Ion ohne Gegenüber.
-  - 14: Du zählst Ionen. Gefragt sind Paare, also je zwei Ionen übereinander.
-  - 0: Zeichne die ersten drei Ionen je Reihe auf und verschiebe die obere Reihe. Welche Ladungen treffen sich?
+  - 8: Hat an den Enden noch jedes Ion ein Gegenüber?
+  - 6: An jedem Ende steht nur ein Ion allein.
+  - 14: Gefragt sind Paare, nicht Ionen.
+  - 0: Zeichne drei Ionen je Reihe und verschiebe. Was trifft sich?
 - Link: [../?via=tutor#paare-zaehlen](../?via=tutor#paare-zaehlen)
 
 ### Aufgabe bruch-kette
@@ -161,5 +161,6 @@ Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmä�
 - Aufgabe: Stoff und Teilchen. Welche Erklärung gehört zu welcher Beobachtung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Salz ist spröde. – Nach dem Rutschen drängen Schichten auseinander.; Salz schmilzt erst bei hoher Temperatur. – Jedes Teilchen ist von mehreren mit anderer Ladung umgeben.; Festes Salz leitet nicht. – Geladene Teilchen können nur um ihre Stelle zittern.; Salzwasser leitet. – Geladene Teilchen haben das Gitter verlassen.
-- Erklärung: Was du am Stoff siehst, erklärst du mit Anordnung und Beweglichkeit der Teilchen.
+- Erklärung: Wasser macht die Ionen nur beweglich. Moleküle gibt es nicht. Ein Schlag verschiebt Plätze, die Ladung bleibt.
+- Tipp der App: Waren die Ionen vor dem Lösen da? Nimmt ein Schlag Ladung weg? Gibt es Moleküle?
 - Link: [../?via=tutor#beobachtung-teilchen](../?via=tutor#beobachtung-teilchen)

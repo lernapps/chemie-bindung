@@ -72,7 +72,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ## The tasks of this self-assessment
 
 - A1: exercise ammoniak-form of the page “Molecular geometry” (always the same task, on its page too: right may be remembered)
-- A2: exercise bereiche-zaehlen of the page “Molecular geometry” (always the same task, on its page too: right may be remembered)
+- A2: exercise form-zuordnen of the page “Molecular geometry” (always the same task, on its page too: right may be remembered)
 - A3: exercise ammoniak-ladung of the page “Partial charges and dipoles” (always the same task, on its page too: right may be remembered)
 - A4: exercise welche-dipole of the page “Partial charges and dipoles” (always the same task, on its page too: right may be remembered)
 - A5: exercise bruecke-bild of the page “Intermolecular forces” (always the same task, on its page too: right may be remembered)

@@ -48,6 +48,19 @@ Can you do this already?
 - **Atoms, ions and molecules:** I can tell atoms, ions and molecules apart and show with examples which particles a substance is made of.
 - **Metals and non-metals:** I can recognise metals, non-metals and borderline cases by their properties and their place in the periodic table.
 
+**Atom, ion, molecule:** an **atom** has as many protons (+) in its nucleus as electrons (−) around it: it has
+no charge. In an **ion** the numbers differ, so it is charged. In a **molecule** several atoms are firmly
+joined.
+
+**Metal or non-metal?** Metals are shiny, conduct electricity and can be shaped. In the periodic table they are
+on the left and in the middle: iron, copper and zinc from the middle are metals too. Non-metals are at the top
+right, plus hydrogen.
+
+**What you see:** the columns at the sides of the periodic table, without the middle. **What you use:** tap an
+element, and below it says whether it is a metal.
+
+Interactive: Periodic table: metals are on the left and in the middle, non-metals at the top right, hydrogen at the top left.
+
 - Exercise `teilchenarten` (below)
 
 - Exercise `metalle` (below)

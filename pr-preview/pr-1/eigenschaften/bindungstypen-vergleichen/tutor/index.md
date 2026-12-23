@@ -89,9 +89,9 @@ Meist gültig, nicht immer. Strom: leitet? Wasser: löslich? Beispiele: Kochsalz
 
 **Merke: Merke**
 
-Ordne nach den Teilchen: Metall mit Nichtmetall bildet Ionen. Nur Metall bildet ein Metallgitter. Nur
-Nichtmetalle bilden meist Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene Bindungsarten sie
-teilen: Auch Kupfer schmilzt erst bei 1085 °C.
+Ordne nach den Teilchen: Metall mit Nichtmetall bildet Ionen. Metall allein bildet ein Metallgitter.
+Nichtmetalle unter sich bilden meist Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene
+Bindungsarten sie teilen: Auch Kupfer schmilzt erst bei 1085 °C.
 
 ### Übung
 
@@ -165,5 +165,6 @@ Kannst du auch andersherum schließen, vom Bau auf die Eigenschaften? Das probie
 - Aufgabe: Stoff und Teilchen. Ordne jeder Beobachtung ihren Grund zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Kupfer bringt die Lampe zum Leuchten. – Außenelektronen gehören keinem einzelnen Atom.; Salzwasser bringt die Lampe zum Leuchten. – Geladene Teilchen schwimmen frei.; Zuckerwasser bringt sie nicht zum Leuchten. – Die gelösten Teilchen tragen keine Ladung.; Zucker wird früh flüssig. – Von Molekül zu Molekül ist die Anziehung schwach.
-- Erklärung: Strom braucht geladene Teilchen, die wandern können. Beim Schmelzen von Zucker müssen vor allem Moleküle voneinander los.
+- Erklärung: Beim Schmelzen von Zucker müssen vor allem Moleküle voneinander los, die Atome darin halten fest. Elektronenpaare wandern nicht zu den Stäben. Kupfer hat keine Minus-Ionen, sondern Atomrümpfe und Elektronengas.
+- Tipp der App: Prüfe: Was löst sich beim Schmelzen von Zucker voneinander? Verlassen Elektronenpaare ihre Moleküle? Gibt es in einem Metall Minus-Ionen?
 - Link: [../?via=tutor#beobachtung-grund](../?via=tutor#beobachtung-grund)

@@ -89,9 +89,9 @@ Mostly true, not always. Solid, molten: conducts? Water: dissolves? Examples: sa
 
 **Remember: Remember**
 
-Sort by the particles: a metal with a non-metal forms ions. Metals only form a metal lattice. Non-metals
-only usually form molecules. One property alone is not enough, because different types of bonding share it: copper
-too melts only at 1085 °C.
+Sort by the particles: a metal with a non-metal forms ions. A metal on its own forms a metal lattice.
+Non-metals among themselves mostly form molecules. One property alone is not enough, because different
+types of bonding share it: copper too melts only at 1085 °C.
 
 ### Practice
 
@@ -165,5 +165,6 @@ Can you also work the other way round, from structure to properties? You will tr
 - Task: Substance and particles. Match each observation with its reason.
 - Answer format: match each item on the left with one on the right
 - Solution: Copper lights the lamp. – Outer electrons belong to no single atom.; Salt water lights the lamp. – Charged particles move about freely.; Sugar water does not light it. – The dissolved particles carry no charge.; Sugar turns liquid early. – From molecule to molecule the attraction is weak.
-- Explanation: A current needs charged particles that can move. Melting sugar mainly means that molecules come apart from each other.
+- Explanation: Melting sugar mainly means that molecules come apart; the atoms inside hold tightly. Electron pairs do not travel to the rods. Copper has no negative ions, but atomic cores and a sea of electrons.
+- The app's hint: Check: what comes apart when sugar melts? Do electron pairs leave their molecules? Are there negative ions in a metal?
 - Link: [../?via=tutor#beobachtung-grund](../?via=tutor#beobachtung-grund)

@@ -48,6 +48,19 @@ Kannst du das schon?
 - **Atome, Ionen und Moleküle:** Ich kann Atome, Ionen und Moleküle unterscheiden und an Beispielen zeigen, aus welchen Teilchen ein Stoff besteht.
 - **Metalle und Nichtmetalle:** Ich kann Metalle, Nichtmetalle und Grenzfälle an ihren Eigenschaften und ihrem Platz im Periodensystem erkennen.
 
+**Atom, Ion, Molekül:** Ein **Atom** hat gleich viele Protonen (+) im Kern wie Elektronen (−) darum herum: Es
+ist ungeladen. Bei einem **Ion** sind es verschieden viele, deshalb ist es geladen. In einem **Molekül** sind
+mehrere Atome fest verbunden.
+
+**Metall oder Nichtmetall?** Metalle glänzen, leiten Strom und lassen sich verformen. Sie stehen im
+Periodensystem links und in der Mitte: Auch Eisen, Kupfer und Zink aus der Mitte sind Metalle. Nichtmetalle
+stehen rechts oben, dazu kommt Wasserstoff.
+
+**Das siehst du:** die Spalten am Rand des Periodensystems, ohne die Mitte. **Das bedienst du:** Tippe auf ein
+Element, darunter steht, ob es ein Metall ist.
+
+Interaktiv: Periodensystem: Metalle stehen links und in der Mitte, Nichtmetalle rechts oben, Wasserstoff links oben.
+
 - Aufgabe `teilchenarten` (unten)
 
 - Aufgabe `metalle` (unten)
@@ -58,10 +71,10 @@ Kannst du das schon?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Zwei O-Atome, zusammen 16 Protonen und 16 Elektronen – Vergleiche die Zahl der positiven und der negativen Teile.
-  - ✓ Ein Atomkern mit 12 Protonen, darum 10 Elektronen – Zwei Protonen mehr als Elektronen: Das Teilchen ist geladen.
-  - ✗ Ein Atomkern mit 10 Protonen, darum 10 Elektronen – Zähle Plus und Minus: Bleibt eine Ladung übrig?
+  - ✓ Ein Atomkern mit 12 Protonen, um ihn herum 10 Elektronen – Zwei Protonen mehr als Elektronen: Das Teilchen ist geladen.
+  - ✗ Ein Atomkern mit 10 Protonen, um ihn herum 10 Elektronen – Zähle Plus und Minus: Bleibt eine Ladung übrig?
   - ✗ Ein N-Atom und drei H-Atome, zusammen 10 Protonen und 10 Elektronen – Viele Atome machen noch kein Ion. Vergleiche Protonen und Elektronen.
-- Lösung: Ein Atomkern mit 12 Protonen, darum 10 Elektronen
+- Lösung: Ein Atomkern mit 12 Protonen, um ihn herum 10 Elektronen
 - Erklärung: Bei einem Ion ist die Zahl der Protonen nicht gleich der Zahl der Elektronen.
 - Link: [../?via=tutor#teilchenarten](../?via=tutor#teilchenarten)
 

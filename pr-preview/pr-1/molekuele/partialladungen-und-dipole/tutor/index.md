@@ -67,7 +67,7 @@ tragen, prüfst du im Modell.
 Interaktiv: Periodensystem: Die Elektronegativität wächst in einer Periode nach rechts und sinkt in einer Gruppe nach unten. H hat 2,2, C 2,55, N 3,04, O 3,44, Cl 3,16.
 
 Ist der Unterschied größer als etwa 0,4, zieht ein Atom die Elektronen näher zu sich: Die Bindung ist
-**polar**. Dieses Atom trägt eine kleine **Teilladung** δ− (delta minus), das andere δ+. Das ist viel
+**polar**. Dieses Atom trägt eine kleine **Teilladung** (Fachwort: **Partialladung**) δ− (delta minus), das andere δ+. Das ist viel
 weniger als die Ladung eines Ions. Zwischen C und H (0,35) gilt die Bindung als unpolar.
 
 Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
@@ -76,6 +76,8 @@ Kohlenstoffdioxid.
 Interaktiv: Bild: Wasser mit O (3,4) δ− und zwei H (2,2) δ+.
 
 Interaktiv: Bild: CO₂ ist gerade. Beide O sind δ−, C ist δ+. Die Ladungen gleichen sich aus.
+
+- **Partialladung**: Eine Teilladung. Die kleine Ladung δ+ oder δ− an einem Atom, dessen Bindung polar ist.
 
 - **Dipol**: Ein Molekül, bei dem die Mitte der positiven und die Mitte der negativen Teilladungen nicht am selben Ort liegen.
 
@@ -142,9 +144,10 @@ Wasser-Moleküle haben eine δ−-Seite und δ+-Seiten. Was geschieht, wenn sie 
 - Aufgabe: Alex hält den geriebenen Ballon neben ein Kügelchen aus Alufolie an einem Faden. Es wird angezogen. Alex sagt, damit sei bewiesen, dass Aluminium aus Dipol-Molekülen besteht. Was antwortest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Stimmt: Nur Dipole können angezogen werden. – Überlege, was sich in einem Metall alles bewegen kann.
+  - ✗ Das folgt: Angezogen wird nur, was aus Dipolen besteht, und das Kügelchen wird angezogen. – Überlege, was sich in einem Metall alles bewegen kann.
   - ✓ Das folgt nicht: Ladungen im Stoff können sich verschieben, auch ganz ohne Moleküle. – Eine Anziehung allein sagt nicht, aus welchen Teilchen der Stoff besteht.
-  - ✗ Stimmt: Der Ballon macht aus den Atomen Dipol-Moleküle. – Entstehen neue Bindungen, nur weil ein Ballon in der Nähe ist? Denk an das Metallgitter.
+  - ✗ Das folgt nicht: Der Ballon zieht nur an, weil Aluminium magnetisch ist, nicht wegen Molekülen. – Aluminium haftet an keinem Magneten. Was kann sich in einem Metall bewegen?
+  - ✗ Das folgt: Der geladene Ballon macht aus den Atomen Dipol-Moleküle und zieht sie dann an. – Entstehen neue Bindungen, nur weil ein Ballon in der Nähe ist? Denk an das Metallgitter.
 - Lösung: Das folgt nicht: Ladungen im Stoff können sich verschieben, auch ganz ohne Moleküle.
 - Erklärung: Ein Versuch belegt nur, was er wirklich unterscheidet. Das gilt auch für den Wasserstrahl.
 - Link: [../?via=tutor#strahl-beweis](../?via=tutor#strahl-beweis)

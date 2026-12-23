@@ -58,9 +58,9 @@ Picture: Balloons tied together. Two lie in a line, three form a triangle, four 
 - **Electron pair repulsion**: Electron pairs around an atom repel each other and stay as far apart as possible.
 
 The balloons need room, so they avoid each other. Electron pairs do the same because they are all
-negatively charged. A double or triple line counts as one region. Four regions point to the corners of a
-**tetrahedron** (a solid with four corners and four triangular faces). With 3 bonds and 1 lone pair the atoms
-form a **shallow pyramid** with a triangular base.
+negatively charged. Everything at the middle atom that needs room like this is called a **region**: a bond
+(double or triple bonds too) or a lone pair. Four regions point to the corners of a **tetrahedron** (a solid
+with four corners and four triangular faces).
 
 **What you see:** a methane molecule CH₄. **What you use:** the arrows ← → ↑ ↓ turn it (also arrow keys or
 dragging), *Reset* restores the start.
@@ -91,7 +91,7 @@ Now you know the shape. Does every atom pull the electrons equally hard? That de
 
 ### Exercise ammoniak-form
 
-- Task: Phosphorus stands below nitrogen. In PH₃ the P atom has three bonds and one lone pair. What shape is the molecule?
+- Task: In PH₃ the P atom has three bonds and one lone pair. What shape is the molecule?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ A flat triangle with P in the middle. – That would be the shape without the lone pair. Does it need no room?
@@ -129,8 +129,9 @@ Now you know the shape. Does every atom pull the electrons equally hard? That de
 
 ### Exercise form-zuordnen
 
-- Task: Alex describes particles by their middle atom. Which shape belongs to each?
+- Task: Four new molecules; you know only the formula and the outer electrons. What shape is each?
 - Answer format: match each item on the left with one on the right
-- Solution: 4 bonds, 0 lone pairs – Tetrahedron; 3 bonds, 1 lone pair – Shallow pyramid; 2 bonds, 2 lone pairs – Bent; 2 double bonds, 0 lone pairs – Straight line
-- Explanation: First the regions, then the atoms.
+- Solution: SiH₄ (Si: 4 outer electrons) – Tetrahedron; NF₃ (N: 5, F: 7) – Shallow pyramid; SCl₂ (S: 6, Cl: 7) – Bent; CS₂ (C: 4, S: 6) – Straight line
+- Explanation: First the regions, then the atoms. No flat cross forms, because in space four regions get farther apart. A flat triangle needs three regions; NF₃ has four with its lone pair.
+- The app's hint: The atom named first sits in the middle. How many bonds does each outer atom need? How many lone pairs stay on the middle one?
 - Link: [../?via=tutor#form-zuordnen](../?via=tutor#form-zuordnen)

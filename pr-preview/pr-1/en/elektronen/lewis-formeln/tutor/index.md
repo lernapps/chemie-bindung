@@ -67,6 +67,9 @@ Interactive: Picture: Lewis structure of N₂ with three lines between the atoms
 How to draw one: add up the outer electrons of all atoms. Join the atoms with lines. Spread the remaining
 pairs until each atom counts eight (H: two). If that is not enough, lone pairs turn into a multiple bond.
 
+Example ethene C₂H₄: 4 + 4 + 4 × 1 = 12 electrons, so 6 pairs. Five lines join the atoms. The sixth pair goes
+to one C atom. Then the other C counts only six. So the pair moves between the C atoms: a double bond.
+
 **Remember: Remember**
 
 The strong triple bond in N₂ is hard to break. That is why nitrogen hardly reacts. Lone pairs belong in
@@ -116,7 +119,8 @@ charge. But a Lewis structure is flat. What does a water molecule look like in s
 - Task: Draw the Lewis structures on paper. What do you find in them?
 - Answer format: match each item on the left with one on the right
 - Solution: NH₃ (N: 5 outer electrons) – 4 lines, 1 of them a lone pair; CH₄ (C: 4) – 4 lines, no lone pair; HCl (Cl: 7) – 4 lines, 3 of them lone pairs; O₂ (O: 6) – 6 lines, 4 of them lone pairs
-- Explanation: H atoms never have lone pairs. Lone pairs sit on the other atoms.
+- Explanation: Three lines without a lone pair do not fit NH₃, because the pair on N is missing. Seven lines need 14 outer electrons, and none of these molecules has that many. H atoms never have lone pairs.
+- The app's hint: Add up all outer electrons; H brings one. Half of that is the number of lines. How many of them join atoms?
 - Link: [../?via=tutor#formeln-lesen](../?via=tutor#formeln-lesen)
 
 ### Exercise wasserstoffperoxid-zeichnen

@@ -46,7 +46,7 @@ water is bent, carbon dioxide is straight.
 
 ### What you observe
 
-Alex rubs a balloon on their hair and holds it next to a thin stream of water. Guess first: does anything
+Alex rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
 happen? Try it yourself at the tap. The result is
 shown with the explanation.
 
@@ -75,6 +75,8 @@ In each picture press *Electronegativity*, then *Partial charges*. Compare water
 Interactive: Picture: water with O (3.4) δ− and two H (2.2) δ+.
 
 Interactive: Picture: CO₂ is straight. Both O are δ−, C is δ+. The charges balance out.
+
+- **Partial charge**: The small charge δ+ or δ− on an atom whose bond is polar.
 
 - **Dipole**: A molecule in which the centre of the positive and the centre of the negative partial charges lie in different places.
 
@@ -141,9 +143,10 @@ Water molecules have a δ− side and δ+ sides. What happens when they come clo
 - Task: Alex holds the rubbed balloon next to a small ball of aluminium foil on a thread. It is attracted. Alex says this proves that aluminium is made of dipole molecules. What do you reply?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ True: only dipoles can be attracted. – Think about what can move inside a metal.
+  - ✗ That follows: only things made of dipoles are attracted, and the ball is attracted. – Think about what can move inside a metal.
   - ✓ That does not follow: charges in a substance can shift, even without any molecules. – Attraction alone does not tell which particles a substance is made of.
-  - ✗ True: the balloon turns the atoms into dipole molecules. – Do new bonds form just because a balloon is near? Think of the metal lattice.
+  - ✗ That does not follow: the balloon attracts it only because aluminium is magnetic, not because of molecules. – Aluminium does not stick to a magnet. What can move inside a metal?
+  - ✗ That follows: the charged balloon turns the atoms into dipole molecules and then attracts them. – Do new bonds form just because a balloon is near? Think of the metal lattice.
 - Solution: That does not follow: charges in a substance can shift, even without any molecules.
 - Explanation: An experiment only shows what it can actually tell apart. That holds for the water stream too.
 - Link: [../?via=tutor#strahl-beweis](../?via=tutor#strahl-beweis)

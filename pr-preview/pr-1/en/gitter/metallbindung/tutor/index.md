@@ -63,7 +63,7 @@ Magnesium gives two electrons per atom, aluminium three. The picture shows a met
 
 Interactive: Picture: atomic cores (+) in a regular pattern, with freely moving electrons (−) between them.
 
-If you apply a voltage, the free electrons move through the piece: a current flows. Now the hammer. Press *Strike* and watch the upper layers. Compare with salt: what lies next to what after the shift?
+If you apply a voltage, the free electrons move through the piece: a current flows. In molten metal the electrons stay free too. Now the hammer. Press *Strike* and watch the upper layers. Compare with salt: what lies next to what after the shift?
 
 Interactive: Picture: the upper layers shift. The sea of electrons still surrounds all the cores, nothing breaks.
 
@@ -75,11 +75,13 @@ A metal can be shaped because each atomic core has the same surroundings again a
 
 - Exercise `metall-leitet` (below)
 
+- Exercise `rumpf-zahl` (below)
+
 - Exercise `blech-kette` (below)
 
 - Exercise `metall-beobachtung` (below)
 
-- Exercise `rumpf-zahl` (below)
+- Exercise `zwei-unbekannte` (below)
 
 Back to the substance: salt is brittle and metal can be shaped because their particles behave differently when shifted. How do ions form in the first place, and what do atoms do that form no ions? The next chapter answers that.
 
@@ -96,6 +98,18 @@ Back to the substance: salt is brittle and metal can be shaped because their par
 - Solution: Tin heated so strongly that it is liquid; A solid piece of zinc; A thin sheet of aluminium foil
 - Explanation: For a current, charged particles must be able to move. In a metal these are electrons.
 - Link: [../?via=tutor#metall-leitet](../?via=tutor#metall-leitet)
+
+### Exercise rumpf-zahl
+
+- Task: In a piece of aluminium the sea of electrons consists of 1200 electrons. Each atom has given up three. How many atomic cores are there?
+- Answer format: type a number
+- Solution: 400
+- Explanation: One core per atom, three electrons per core.
+- The app's hint: How many electrons come from each core?
+- Typical mistakes and what the app says:
+  - 3600: You multiplied. One core stands for several electrons.
+  - 1200: These are the electrons. Each core gave up more than one.
+- Link: [../?via=tutor#rumpf-zahl](../?via=tutor#rumpf-zahl)
 
 ### Exercise blech-kette
 
@@ -115,17 +129,19 @@ Back to the substance: salt is brittle and metal can be shaped because their par
 - Task: Substance and particles. Which explanation belongs to which observation?
 - Answer format: match each item on the left with one on the right
 - Solution: Solid copper conducts electricity. – Negative particles can move through the whole piece.; A strip of aluminium can be bent. – After sliding, the surroundings are as before.; A salt crystal shatters. – After sliding, neighbours push apart.; An iron nail has no overall charge. – Plus and minus are there in equal amounts.
-- Explanation: You explain what you see in the substance with cores, electrons and ions.
+- Explanation: It is the substance that can be shaped, not the atom. Outer electrons belong to no single atom. In a current they move; the atomic cores stay in place.
+- The app's hint: Check: is it the substance that is soft, or the atom? Does an outer electron still belong to one atom? Which particles move in a current?
 - Link: [../?via=tutor#metall-beobachtung](../?via=tutor#metall-beobachtung)
 
-### Exercise rumpf-zahl
+### Exercise zwei-unbekannte
 
-- Task: In a piece of aluminium the sea of electrons consists of 1200 electrons. Each atom has given up three. How many atomic cores are there?
-- Answer format: type a number
-- Solution: 400
-- Explanation: One core per atom, three electrons per core.
-- The app's hint: How many electrons come from each core?
-- Typical mistakes and what the app says:
-  - 3600: You multiplied. One core stands for several electrons.
-  - 1200: These are the electrons. Each core gave up more than one.
-- Link: [../?via=tutor#rumpf-zahl](../?via=tutor#rumpf-zahl)
+- Task: Two unknown solids. A conducts when solid and when molten, and gets flatter under the hammer. B does not conduct when solid, but does when molten, and shatters. Which explanation fits both?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Both conduct when molten, so both are made of ions. In A the ions hold more tightly, so A does not shatter. – A already conducts as a solid. Can ions move in a solid lattice?
+  - ✓ In A electrons are free and still hold it together after a shift. In B ions can move only in the melt; when shifted they repel. – This gives a reason for every finding.
+  - ✗ Electrons are free in A and in B. In B they leave their places when hit, so only B shatters. – If electrons were free in B, what would the lamp show for the solid?
+  - ✗ In A the atomic cores travel when a current flows, so A gets flat. In B electrons come free only on melting. – Check which particles move in a metal and which in a molten salt.
+- Solution: In A electrons are free and still hold it together after a shift. In B ions can move only in the melt; when shifted they repel.
+- Explanation: Ask for every finding: which charged particles can move, and what lies next to what after the shift?
+- Link: [../?via=tutor#zwei-unbekannte](../?via=tutor#zwei-unbekannte)

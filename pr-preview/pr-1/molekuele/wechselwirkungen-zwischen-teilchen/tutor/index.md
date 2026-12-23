@@ -73,6 +73,8 @@ geordnet. Van-der-Waals-Kräfte wachsen mit der Größe.
 2. **Dipol-Dipol-Kräfte:** zusätzlich bei Dipolen.
 3. **Wasserstoffbrücken:** ein besonders starker Fall davon.
 
+Ein Wasser-Molekül kann bis zu vier Wasserstoffbrücken bilden, weil es zwei H-Atome und zwei freie Paare hat.
+
 Alle sind viel schwächer als die Bindung **im** Molekül. Beim Sieden trennen sich Moleküle voneinander. Die
 Bindungen im Molekül bleiben: Der Dampf besteht aus Wasser-Molekülen.
 
@@ -87,9 +89,9 @@ sie zu trennen.
 
 - Aufgabe `sieden-was-trennt` (unten)
 
-- Aufgabe `schwefelwasserstoff-kette` (unten)
-
 - Aufgabe `kraft-zuordnen` (unten)
+
+- Aufgabe `schwefelwasserstoff-kette` (unten)
 
 **Warum ist Wasser flüssig?** Bei Raumtemperatur reichen die Stöße nicht, um alle Wasserstoffbrücken zwischen
 den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten aneinander vorbei.
@@ -120,9 +122,18 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 - Erklärung: Sieden betrifft die Anziehung zwischen den Teilchen.
 - Link: [../?via=tutor#sieden-was-trennt](../?via=tutor#sieden-was-trennt)
 
+### Aufgabe kraft-zuordnen
+
+- Aufgabe: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Methan ist schon bei −162 °C gasförmig. – Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.; Wasser ist flüssig. – Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.; Wasserdampf kondensiert zu Wasser. – Teilchen, die ganz geblieben sind, finden wieder zueinander.; Ammoniak siedet viel höher als Methan. – Am N sitzt ein freies Paar: Auch hier entstehen Wasserstoffbrücken.
+- Erklärung: Die Bindungen im Molekül bleiben beim Sieden ganz, sie erklären den Unterschied nicht. Ein einzelnes Molekül ist nie flüssig, erst der Stoff aus sehr vielen.
+- Tipp der App: Frage: Ändert sich beim Sieden oder Kondensieren etwas in den Molekülen oder nur zwischen ihnen?
+- Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)
+
 ### Aufgabe schwefelwasserstoff-kette
 
-- Aufgabe: Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C. Welche Kette erklärt das?
+- Aufgabe: Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,2). Welche Kette erklärt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die S–H-Bindungen sind schwächer als O–H → sie brechen schon bei wenig Wärme → einzelne Atome entweichen als Gas → niedrige Siedetemperatur. – Beim Sieden bleiben die Bindungen im Molekül. Welche Kräfte werden überwunden?
@@ -132,11 +143,3 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 - Lösung: S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur.
 - Erklärung: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
-
-### Aufgabe kraft-zuordnen
-
-- Aufgabe: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Methan ist schon bei −162 °C gasförmig. – Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.; Wasser ist flüssig. – Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.; Wasserdampf kondensiert zu Wasser. – Teilchen, die ganz geblieben sind, finden wieder zueinander.
-- Erklärung: Der Zustand des Stoffs kommt von der Anziehung zwischen den Teilchen.
-- Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)

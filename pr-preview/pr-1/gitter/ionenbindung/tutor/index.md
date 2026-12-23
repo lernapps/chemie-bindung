@@ -75,13 +75,13 @@ Ionenbindung: Plus und Minus ziehen sich nach allen Seiten an, weil die Ladung e
 
 - Aufgabe `salze-erkennen` (unten)
 
-- Aufgabe `formel-ausgleich` (unten)
-
-- Aufgabe `aluminiumoxid-zahl` (unten)
-
 - Aufgabe `ein-oder-viele` (unten)
 
+- Aufgabe `formel-ausgleich` (unten)
+
 - Aufgabe `calciumfluorid-zahl` (unten)
+
+- Aufgabe `aluminiumoxid-zahl` (unten)
 
 Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Schlag zerspringt, zeigt das Ionengitter.
 
@@ -100,6 +100,19 @@ Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Sc
 - Erklärung: Sieh dir die Elemente an: Metall und Nichtmetall zusammen geben meist ein Salz.
 - Link: [../?via=tutor#salze-erkennen](../?via=tutor#salze-erkennen)
 
+### Aufgabe ein-oder-viele
+
+- Aufgabe: In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Zum linken: Es entstand zusammen mit ihm. – Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?
+  - ✓ Zu keinem allein: Beide ziehen es gleich stark an. – Gleiche Ladung, gleicher Abstand, gleiche Anziehung.
+  - ✗ Zu dem, mit dem es ein NaCl-Molekül bildet. – NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht.
+  - ✗ Es pendelt: erst zum einen, dann zum anderen. – Die Anziehung wirkt von beiden Seiten zur selben Zeit.
+- Lösung: Zu keinem allein: Beide ziehen es gleich stark an.
+- Erklärung: Die Anziehung wirkt nach allen Seiten.
+- Link: [../?via=tutor#ein-oder-viele](../?via=tutor#ein-oder-viele)
+
 ### Aufgabe formel-ausgleich
 
 - Aufgabe: Ionen: K⁺, Na⁺, Mg²⁺, Ca²⁺, Al³⁺, F⁻, Cl⁻, O²⁻. Bei welchen Formeln heben sich die Ladungen auf?
@@ -115,6 +128,18 @@ Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Sc
 - Erklärung: Anzahl mal Ladung muss für beide Ionensorten gleich sein.
 - Link: [../?via=tutor#formel-ausgleich](../?via=tutor#formel-ausgleich)
 
+### Aufgabe calciumfluorid-zahl
+
+- Aufgabe: Calciumfluorid besteht aus Ca²⁺ und F⁻. Eine Probe enthält 50 F⁻. Wie viele Ca²⁺ enthält sie?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 25
+- Erklärung: Die Ladungen müssen sich aufheben.
+- Tipp der App: Wie viele F⁻ braucht ein einziges Ca²⁺?
+- Typische Fehler und was die App sagt:
+  - 50: Ein Ca²⁺ trägt zwei Plus, ein F⁻ nur ein Minus. Wie viele F⁻ gleicht eines aus?
+  - 100: Du hast verdoppelt. Von welchem Ion braucht man weniger?
+- Link: [../?via=tutor#calciumfluorid-zahl](../?via=tutor#calciumfluorid-zahl)
+
 ### Aufgabe aluminiumoxid-zahl
 
 - Aufgabe: Ein Kristall aus Aluminiumoxid (Al³⁺ und O²⁻) enthält 30 Al³⁺. Wie viele O²⁻ enthält er?
@@ -128,28 +153,3 @@ Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Sc
   - 90: 90 sind die positiven Ladungen. Wie viele O²⁻ tragen zusammen so viel Minus?
   - 60: Du hast mit 2 malgenommen. Rechne zuerst alle positiven Ladungen aus, dann teile durch die Ladung von O²⁻.
 - Link: [../?via=tutor#aluminiumoxid-zahl](../?via=tutor#aluminiumoxid-zahl)
-
-### Aufgabe ein-oder-viele
-
-- Aufgabe: In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zum linken: Es entstand zusammen mit ihm. – Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?
-  - ✓ Zu keinem allein: Beide ziehen es gleich stark an. – Gleiche Ladung, gleicher Abstand, gleiche Anziehung.
-  - ✗ Zu dem, mit dem es ein NaCl-Molekül bildet. – NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht.
-  - ✗ Es pendelt: erst zum einen, dann zum anderen. – Die Anziehung wirkt von beiden Seiten zur selben Zeit.
-- Lösung: Zu keinem allein: Beide ziehen es gleich stark an.
-- Erklärung: Die Anziehung wirkt nach allen Seiten.
-- Link: [../?via=tutor#ein-oder-viele](../?via=tutor#ein-oder-viele)
-
-### Aufgabe calciumfluorid-zahl
-
-- Aufgabe: Calciumfluorid besteht aus Ca²⁺ und F⁻. Eine Probe enthält 50 F⁻. Wie viele Ca²⁺ enthält sie?
-- Antwortformat: eine Zahl eintippen
-- Lösung: 25
-- Erklärung: Die Ladungen müssen sich aufheben.
-- Tipp der App: Wie viele F⁻ braucht ein einziges Ca²⁺?
-- Typische Fehler und was die App sagt:
-  - 50: Ein Ca²⁺ trägt zwei Plus, ein F⁻ nur ein Minus. Wie viele F⁻ gleicht eines aus?
-  - 100: Du hast verdoppelt. Von welchem Ion braucht man weniger?
-- Link: [../?via=tutor#calciumfluorid-zahl](../?via=tutor#calciumfluorid-zahl)

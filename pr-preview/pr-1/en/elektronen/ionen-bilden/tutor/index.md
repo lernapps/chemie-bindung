@@ -71,20 +71,20 @@ has 18: **Cl⁻**, the chloride ion.
 
 **Remember: Remember**
 
-Metal atoms give away outer electrons, nonmetal atoms take them in. The charge appears because only the
+Metal atoms give away outer electrons, non-metal atoms take them in. The charge appears because only the
 number of electrons changes. The protons stay.
 
 ### Practice
 
 - Exercise `magnesium-chlor` (below)
 
-- Exercise `sauerstoff-elektronen` (below)
-
 - Exercise `schwefel-ladung` (below)
+
+- Exercise `sauerstoff-elektronen` (below)
 
 - Exercise `natrium-ion` (below)
 
-Nonmetal atoms readily take in electrons. But what if two nonmetal atoms meet and neither gives any away? The next page answers that.
+Non-metal atoms readily take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.
 
 ### Exercise magnesium-chlor
 
@@ -99,22 +99,9 @@ Nonmetal atoms readily take in electrons. But what if two nonmetal atoms meet an
 - Explanation: As many electrons are taken in as are given away.
 - Link: [../?via=tutor#magnesium-chlor](../?via=tutor#magnesium-chlor)
 
-### Exercise sauerstoff-elektronen
-
-- Task: An oxygen atom has 8 protons and 6 outer electrons. How many electrons does its ion have altogether?
-- Answer format: type a number
-- Solution: 10
-- Explanation: A nonmetal atom fills up its shell. The number of protons stays.
-- The app's hint: Does an atom with six outer electrons give away or take in?
-- Typical mistakes and what the app says:
-  - 8: That is what the neutral atom has. In the ion something is added or removed.
-  - 2: That is the number of electrons that move. The question asks for all electrons of the ion.
-  - 6: There are inner electrons besides the outer ones. And the atom takes in more.
-- Link: [../?via=tutor#sauerstoff-elektronen](../?via=tutor#sauerstoff-elektronen)
-
 ### Exercise schwefel-ladung
 
-- Task: A sulfur atom has 6 outer electrons. What charge does its ion have? Give the number with its sign.
+- Task: A sulfur atom has 6 outer electrons. What charge does its ion have? Give the number, sign first, for example +1.
 - Answer format: type a number
 - Solution: -2
 - Explanation: Each extra electron brings one negative charge.
@@ -124,6 +111,19 @@ Nonmetal atoms readily take in electrons. But what if two nonmetal atoms meet an
   - 6: Giving away six electrons takes much more than the other way.
   - -6: The atom already has six. How many are added?
 - Link: [../?via=tutor#schwefel-ladung](../?via=tutor#schwefel-ladung)
+
+### Exercise sauerstoff-elektronen
+
+- Task: An oxygen atom has 8 protons and 6 outer electrons. How many electrons does its ion have altogether?
+- Answer format: type a number
+- Solution: 10
+- Explanation: A non-metal atom fills up its shell. The number of protons stays.
+- The app's hint: Does an atom with six outer electrons give away or take in?
+- Typical mistakes and what the app says:
+  - 8: That is what the neutral atom has. In the ion something is added or removed.
+  - 2: That is the number of electrons that move. The question asks for all electrons of the ion.
+  - 6: There are inner electrons besides the outer ones. And the atom takes in more.
+- Link: [../?via=tutor#sauerstoff-elektronen](../?via=tutor#sauerstoff-elektronen)
 
 ### Exercise natrium-ion
 

@@ -72,7 +72,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe ammoniak-form der Seite „Räumlicher Bau von Molekülen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe bereiche-zaehlen der Seite „Räumlicher Bau von Molekülen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe form-zuordnen der Seite „Räumlicher Bau von Molekülen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe ammoniak-ladung der Seite „Partialladungen und Dipole“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe welche-dipole der Seite „Partialladungen und Dipole“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe bruecke-bild der Seite „Zwischenmolekulare Wechselwirkungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -39,9 +39,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Covalent bonding”
 
-How nonmetal atoms share pairs of electrons and form molecules.
+How non-metal atoms share pairs of electrons and form molecules.
 
-By the end you can explain why **nonmetal atoms** share pairs of electrons. You know already: atoms tend
+By the end you can explain why **non-metal atoms** share pairs of electrons. You know already: atoms tend
 towards a shell like a **noble gas** (eight outer electrons, two for hydrogen). In salt, electrons move across
 for that.
 
@@ -71,7 +71,7 @@ Interactive: Picture: two oxygen atoms share two pairs of electrons, a double bo
 
 **Remember: Remember**
 
-Nonmetal atoms share electrons because all of them are short of some: shared pairs fill both shells. No
+Non-metal atoms share electrons because all of them are short of some: shared pairs fill both shells. No
 electron moves over completely, so no ions form.
 
 ### Practice
@@ -93,8 +93,8 @@ Counting dots soon gets confusing. Chemists draw it in a shorter way. The Lewis 
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Sodium and fluorine – Sodium is a metal. What does a metal atom do with its outer electron?
   - ✗ Magnesium and oxygen – Oxygen can share, but what kind of element is magnesium?
-  - ✓ Nitrogen and hydrogen – Both are nonmetals and both are short of electrons.
-  - ✗ Potassium and chlorine – Chlorine shares with chlorine. Is potassium a nonmetal too?
+  - ✓ Nitrogen and hydrogen – Both are non-metals and both are short of electrons.
+  - ✗ Potassium and chlorine – Chlorine shares with chlorine. Is potassium a non-metal too?
 - Solution: Nitrogen and hydrogen
 - Explanation: The kind of elements decides whether electrons move or are shared.
 - Link: [../?via=tutor#wer-teilt](../?via=tutor#wer-teilt)
@@ -130,7 +130,7 @@ Counting dots soon gets confusing. Chemists draw it in a shorter way. The Lewis 
 - Task: In the molecule HCl an H atom (1 outer electron) and a Cl atom (7) are joined. What is true?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The H atom gives its electron away. H⁺ and Cl⁻ form. – That happens between a metal and a nonmetal. Are H and Cl such a pair?
+  - ✗ The H atom gives its electron away. H⁺ and Cl⁻ form. – That happens between a metal and a non-metal. Are H and Cl such a pair?
   - ✓ The H atom counts two electrons. – Its own and one from chlorine, as a shared pair.
   - ✓ The Cl atom counts eight electrons. – It has six of its own and shares two.
   - ✗ The two atoms share eight electrons. – How many electrons is each of them short? That many pairs are shared.

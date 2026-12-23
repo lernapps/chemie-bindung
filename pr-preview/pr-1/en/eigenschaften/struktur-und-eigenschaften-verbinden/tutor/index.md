@@ -98,10 +98,10 @@ temperature because hydrogen bonds hold the molecules together without fixing th
 
 ### Exercise schmelz-kette
 
-- Task: Substance P melts at 44 °C and is the same again after setting. Substance Q melts only at 747 °C and conducts only when molten or dissolved. Which explanation fits?
+- Task: Substance P melts at 44 °C and is the same again after solidifying. Substance Q melts only at 747 °C and conducts only when molten or dissolved. Which explanation fits?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ In P the atoms inside a molecule hold weakly and part at 44 °C. In Q the atoms inside a molecule hold tightly. – P is the same substance after setting. So what can have come apart?
+  - ✗ In P the atoms inside a molecule hold weakly and part at 44 °C. In Q the atoms inside a molecule hold tightly. – P is the same substance after solidifying. So what can have come apart?
   - ✓ In P whole molecules attract each other only weakly. In Q ions attract strongly in all directions. – The attraction between the particles decides, and ions explain the conduction.
   - ✗ In P the molecules are bigger and so easier to separate. In Q they are small and hold tightly. – Bigger molecules actually attract each other more. And what in Q conducts when molten?
 - Solution: In P whole molecules attract each other only weakly. In Q ions attract strongly in all directions.
@@ -137,8 +137,9 @@ temperature because hydrogen bonds hold the molecules together without fixing th
 
 ### Exercise bau-profil
 
-- Task: Three new substances. Which properties fit which structure?
+- Task: Four new substances of which you know only the structure. Which set of properties fits which?
 - Answer format: match each item on the left with one on the right
-- Solution: Lattice of Na⁺ and F⁻ – melts very hot, conducts only when mobile; Atomic cores with a sea of electrons – shiny, conducts solid, can be rolled; Small molecules without partial charges – a gas at room temperature, does not conduct
-- Explanation: First the particles, then how they hold together, then whether charges can move.
+- Solution: Lattice of Mg²⁺ and O²⁻ – melts hot, barely dissolves; Small molecules with an O-H group – liquid, mixes, barely conducts; Long chains of C and H only – soft, insoluble, no current; Atomic cores in a sea of electrons – conducts solid, can be rolled
+- Explanation: Dissolving does not mean conducting: that needs ions. Not every salt dissolves well. What conducts as a solid has free electrons, and such a metal does not shatter.
+- The app's hint: Ask for each substance: which particles are they, how strongly do they hold, what can move, and can water get hold?
 - Link: [../?via=tutor#bau-profil](../?via=tutor#bau-profil)

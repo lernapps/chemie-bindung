@@ -63,7 +63,7 @@ Magnesium gibt je Atom zwei Elektronen ab, Aluminium drei. Das Bild zeigt ein Me
 
 Interaktiv: Bild: Regelmäßig angeordnete Atomrümpfe (+), dazwischen frei bewegliche Elektronen (−).
 
-Legt man eine Spannung an, wandern die freien Elektronen durch das Stück: Strom fließt. Jetzt der Hammer. Tippe auf *Zuschlagen* und achte auf die oberen Schichten. Vergleiche mit dem Salz: Was liegt nach dem Verschieben nebeneinander?
+Legt man eine Spannung an, wandern die freien Elektronen durch das Stück: Strom fließt. Auch im geschmolzenen Metall bleiben die Elektronen frei. Jetzt der Hammer. Tippe auf *Zuschlagen* und achte auf die oberen Schichten. Vergleiche mit dem Salz: Was liegt nach dem Verschieben nebeneinander?
 
 Interaktiv: Bild: Die oberen Schichten verschieben sich. Das Elektronengas umgibt weiter alle Rümpfe, nichts bricht.
 
@@ -75,11 +75,13 @@ Metall ist verformbar, weil jeder Atomrumpf nach dem Verschieben wieder dieselbe
 
 - Aufgabe `metall-leitet` (unten)
 
+- Aufgabe `rumpf-zahl` (unten)
+
 - Aufgabe `blech-kette` (unten)
 
 - Aufgabe `metall-beobachtung` (unten)
 
-- Aufgabe `rumpf-zahl` (unten)
+- Aufgabe `zwei-unbekannte` (unten)
 
 Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen beim Verschieben verschieden verhalten. Wie entstehen Ionen überhaupt, und was tun Atome, die keine Ionen bilden? Das klärt das nächste Kapitel.
 
@@ -96,6 +98,18 @@ Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen 
 - Lösung: Zinn, so stark erhitzt, dass es flüssig ist; Ein festes Stück Zink; Eine dünne Folie aus Aluminium
 - Erklärung: Für Strom müssen geladene Teilchen wandern können. Im Metall sind das Elektronen.
 - Link: [../?via=tutor#metall-leitet](../?via=tutor#metall-leitet)
+
+### Aufgabe rumpf-zahl
+
+- Aufgabe: In einem Stück Aluminium besteht das Elektronengas aus 1200 Elektronen. Jedes Atom hat drei abgegeben. Wie viele Atomrümpfe sind es?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 400
+- Erklärung: Ein Rumpf je Atom, drei Elektronen je Rumpf.
+- Tipp der App: Wie viele Elektronen gehören zu jedem Rumpf?
+- Typische Fehler und was die App sagt:
+  - 3600: Du hast malgenommen. Ein Rumpf steht für mehrere Elektronen.
+  - 1200: Das sind die Elektronen. Jeder Rumpf hat mehr als eines abgegeben.
+- Link: [../?via=tutor#rumpf-zahl](../?via=tutor#rumpf-zahl)
 
 ### Aufgabe blech-kette
 
@@ -115,17 +129,19 @@ Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen 
 - Aufgabe: Stoff und Teilchen. Welche Erklärung gehört zu welcher Beobachtung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Festes Kupfer leitet Strom. – Negative Teilchen sind im ganzen Stück beweglich.; Ein Streifen Alublech lässt sich biegen. – Nach dem Rutschen ist die Umgebung wie vorher.; Ein Salzkristall zerspringt. – Nach dem Rutschen drängen Nachbarn auseinander.; Ein Eisennagel ist nach außen ungeladen. – Plus und Minus sind in gleicher Menge da.
-- Erklärung: Was du am Stoff siehst, erklärst du mit Rümpfen, Elektronen und Ionen.
+- Erklärung: Verformbar ist der Stoff, nicht das Atom. Die Außenelektronen gehören keinem Atom mehr. Bei Strom wandern sie, die Atomrümpfe bleiben an ihren Plätzen.
+- Tipp der App: Prüfe: Ist der Stoff weich oder das Atom? Gehört ein Außenelektron noch zu einem Atom? Welche Teilchen wandern bei Strom?
 - Link: [../?via=tutor#metall-beobachtung](../?via=tutor#metall-beobachtung)
 
-### Aufgabe rumpf-zahl
+### Aufgabe zwei-unbekannte
 
-- Aufgabe: In einem Stück Aluminium besteht das Elektronengas aus 1200 Elektronen. Jedes Atom hat drei abgegeben. Wie viele Atomrümpfe sind es?
-- Antwortformat: eine Zahl eintippen
-- Lösung: 400
-- Erklärung: Ein Rumpf je Atom, drei Elektronen je Rumpf.
-- Tipp der App: Wie viele Elektronen gehören zu jedem Rumpf?
-- Typische Fehler und was die App sagt:
-  - 3600: Du hast malgenommen. Ein Rumpf steht für mehrere Elektronen.
-  - 1200: Das sind die Elektronen. Jeder Rumpf hat mehr als eines abgegeben.
-- Link: [../?via=tutor#rumpf-zahl](../?via=tutor#rumpf-zahl)
+- Aufgabe: Zwei unbekannte feste Stoffe. A leitet fest und geschmolzen und wird unter dem Hammer flacher. B leitet fest nicht, aber geschmolzen, und zerspringt. Welche Erklärung passt zu beiden?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Beide leiten geschmolzen, also sind beide aus Ionen. In A halten die Ionen fester, darum zerspringt A nicht. – A leitet schon fest. Können Ionen in einem festen Gitter wandern?
+  - ✓ In A sind Elektronen frei und halten auch nach dem Verschieben zusammen. In B wandern Ionen erst in der Schmelze, verschoben stoßen sie sich ab. – Jeder Befund hat so seinen Grund.
+  - ✗ In A und in B sind Elektronen frei. In B verlassen sie beim Schlag ihre Plätze, darum zerspringt nur B. – Wären in B Elektronen frei, was müsste die Lampe beim festen Stoff zeigen?
+  - ✗ In A wandern beim Strom die Atomrümpfe, darum wird A flach. In B werden erst beim Schmelzen Elektronen frei. – Prüfe, welche Teilchen im Metall wandern und welche in einer Salzschmelze.
+- Lösung: In A sind Elektronen frei und halten auch nach dem Verschieben zusammen. In B wandern Ionen erst in der Schmelze, verschoben stoßen sie sich ab.
+- Erklärung: Frage bei jedem Befund: Welche geladenen Teilchen können wandern, und was liegt nach dem Verschieben nebeneinander?
+- Link: [../?via=tutor#zwei-unbekannte](../?via=tutor#zwei-unbekannte)

@@ -73,6 +73,8 @@ strong. Van der Waals forces grow with size.
 2. **Dipole-dipole forces:** in addition, between dipoles.
 3. **Hydrogen bonds:** an especially strong case of these.
 
+A water molecule can form up to four hydrogen bonds, because it has two H atoms and two lone pairs.
+
 All are much weaker than the bond **inside** a molecule. When water boils, molecules part from each other.
 The bonds inside stay: steam consists of water molecules.
 
@@ -87,9 +89,9 @@ is needed to part them.
 
 - Exercise `sieden-was-trennt` (below)
 
-- Exercise `schwefelwasserstoff-kette` (below)
-
 - Exercise `kraft-zuordnen` (below)
+
+- Exercise `schwefelwasserstoff-kette` (below)
 
 **Why is water a liquid?** At room temperature the collisions are not enough to break all hydrogen bonds between
 the molecules. The molecules stay close and slide past one another.
@@ -120,9 +122,18 @@ the molecules. The molecules stay close and slide past one another.
 - Explanation: Boiling concerns the attraction between particles.
 - Link: [../?via=tutor#sieden-was-trennt](../?via=tutor#sieden-was-trennt)
 
+### Exercise kraft-zuordnen
+
+- Task: Substance and particles. Which explanation fits which observation?
+- Answer format: match each item on the left with one on the right
+- Solution: Methane is already a gas at −162 °C. – Only very weak forces act between the non-polar particles.; Water is a liquid. – Each particle can form several bridges to its neighbours.; Steam condenses to water. – Particles that stayed whole come together again.; Ammonia boils much higher than methane. – The N has a lone pair: hydrogen bonds form here too.
+- Explanation: The bonds inside the molecule stay whole on boiling, so they do not explain the difference. A single molecule is never liquid; only the substance made of very many is.
+- The app's hint: Ask: when something boils or condenses, does anything change inside the molecules, or only between them?
+- Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)
+
 ### Exercise schwefelwasserstoff-kette
 
-- Task: Hydrogen sulfide H₂S is bent like water but boils at −60 °C. Which chain explains this?
+- Task: Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.2). Which chain explains this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The S–H bonds are weaker than O–H → they break with little heat → single atoms escape as a gas → low boiling temperature. – Bonds inside the molecule stay when boiling. Which forces are overcome?
@@ -132,11 +143,3 @@ the molecules. The molecules stay close and slide past one another.
 - Solution: S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature.
 - Explanation: Compare the partial charges first, then the kind of attraction.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
-
-### Exercise kraft-zuordnen
-
-- Task: Substance and particles. Which explanation fits which observation?
-- Answer format: match each item on the left with one on the right
-- Solution: Methane is already a gas at −162 °C. – Only very weak forces act between the non-polar particles.; Water is a liquid. – Each particle can form several bridges to its neighbours.; Steam condenses to water. – Particles that stayed whole come together again.
-- Explanation: The state of the substance comes from the attraction between particles.
-- Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)

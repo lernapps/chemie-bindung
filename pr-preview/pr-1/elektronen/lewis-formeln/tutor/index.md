@@ -67,6 +67,10 @@ Interaktiv: Bild: Lewis-Formel von N₂ mit drei Strichen zwischen den Atomen un
 So zeichnest du: Außenelektronen aller Atome zusammenzählen. Atome durch Striche verbinden. Die übrigen Paare
 verteilen, bis jedes Atom acht zählt (H: zwei). Reicht es nicht, wird aus freien Paaren eine Mehrfachbindung.
 
+Beispiel Ethen C₂H₄: 4 + 4 + 4 × 1 = 12 Elektronen, also 6 Paare. Fünf Striche verbinden die Atome. Das
+sechste Paar kommt an ein C-Atom. Dann zählt das andere C nur sechs. Deshalb wandert das Paar zwischen die
+C-Atome: eine Doppelbindung.
+
 **Merke: Merke**
 
 Die starke Dreifachbindung in N₂ ist schwer zu trennen. Deshalb reagiert Stickstoff kaum. Freie Paare
@@ -116,7 +120,8 @@ Molekülen. Doch eine Lewis-Formel ist flach. Wie sieht ein Wasser-Molekül im R
 - Aufgabe: Zeichne die Lewis-Formeln auf Papier. Was findest du darin?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: NH₃ (N: 5 Außenelektronen) – 4 Striche, davon 1 freies Paar; CH₄ (C: 4) – 4 Striche, kein freies Paar; HCl (Cl: 7) – 4 Striche, davon 3 freie Paare; O₂ (O: 6) – 6 Striche, davon 4 freie Paare
-- Erklärung: H-Atome haben nie freie Paare. Die freien Paare sitzen an den anderen Atomen.
+- Erklärung: Drei Striche ohne freies Paar passen zu NH₃ nicht, weil das Paar am N fehlt. Sieben Striche brauchen 14 Außenelektronen, keines dieser Moleküle hat so viele. H-Atome haben nie freie Paare.
+- Tipp der App: Zähle alle Außenelektronen, H bringt eines mit. Die Hälfte davon sind die Striche. Wie viele davon verbinden Atome?
 - Link: [../?via=tutor#formeln-lesen](../?via=tutor#formeln-lesen)
 
 ### Aufgabe wasserstoffperoxid-zeichnen

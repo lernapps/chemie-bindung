@@ -76,4 +76,4 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A3: exercise verschiebung-bricht of the page “Ionic lattice” (always the same task, on its page too: right may be remembered)
 - A4: exercise paare-zaehlen of the page “Ionic lattice” (always the same task, on its page too: right may be remembered)
 - A5: exercise blech-kette of the page “Metallic bonding” (always the same task, on its page too: right may be remembered)
-- A6: exercise rumpf-zahl of the page “Metallic bonding” (always the same task, on its page too: right may be remembered)
+- A6: exercise zwei-unbekannte of the page “Metallic bonding” (always the same task, on its page too: right may be remembered)

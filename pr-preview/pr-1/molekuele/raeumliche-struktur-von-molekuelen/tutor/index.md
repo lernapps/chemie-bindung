@@ -58,9 +58,9 @@ Bild: Zusammengeknotete Ballons. Zwei liegen in einer Linie, drei bilden ein Dre
 - **Elektronenpaar-Abstoßung**: Elektronenpaare um ein Atom stoßen sich ab und halten möglichst großen Abstand.
 
 Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie alle
-negativ geladen sind. Ein Doppel- oder Dreifachstrich zählt dabei wie ein Bereich. Vier Bereiche zeigen in
-die Ecken eines **Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen). Bei 3 Bindungen und
-1 freien Paar bilden die Atome eine **flache Pyramide** mit dreieckigem Boden.
+negativ geladen sind. Alles, was am mittleren Atom so Platz braucht, heißt hier **Bereich**: eine Bindung
+(auch eine doppelte oder dreifache) oder ein freies Paar. Vier Bereiche zeigen in die Ecken eines
+**Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen).
 
 **Das siehst du:** ein Methan-Molekül CH₄. **Das bedienst du:** Die Pfeile ← → ↑ ↓ drehen es (auch mit den
 Pfeiltasten oder durch Ziehen), *Zurücksetzen* stellt den Anfang her.
@@ -91,7 +91,7 @@ Jetzt kennst du die Form. Zieht jedes Atom die Elektronen gleich stark an? Davon
 
 ### Aufgabe ammoniak-form
 
-- Aufgabe: Phosphor steht unter Stickstoff. In PH₃ trägt das P-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
+- Aufgabe: In PH₃ trägt das P-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein flaches Dreieck, das P sitzt in der Mitte. – So sähe es ohne das freie Paar aus. Braucht es keinen Platz?
@@ -129,8 +129,9 @@ Jetzt kennst du die Form. Zieht jedes Atom die Elektronen gleich stark an? Davon
 
 ### Aufgabe form-zuordnen
 
-- Aufgabe: Alex beschreibt Teilchen nach ihrem mittleren Atom. Welche Form gehört dazu?
+- Aufgabe: Vier neue Moleküle, du kennst nur Formel und Außenelektronen. Welche Form hat jedes?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 4 Bindungen, 0 freie Paare – Tetraeder; 3 Bindungen, 1 freies Paar – Flache Pyramide; 2 Bindungen, 2 freie Paare – Gewinkelt; 2 Doppelbindungen, 0 freie Paare – Gerade Linie
-- Erklärung: Erst die Bereiche, dann die Atome.
+- Lösung: SiH₄ (Si: 4 Außenelektronen) – Tetraeder; NF₃ (N: 5, F: 7) – Flache Pyramide; SCl₂ (S: 6, Cl: 7) – Gewinkelt; CS₂ (C: 4, S: 6) – Gerade Linie
+- Erklärung: Erst die Bereiche, dann die Atome. Ein flaches Kreuz entsteht nicht, weil vier Bereiche im Raum mehr Abstand finden. Ein flaches Dreieck braucht drei Bereiche; NF₃ hat mit dem freien Paar vier.
+- Tipp der App: Das erstgenannte Atom sitzt in der Mitte. Wie viele Bindungen braucht jedes äußere Atom? Wie viele freie Paare bleiben dem mittleren?
 - Link: [../?via=tutor#form-zuordnen](../?via=tutor#form-zuordnen)

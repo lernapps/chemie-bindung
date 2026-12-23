@@ -76,4 +76,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe verschiebung-bricht der Seite „Ionengitter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe paare-zaehlen der Seite „Ionengitter“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe blech-kette der Seite „Metallbindung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe rumpf-zahl der Seite „Metallbindung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe zwei-unbekannte der Seite „Metallbindung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

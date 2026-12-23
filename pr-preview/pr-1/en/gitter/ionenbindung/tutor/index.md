@@ -75,13 +75,13 @@ Ionic bonding: plus and minus attract in all directions, because the charge of a
 
 - Exercise `salze-erkennen` (below)
 
-- Exercise `formel-ausgleich` (below)
-
-- Exercise `aluminiumoxid-zahl` (below)
-
 - Exercise `ein-oder-viele` (below)
 
+- Exercise `formel-ausgleich` (below)
+
 - Exercise `calciumfluorid-zahl` (below)
+
+- Exercise `aluminiumoxid-zahl` (below)
 
 Many ions arrange themselves regularly. The ionic lattice shows what that looks like and why salt shatters when struck.
 
@@ -100,6 +100,19 @@ Many ions arrange themselves regularly. The ionic lattice shows what that looks 
 - Explanation: Look at the elements: a metal together with a non-metal usually gives a salt.
 - Link: [../?via=tutor#salze-erkennen](../?via=tutor#salze-erkennen)
 
+### Exercise ein-oder-viele
+
+- Task: In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ To the left one: it was formed together with it. – An ion does not remember whom it was formed with. What counts for attraction?
+  - ✓ To neither alone: both attract it equally. – Same charge, same distance, same attraction.
+  - ✗ To the one with which it forms an NaCl molecule. – NaCl only gives a ratio. There are no molecules in salt.
+  - ✗ It swings: first to one, then to the other. – The attraction acts from both sides at the same time.
+- Solution: To neither alone: both attract it equally.
+- Explanation: The attraction acts in all directions.
+- Link: [../?via=tutor#ein-oder-viele](../?via=tutor#ein-oder-viele)
+
 ### Exercise formel-ausgleich
 
 - Task: Ions: K⁺, Na⁺, Mg²⁺, Ca²⁺, Al³⁺, F⁻, Cl⁻, O²⁻. In which formulas do the charges cancel?
@@ -115,6 +128,18 @@ Many ions arrange themselves regularly. The ionic lattice shows what that looks 
 - Explanation: Number times charge must be the same for both kinds of ions.
 - Link: [../?via=tutor#formel-ausgleich](../?via=tutor#formel-ausgleich)
 
+### Exercise calciumfluorid-zahl
+
+- Task: Calcium fluoride is made of Ca²⁺ and F⁻. A sample contains 50 F⁻. How many Ca²⁺ does it contain?
+- Answer format: type a number
+- Solution: 25
+- Explanation: The charges have to cancel.
+- The app's hint: How many F⁻ does a single Ca²⁺ need?
+- Typical mistakes and what the app says:
+  - 50: One Ca²⁺ carries two plus charges, one F⁻ only one minus. How many F⁻ does one balance?
+  - 100: You doubled. Which ion is needed less often?
+- Link: [../?via=tutor#calciumfluorid-zahl](../?via=tutor#calciumfluorid-zahl)
+
 ### Exercise aluminiumoxid-zahl
 
 - Task: A crystal of aluminium oxide (Al³⁺ and O²⁻) contains 30 Al³⁺. How many O²⁻ does it contain?
@@ -128,28 +153,3 @@ Many ions arrange themselves regularly. The ionic lattice shows what that looks 
   - 90: 90 is the number of positive charges. How many O²⁻ together carry that much minus?
   - 60: You multiplied by 2. First work out all positive charges, then divide by the charge of O²⁻.
 - Link: [../?via=tutor#aluminiumoxid-zahl](../?via=tutor#aluminiumoxid-zahl)
-
-### Exercise ein-oder-viele
-
-- Task: In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?
-- Answer format: choose one answer
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ To the left one: it was formed together with it. – An ion does not remember whom it was formed with. What counts for attraction?
-  - ✓ To neither alone: both attract it equally. – Same charge, same distance, same attraction.
-  - ✗ To the one with which it forms an NaCl molecule. – NaCl only gives a ratio. There are no molecules in salt.
-  - ✗ It swings: first to one, then to the other. – The attraction acts from both sides at the same time.
-- Solution: To neither alone: both attract it equally.
-- Explanation: The attraction acts in all directions.
-- Link: [../?via=tutor#ein-oder-viele](../?via=tutor#ein-oder-viele)
-
-### Exercise calciumfluorid-zahl
-
-- Task: Calcium fluoride is made of Ca²⁺ and F⁻. A sample contains 50 F⁻. How many Ca²⁺ does it contain?
-- Answer format: type a number
-- Solution: 25
-- Explanation: The charges have to cancel.
-- The app's hint: How many F⁻ does a single Ca²⁺ need?
-- Typical mistakes and what the app says:
-  - 50: One Ca²⁺ carries two plus charges, one F⁻ only one minus. How many F⁻ does one balance?
-  - 100: You doubled. Which ion is needed less often?
-- Link: [../?via=tutor#calciumfluorid-zahl](../?via=tutor#calciumfluorid-zahl)

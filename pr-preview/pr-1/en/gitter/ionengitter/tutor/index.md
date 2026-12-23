@@ -47,7 +47,7 @@ charged particles. Table salt (sodium chloride) is made of sodium ions Na⁺ and
 ### What you observe
 
 Does electricity flow through salt? Two metal rods stand in a beaker and are joined to
-a safe power supply (6 V ~: 6 volts alternating current). If the contents conduct, the lamp lights up. For
+a safe power supply (6 V ~: 6 volts alternating voltage). If the contents conduct, the lamp lights up. For
 each filling, guess first, then press **Next step**.
 
 Interactive: Experiment: in dry salt and in pure water the lamp stays off. In salt water it lights up.
@@ -74,7 +74,7 @@ layers.
 
 Interactive: Picture: the blow shifts the upper layers by one place. Equal charges meet, repel, and the crystal breaks.
 
-And the experiment? A current flows only if charged particles can move. In solid salt the ions stay in
+A current flows only if charged particles can move. In solid salt the ions stay in
 their places. In water the lattice breaks up and the ions can move freely. Pure water
 contains hardly any ions. Molten salt, the **melt**, conducts too: there the ions can also move.
 
@@ -118,13 +118,13 @@ A copper wire bends without breaking. Metals are also built regularly. What is d
 - Task: Two rows of eight ions lie on top of each other, plus and minus alternating, different charges facing. The upper row slides one place to the right. How many pairs of equal charge now lie directly on top of each other?
 - Answer format: type a number
 - Solution: 7
-- Explanation: After one place, equal charges meet wherever the rows still overlap. One ion sticks out at each end.
+- Explanation: Where the rows overlap, equal charges meet. One ion sticks out at each end.
 - The app's hint: Draw both rows with + and − on paper.
 - Typical mistakes and what the app says:
-  - 8: Look at the ends of the rows. Does every ion still have a partner after the slide?
-  - 6: Count again. At each end of the double row only one single ion has no partner.
-  - 14: You are counting ions. The question asks for pairs, that is two ions on top of each other.
-  - 0: Draw the first three ions of each row and shift the upper one. Which charges meet?
+  - 8: Does every ion at the ends still have a partner?
+  - 6: At each end only one ion is alone.
+  - 14: The question asks for pairs, not ions.
+  - 0: Draw three ions per row and shift. What meets?
 - Link: [../?via=tutor#paare-zaehlen](../?via=tutor#paare-zaehlen)
 
 ### Exercise bruch-kette
@@ -159,5 +159,6 @@ A copper wire bends without breaking. Metals are also built regularly. What is d
 - Task: Substance and particles. Which explanation belongs to which observation?
 - Answer format: match each item on the left with one on the right
 - Solution: Salt is brittle. – After sliding, layers push apart.; Salt melts only at a high temperature. – Each particle is surrounded by several of the other charge.; Solid salt does not conduct. – Charged particles can only jiggle on the spot.; Salt water conducts. – Charged particles have left the lattice.
-- Explanation: You explain what you see in the substance with how its particles are arranged and whether they can move.
+- Explanation: Water only lets the ions move. There are no molecules. A blow moves places; the charge stays.
+- The app's hint: Were the ions there before dissolving? Does a blow remove charge? Are there molecules?
 - Link: [../?via=tutor#beobachtung-teilchen](../?via=tutor#beobachtung-teilchen)

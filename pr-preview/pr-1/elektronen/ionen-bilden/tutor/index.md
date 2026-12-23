@@ -78,9 +78,9 @@ sich nur die Zahl der Elektronen ändert. Die Protonen bleiben.
 
 - Aufgabe `magnesium-chlor` (unten)
 
-- Aufgabe `sauerstoff-elektronen` (unten)
-
 - Aufgabe `schwefel-ladung` (unten)
+
+- Aufgabe `sauerstoff-elektronen` (unten)
 
 - Aufgabe `natrium-ion` (unten)
 
@@ -99,6 +99,19 @@ Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-At
 - Erklärung: Abgegebene und aufgenommene Elektronen müssen gleich viele sein.
 - Link: [../?via=tutor#magnesium-chlor](../?via=tutor#magnesium-chlor)
 
+### Aufgabe schwefel-ladung
+
+- Aufgabe: Ein Schwefel-Atom hat 6 Außenelektronen. Welche Ladung hat das Ion, das aus ihm wird? Gib die Zahl an, das Vorzeichen zuerst, zum Beispiel +1.
+- Antwortformat: eine Zahl eintippen
+- Lösung: −2
+- Erklärung: Jedes zusätzliche Elektron bringt eine negative Ladung.
+- Tipp der App: Wie weit ist es von sechs bis acht?
+- Typische Fehler und was die App sagt:
+  - 2: Prüfe das Vorzeichen. Elektronen sind negativ. Kommen welche dazu oder gehen welche weg?
+  - 6: Sechs Elektronen abzugeben ist viel mehr Aufwand als der andere Weg.
+  - -6: Sechs hat das Atom schon. Wie viele kommen dazu?
+- Link: [../?via=tutor#schwefel-ladung](../?via=tutor#schwefel-ladung)
+
 ### Aufgabe sauerstoff-elektronen
 
 - Aufgabe: Ein Sauerstoff-Atom hat 8 Protonen und 6 Außenelektronen. Wie viele Elektronen hat sein Ion insgesamt?
@@ -111,19 +124,6 @@ Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-At
   - 2: Du hast die Elektronen, die wechseln. Gefragt sind alle Elektronen des Ions.
   - 6: Zu den Außenelektronen kommen die inneren. Und das Atom nimmt noch welche auf.
 - Link: [../?via=tutor#sauerstoff-elektronen](../?via=tutor#sauerstoff-elektronen)
-
-### Aufgabe schwefel-ladung
-
-- Aufgabe: Ein Schwefel-Atom hat 6 Außenelektronen. Welche Ladung hat das Ion, das aus ihm wird? Gib die Zahl mit Vorzeichen an.
-- Antwortformat: eine Zahl eintippen
-- Lösung: −2
-- Erklärung: Jedes zusätzliche Elektron bringt eine negative Ladung.
-- Tipp der App: Wie weit ist es von sechs bis acht?
-- Typische Fehler und was die App sagt:
-  - 2: Prüfe das Vorzeichen. Elektronen sind negativ. Kommen welche dazu oder gehen welche weg?
-  - 6: Sechs Elektronen abzugeben ist viel mehr Aufwand als der andere Weg.
-  - -6: Sechs hat das Atom schon. Wie viele kommen dazu?
-- Link: [../?via=tutor#schwefel-ladung](../?via=tutor#schwefel-ladung)
 
 ### Aufgabe natrium-ion
 
