@@ -23,11 +23,11 @@ blocks:
       - type: text
         text:
           de: |
-            Alex knotet Luftballons an einem Punkt zusammen und lässt sie los. Rate zuerst: Liegen vier Ballons flach
+            Alex forscht mit dir. Alex knotet Luftballons an einem Punkt zusammen und lässt sie los. Rate zuerst: Liegen vier Ballons flach
             wie ein Kreuz? Probiere es selbst. Das Bild dazu kommt
             bei der Erklärung.
           en: |
-            Alex ties balloons together at one point and lets go. Guess first: do four balloons lie flat like a cross?
+            Alex does research with you. Alex ties balloons together at one point and lets go. Guess first: do four balloons lie flat like a cross?
             Try it yourself. The picture comes with the
             explanation.
   - type: section

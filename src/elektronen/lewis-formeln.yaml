@@ -23,10 +23,10 @@ blocks:
       - type: text
         text:
           de: |
-            **Stoff:** In Alex' Chipstüte ist vor dem Öffnen oft Stickstoff. Die Chips werden darin lange nicht ranzig,
+            **Stoff:** Alex lernt Chemie so wie du. In Alex' Chipstüte ist vor dem Öffnen oft Stickstoff. Die Chips werden darin lange nicht ranzig,
             denn Stickstoff reagiert kaum. In Luft, also mit Sauerstoff, verderben sie mit der Zeit.
           en: |
-            **Substance:** before it is opened, Alex's bag of crisps often holds nitrogen. The crisps stay fresh in it
+            **Substance:** Alex is studying chemistry, just like you. Before it is opened, Alex's bag of crisps often holds nitrogen. The crisps stay fresh in it
             for a long time, because nitrogen hardly reacts. In air, that is with oxygen, they go stale over time.
   - type: section
     id: erklaeren

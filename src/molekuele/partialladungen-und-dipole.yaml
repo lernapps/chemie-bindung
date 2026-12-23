@@ -23,11 +23,11 @@ blocks:
       - type: text
         text:
           de: |
-            Alex reibt einen Luftballon an den Haaren und hält ihn neben einen dünnen Wasserstrahl. Rate zuerst:
+            Heute experimentierst du zusammen mit Alex. Alex reibt einen Luftballon an den Haaren und hält ihn neben einen dünnen Wasserstrahl. Rate zuerst:
             Passiert etwas? Probiere es selbst am Wasserhahn. Das
             Ergebnis steht bei der Erklärung.
           en: |
-            Alex rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
+            Today you are experimenting with Alex. Alex rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
             happen? Try it yourself at the tap. The result is
             shown with the explanation.
   - type: section

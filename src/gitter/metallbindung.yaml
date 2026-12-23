@@ -267,8 +267,8 @@ blocks:
       - type: single-choice
         id: blech-kette
         text:
-          de: "Gedankenversuch: Alex nimmt im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?"
-          en: "Thought experiment: in the model Alex takes all free electrons out of a piece of copper. What do you expect?"
+          de: "Gedankenversuch: Nimm im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?"
+          en: "Thought experiment: in the model, take all free electrons out of a piece of copper. What do you expect?"
         options:
           - text:
               {

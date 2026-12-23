@@ -85,10 +85,10 @@ blocks:
       - type: text
         text:
           de: |
-            **Stoff:** Dann schlägt Alex, mit Schutzbrille, mit einem Hammer auf einen großen Salzkristall. Er verbiegt sich nicht. Er
+            **Stoff:** Dann schlägt ein Hammer auf einen großen Salzkristall. Eine Schutzbrille schützt dabei die Augen. Er verbiegt sich nicht. Er
             zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spröde**.
           en: |
-            **Substance:** Then Alex, wearing safety goggles, hits a large salt crystal with a hammer. It does not bend. It shatters into pieces
+            **Substance:** Then a hammer hits a large salt crystal. Safety goggles protect the eyes. It does not bend. It shatters into pieces
             with flat faces. A substance like this is called **brittle**.
   - type: section
     id: erklaeren
@@ -102,15 +102,15 @@ blocks:
       - type: text
         text:
           de: |
-            Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Alex
-            stellt sich vor, so klein zu werden, dass jedes Ion wie eine Murmel vor der Nase liegt. Dabei
+            Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Stell
+            dir vor, du wirst so klein, dass jedes Ion wie eine Murmel vor dir liegt. Dabei
             hilft der Bindungsbaukasten.
 
             **Das siehst du:** Kugeln mit Na⁺ und Cl⁻. **Das bedienst du:** *Ordnen* bringt die Ionen an ihre Plätze,
             *Weiterdenken in 3D* ergänzt, was vor und hinter dem Bild liegt. Prüfe: Welche Nachbarn hat ein Na⁺?
           en: |
             Table salt (sodium chloride) is made of sodium ions Na⁺ and chloride ions Cl⁻.
-            Alex imagines being so small that each ion lies there like a marble. The bonding kit helps with
+            Imagine being so small that each ion lies there like a marble. The bonding kit helps with
             that.
 
             **What you see:** balls marked Na⁺ and Cl⁻. **What you use:** *Order them* puts the ions in their places,

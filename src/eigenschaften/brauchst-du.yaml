@@ -22,8 +22,8 @@ blocks:
   - type: single-choice
     id: stoff-oder-teilchen
     text:
-      de: Alex beschreibt Kupfer. Welcher Satz nennt eine Eigenschaft des Stoffs, die man messen oder sehen kann?
-      en: Alex describes copper. Which sentence names a property of the substance that you can see or measure?
+      de: Jemand beschreibt Kupfer. Welcher Satz nennt eine Eigenschaft des Stoffs, die man messen oder sehen kann?
+      en: Someone describes copper. Which sentence names a property of the substance that you can see or measure?
     options:
       - text: { de: "Jedes Kupfer-Atom ist rötlich.", en: "Every copper atom is reddish." }
         correct: false
