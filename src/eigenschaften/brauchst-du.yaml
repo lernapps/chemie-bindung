@@ -1,0 +1,41 @@
+title: { de: Das brauchst du hier, en: What you need here }
+recap: chemie/stoffeigenschaften-beschreiben
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Ich kann Stoffe an ihren Eigenschaften wie Farbe, Geruch, Härte und Dichte beschreiben.
+
+        Hier kommen drei Wörter dazu: Die **Schmelztemperatur** ist die Temperatur, bei der ein Stoff flüssig wird.
+        **Spröde** heißt ein Stoff, der bei einem Schlag zerspringt. **Löslich** ist er, wenn er sich in Wasser verteilt,
+        bis du ihn nicht mehr siehst.
+      en: |
+        Can you do this already? I can describe substances by properties such as colour, smell, hardness and density.
+
+        Three more words come in here: the **melting temperature** is the temperature at which a substance becomes
+        liquid. A substance is **brittle** if it shatters when hit. It is **soluble** if it spreads through water until
+        you cannot see it any more.
+  - type: single-choice
+    id: stoff-oder-teilchen
+    text:
+      de: Alex beschreibt Kupfer. Welcher Satz nennt eine Eigenschaft des Stoffs, die man messen oder sehen kann?
+      en: Alex describes copper. Which sentence names a property of the substance that you can see or measure?
+    options:
+      - text: { de: "Jedes Kupfer-Atom ist rötlich.", en: "Every copper atom is reddish." }
+        correct: false
+        info:
+          de: Ein einzelnes Atom hat keine Farbe wie ein Stück Metall. Beschreibe, was in der Hand liegt.
+          en: A single atom has no colour like a piece of metal. Describe what you hold in your hand.
+      - text: { de: "Ein Stück Kupfer glänzt rötlich.", en: "A piece of copper has a reddish shine." }
+        correct: true
+        info:
+          de: Farbe und Glanz siehst du am Stoff.
+          en: You see colour and shine on the substance.
+      - text: { de: "Die Atomrümpfe im Kupfer sind positiv.", en: "The atomic cores in copper are positive." }
+        correct: false
+        info:
+          de: Das ist eine Aussage aus dem Modell über Teilchen. Man sieht sie nicht.
+          en: This is a statement from the model about particles. You cannot see it.
+    explanation:
+      de: Eigenschaften wie Farbe, Glanz oder Härte gehören zum Stoff, nicht zu einem einzelnen Teilchen.
+      en: Properties such as colour, shine or hardness belong to the substance, not to a single particle.

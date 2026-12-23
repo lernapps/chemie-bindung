@@ -13,6 +13,9 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
       steht). Lernendenprüfung: 11 Funde (.vibe/pruefung/musterseite.md) behoben bzw. unter „Funde für den PR“. Offen: Fachprüfung.
 - [x] C-02, C-01 (`kugel`), C-03 aus `vorgaben` aed363b nach `src/components/` kopiert (Herkunft im Dateikopf).
 - [ ] Kapitel 1–4, zwei Schlussprüfungen, PR `work` → `main`.
+- [x] Kapitel 4 `eigenschaften` gebaut. Zweitquellen: Wikipedia „Chemische Bindung“, „Löslichkeit“, Wikibooks „Ionen,
+      Salze“. Stoffwerte KCl, Stearinsäure, Saccharose (ohne GHS) aus Wikipedia. Ungeprüft: Beobachtungen der Versuche
+      (Brenner, Hammer), Gefahren nach RiSU/SDB, Schmelztemperatur Kupfer (aus `stoffe.yaml`), Fachprüfung.
 
 ## Funde für den PR
 

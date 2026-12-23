@@ -12,9 +12,23 @@ intro:
   en: |
     Salt shatters, copper bends, water is a liquid. Why? First you observe, then you use the bonding kit to see how the
     particles hold together.
-chapters: [gitter, elektronen]
+chapters: [gitter, elektronen, eigenschaften]
 sources:
   - title: { de: "Salze (Serlo, CC BY-SA 4.0)", en: "Salts (Serlo, German, CC BY-SA 4.0)" }
     url: https://de.serlo.org/chemie/77125/salze
   - title: { de: "Natriumchlorid (Wikipedia, CC BY-SA 4.0)", en: "Sodium chloride (German Wikipedia, CC BY-SA 4.0)" }
     url: https://de.wikipedia.org/wiki/Natriumchlorid
+  - title: { de: "Kovalente Bindung (Wikipedia, CC BY-SA 4.0)", en: "Covalent bond (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/Kovalente_Bindung
+  - title: { de: "Chemische Bindung (Wikipedia, CC BY-SA 4.0)", en: "Chemical bond (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/Chemische_Bindung
+  - title: { de: "Löslichkeit (Wikipedia, CC BY-SA 4.0)", en: "Solubility (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/L%C3%B6slichkeit
+  - title: { de: "Ionen und Salze (Wikibooks, CC BY-SA 4.0)", en: "Ions and salts (German Wikibooks, CC BY-SA 4.0)" }
+    url: https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Ionen,_Salze,_F%C3%A4llungsreaktionen_und_Ionenbindung
+  - title: { de: "Kaliumchlorid (Wikipedia, CC BY-SA 4.0)", en: "Potassium chloride (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/Kaliumchlorid
+  - title: { de: "Stearinsäure (Wikipedia, CC BY-SA 4.0)", en: "Stearic acid (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/Stearins%C3%A4ure
+  - title: { de: "Saccharose (Wikipedia, CC BY-SA 4.0)", en: "Sucrose (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/Saccharose
