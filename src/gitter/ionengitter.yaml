@@ -1,0 +1,307 @@
+title: { de: Ionengitter, en: Ionic lattice }
+description:
+  de: Warum Salz zerspringt und erst gelöst oder geschmolzen Strom leitet.
+  en: Why salt shatters and conducts electricity only when dissolved or melted.
+competencies: [ionengitter]
+blocks:
+  - type: text
+    text:
+      de: |
+        Am Ende kannst du erklären, warum Salz spröde ist und wann es Strom leitet. Dafür brauchst du **Ionen**, also
+        geladene Teilchen. Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻.
+      en: |
+        By the end you can explain why salt is brittle and when it conducts electricity. You need **ions**, which are
+        charged particles. Table salt (sodium chloride) is made of sodium ions Na⁺ and chloride ions Cl⁻.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Alex will wissen: Fließt Strom durch Salz? Im Versuch stecken zwei Metallstäbe in einem Becherglas. Leitet
+            der Inhalt, leuchtet die Lampe. Tippe auf **Nächster Schritt** und achte nur auf die Lampe.
+          en: |
+            Alex wants to know: does electricity flow through salt? Two metal rods stand in a beaker. If the contents
+            conduct, the lamp lights up. Press **Next step** and watch only the lamp.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                de: Beide Stäbe stecken in trockenem Salz. Die Lampe bleibt aus.
+                en: Both rods are in dry salt. The lamp stays off.
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false }
+            - satz:
+                de: Beide Stäbe stecken in reinem Wasser. Die Lampe bleibt aus.
+                en: Both rods are in pure water. The lamp stays off.
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: false }
+            - satz:
+                de: Das Salz ist im Wasser gelöst und nicht mehr zu sehen. Die Lampe leuchtet.
+                en: The salt has dissolved in the water and you cannot see it. The lamp lights up.
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: true }
+        nojs:
+          de: "Versuch: In trockenem Salz und in reinem Wasser bleibt die Lampe aus. In Salzwasser leuchtet sie."
+          en: "Experiment: in dry salt and in pure water the lamp stays off. In salt water it lights up."
+      - type: text
+        text:
+          de: |
+            **Stoff:** Dann schlägt Alex mit einem Hammer auf einen großen Salzkristall. Er verbiegt sich nicht. Er
+            zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spröde**.
+          en: |
+            **Substance:** Then Alex hits a large salt crystal with a hammer. It does not bend. It shatters into pieces
+            with flat faces. A substance like this is called **brittle**.
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: definition
+        term: { de: Ionengitter, en: Ionic lattice }
+        explanation:
+          de: Eine regelmäßige Anordnung sehr vieler positiver und negativer Ionen, die sich gegenseitig anziehen.
+          en: A regular arrangement of very many positive and negative ions that attract each other.
+      - type: text
+        text:
+          de: |
+            Alex stellt sich vor, so klein zu werden, dass jedes Ion wie eine Murmel vor der Nase liegt. Dabei hilft
+            der Bindungsbaukasten.
+
+            **Das siehst du:** Kugeln mit Na⁺ und Cl⁻. **Das bedienst du:** *Ordnen* bringt die Ionen an ihre Plätze,
+            *Weiterdenken in 3D* ergänzt, was vor und hinter dem Bild liegt. Prüfe: Welche Nachbarn hat ein Na⁺?
+          en: |
+            Alex imagines being so small that each ion lies there like a marble. The bonding kit helps with that.
+
+            **What you see:** balls marked Na⁺ and Cl⁻. **What you use:** *Order them* puts the ions in their places,
+            *Think in 3D* adds what lies in front of and behind the picture. Check: which neighbours does an Na⁺ have?
+      - type: vue-component
+        component: IonengitterAnzeige
+        props:
+          ansicht: gitter
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            de: Natrium-Ionen und Chlorid-Ionen, erst durcheinander, dann im Gitter.
+            en: Sodium ions and chloride ions, first mixed up, then in a lattice.
+          saetze:
+            - de: Zehn Natrium-Ionen (+) und zehn Chlorid-Ionen (−).
+              en: Ten sodium ions (+) and ten chloride ions (−).
+            - de: "Jedes Ion hat nur Nachbarn mit der anderen Ladung: ein Ionengitter."
+              en: "Each ion has only neighbours of the other charge: an ionic lattice."
+            - de: "Das Bild zeigt eine Ebene. Im Kristall liegt auch davor und dahinter je ein Nachbar: sechs insgesamt."
+              en: "The picture shows one layer. In the crystal there is also one neighbour in front and one behind: six in all."
+          knoepfe:
+            - { de: Ordnen, en: Order them }
+            - { de: Weiterdenken in 3D, en: Think in 3D }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Im Ionengitter wechseln sich Na⁺ und Cl⁻ ab. Im Kristall hat jedes Ion sechs Nachbarn mit der anderen Ladung."
+          en: "Picture: in the ionic lattice Na⁺ and Cl⁻ alternate. In the crystal each ion has six neighbours of the other charge."
+      - type: text
+        text:
+          de: |
+            Die Formel NaCl nennt deshalb kein Molekül. Sie sagt: Im Gitter kommt auf ein Na⁺ ein Cl⁻.
+
+            Jetzt kommt der Hammer. Tippe auf *Zuschlagen*, dann auf *Und dann?*. Achte auf die Grenze zwischen den
+            oberen und den unteren Schichten.
+          en: |
+            So the formula NaCl does not name a molecule. It says: in the lattice there is one Cl⁻ for each Na⁺.
+
+            Now for the hammer. Press *Strike*, then *And then?*. Watch the border between the upper and the lower
+            layers.
+      - type: vue-component
+        component: IonengitterAnzeige
+        props:
+          ansicht: schlag
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            de: Ein Hammer trifft die oberen Schichten eines Ionengitters.
+            en: A hammer hits the upper layers of an ionic lattice.
+          saetze:
+            - de: Ein Ionengitter. Gleich trifft der Hammer die oberen Schichten.
+              en: An ionic lattice. The hammer is about to hit the upper layers.
+            - de: Die oberen Schichten sind verschoben. Jetzt liegen gleiche Ladungen nebeneinander.
+              en: The upper layers have shifted. Now equal charges are next to each other.
+            - de: "Gleiche Ladungen stoßen sich ab: Der Kristall bricht."
+              en: "Equal charges repel: the crystal breaks."
+          knoepfe:
+            - { de: Zuschlagen, en: Strike }
+            - { de: "Und dann?", en: "And then?" }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Der Schlag verschiebt die oberen Schichten um einen Platz. Gleiche Ladungen treffen sich, stoßen sich ab, der Kristall bricht."
+          en: "Picture: the blow shifts the upper layers by one place. Equal charges meet, repel, and the crystal breaks."
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Salz ist spröde, obwohl sich die Ionen stark anziehen. Kochsalz schmilzt erst bei 801 °C
+                (Schmelztemperatur).
+
+                Strom fließt nur, wenn geladene Teilchen wandern können. Im festen Gitter sitzen die Ionen an ihren
+                Plätzen. In der Lösung und in der Schmelze sind sie beweglich.
+              en: |
+                Salt is brittle although its ions attract each other strongly. Table salt melts only at 801 °C (melting
+                temperature).
+
+                A current flows only if charged particles can move. In the solid lattice the ions stay in their places.
+                In a solution and in the melt they are free to move.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: verschiebung-bricht
+        text:
+          de: In jedem Bild ist die obere Schicht anders weit verschoben. In welchen Bildern stoßen sich die Schichten ab?
+          en: In each picture the upper layer has shifted by a different distance. In which pictures do the layers repel?
+        material:
+          - type: figure
+            image: images/gitter-verschoben.svg
+            alt:
+              de: Vier Bilder A bis D mit je zwei Ionenschichten. Von links gesehen ist die obere Schicht bei A um zwei Plätze, bei B um einen, bei C gar nicht und bei D um drei Plätze nach rechts verschoben.
+              en: Four pictures A to D, each with two layers of ions. Seen from the left, the upper layer is shifted to the right by two places in A, one in B, none in C and three in D.
+            caption:
+              de: "**Teilchen:** Vergleiche in jedem Bild die Ladungen übereinander."
+              en: "**Particles:** in each picture, compare the charges lying on top of each other."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        options:
+          - text: { de: Bild A, en: Picture A }
+            correct: false
+            info:
+              de: Hier liegen nach dem Verschieben wieder Plus und Minus übereinander.
+              en: Here plus and minus lie on top of each other again after the shift.
+          - text: { de: Bild B, en: Picture B }
+            correct: true
+            info:
+              de: Hier liegt Plus über Plus und Minus über Minus.
+              en: Here plus lies over plus and minus over minus.
+          - text: { de: Bild C, en: Picture C }
+            correct: false
+            info:
+              de: Ohne Verschiebung liegen verschiedene Ladungen übereinander.
+              en: Without a shift, different charges lie on top of each other.
+          - text: { de: Bild D, en: Picture D }
+            correct: true
+            info:
+              de: Auch hier liegen gleiche Ladungen übereinander.
+              en: Here, too, equal charges lie on top of each other.
+        explanation:
+          de: Entscheidend ist nicht, wie weit die Schicht rutscht, sondern welche Ladungen sich danach treffen.
+          en: What matters is not how far the layer slides but which charges meet afterwards.
+      - type: number
+        id: paare-zaehlen
+        text:
+          de: Zwei Reihen mit je acht Ionen liegen übereinander, Plus und Minus abwechselnd, ungleiche Ladungen gegenüber. Die obere Reihe rutscht um einen Platz nach rechts. Wie viele Paare gleicher Ladung liegen nun direkt übereinander?
+          en: Two rows of eight ions lie on top of each other, plus and minus alternating, different charges facing. The upper row slides one place to the right. How many pairs of equal charge now lie directly on top of each other?
+        answer: 7
+        tolerance: 0
+        mistakes:
+          - answer: 8
+            message:
+              de: Schau an die Enden der Reihen. Hat nach dem Rutschen noch jedes Ion ein Gegenüber?
+              en: Look at the ends of the rows. Does every ion still have a partner after the slide?
+          - answer: 0
+            message:
+              de: Zeichne die ersten drei Ionen je Reihe auf und verschiebe die obere Reihe. Welche Ladungen treffen sich?
+              en: Draw the first three ions of each row and shift the upper one. Which charges meet?
+        hint:
+          de: Zeichne beide Reihen mit + und − auf Papier.
+          en: Draw both rows with + and − on paper.
+        explanation:
+          de: Nach einem Platz treffen sich überall dort gleiche Ladungen, wo sich die Reihen noch überlappen. An jedem Ende ragt ein Ion über.
+          en: After one place, equal charges meet wherever the rows still overlap. One ion sticks out at each end.
+      - type: ordering
+        id: bruch-kette
+        text:
+          de: Warum zerspringt der Kristall? Ordne die Schritte.
+          en: Why does the crystal shatter? Put the steps in order.
+        items:
+          - { de: Der Hammer drückt auf einen Teil des Gitters., en: The hammer pushes on part of the lattice. }
+          - { de: Eine Schicht rutscht an der anderen entlang., en: One layer slides along the other. }
+          - { de: Gleiche Ladungen kommen nebeneinander., en: Equal charges end up next to each other. }
+          - { de: Die beiden Schichten stoßen sich ab., en: The two layers push each other away. }
+          - { de: Der Kristall trennt sich entlang einer glatten Fläche., en: The crystal splits along a flat face. }
+        explanation:
+          de: Erst das Verschieben bringt gleiche Ladungen zusammen. Darum folgt die Abstoßung auf die Bewegung.
+          en: Only the shift brings equal charges together, so the repulsion follows the movement.
+        links:
+          - title: { de: "Salze (Serlo)", en: "Salts (Serlo, German)" }
+            url: https://de.serlo.org/chemie/77125/salze
+      - type: multiple-choice
+        id: kaliumchlorid-leitet
+        text:
+          de: Kaliumchlorid bildet wie Kochsalz ein Ionengitter. In welchen Proben leuchtet die Lampe?
+          en: Like table salt, potassium chloride forms an ionic lattice. In which samples does the lamp light up?
+        options:
+          - text: { de: "In einem großen, trockenen Kristall", en: "In a large, dry crystal" }
+            correct: false
+            info:
+              de: Im Kristall sitzen die Ionen an festen Plätzen.
+              en: In the crystal the ions stay in fixed places.
+          - text: { de: "In trockenem, fein zerstoßenem Pulver", en: "In dry, finely crushed powder" }
+            correct: false
+            info:
+              de: Auch ein winziges Körnchen ist noch ein Gitter. Zerkleinern macht die Ionen darin nicht beweglich.
+              en: Even a tiny grain is still a lattice. Crushing does not set the ions inside it free.
+          - text: { de: In einer Lösung in Wasser, en: In a solution in water }
+            correct: true
+            info:
+              de: In der Lösung haben die Ionen das Gitter verlassen und können wandern.
+              en: In the solution the ions have left the lattice and can move.
+          - text: { de: In der heißen Schmelze, en: In the hot melt }
+            correct: true
+            info:
+              de: In der Schmelze gibt es kein festes Gitter mehr, die Ionen sind beweglich.
+              en: In the melt there is no rigid lattice any more, so the ions can move.
+        explanation:
+          de: Geladene Teilchen sind in allen vier Proben. Strom fließt nur dort, wo sie wandern können.
+          en: All four samples contain charged particles. A current flows only where they can move.
+        links:
+          - title: { de: "Natriumchlorid (Wikipedia)", en: "Sodium chloride (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Natriumchlorid
+      - type: matching
+        id: beobachtung-teilchen
+        text:
+          de: Stoff und Teilchen. Welche Erklärung gehört zu welcher Beobachtung?
+          en: Substance and particles. Which explanation belongs to which observation?
+        pairs:
+          - left: { de: Salz ist spröde., en: Salt is brittle. }
+            right: { de: Nach dem Rutschen stoßen sich Schichten ab., en: "After sliding, layers repel." }
+          - left: { de: Salz schmilzt erst bei hoher Temperatur., en: Salt melts only at a high temperature. }
+            right:
+              {
+                de: Jedes Ion wird von mehreren Nachbarn stark angezogen.,
+                en: Each ion is strongly attracted by several neighbours.,
+              }
+          - left: { de: Festes Salz leitet nicht., en: Solid salt does not conduct. }
+            right: { de: Die Ionen sitzen an festen Plätzen., en: The ions stay in fixed places. }
+          - left: { de: Salzwasser leitet., en: Salt water conducts. }
+            right: { de: Die Ionen können wandern., en: The ions can move. }
+        distractors:
+          - { de: Die Ionen ziehen sich kaum an., en: The ions hardly attract each other. }
+        explanation:
+          de: Was du am Stoff siehst, erklärst du mit Anordnung und Beweglichkeit der Teilchen.
+          en: You explain what you see in the substance with how its particles are arranged and whether they can move.
+  - type: text
+    text:
+      de: Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmäßig aufgebaut. Was ist bei ihnen anders? Das klärt die Metallbindung.
+      en: A copper wire bends without breaking. Metals are also built regularly. What is different about them? Metallic bonding answers that.

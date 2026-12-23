@@ -27,14 +27,10 @@ Tastatur: alle Knöpfe; die drehbare Ansicht auch mit Pfeiltasten (und Ziehen). 
 
 ## Offene Stellen (fremde Komponenten, nicht nachgebaut)
 
-- C-01 `TeilchenAnzeige`, Modelle `atom` und `ion` (#420): Der Baukasten zeigt nur Ionen im Gitter und Außenelektronen
-  als Punkte, keine Schalen. Eine Atom-Lupe für Kapitel 2 fehlt.
-- C-02 `VersuchAnzeige` (#418): Leitfähigkeit von Schmelze und Metall (`metallbindung`, `ionengitter`, Kapitel 3/4).
-- C-03 `PeriodensystemAnzeige`, Sicht `en` (#420): `ionen-bilden`, `partialladungen-und-dipole`. Die fünf
-  EN-Werte und Atomfarben des Baukastens stehen als Kopie in `Baukasten.ts` (vorgaben 7e021a8).
+- Stand der fremden Komponenten: PLAN.md „Fremde Komponenten“.
 - Der abgelenkte Wasserstrahl ist eine eigene `figure` der Seite, nicht Teil des Baukastens.
 
 ## Ungeprüft
 
-Screenreader, Fachprüfung, Bild in der App (noch keine Seite nutzt den Baukasten). Das frühere Vorschauskript
+Screenreader, Fachprüfung; in der App angesehen nur `gitter` und `schlag` des Ionengitters. Das frühere Vorschauskript
 (de/en, 360/1100 px, hell/dunkel, Tastatur) steht in der Git-Geschichte (Commit 1563e90, `pruefen/vorschau.mjs`).

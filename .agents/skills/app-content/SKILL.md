@@ -5,59 +5,151 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Chemische Bindung“ (lernapps/apps#422). Chapter agents need only this file and `PLAN.md` (plus the
+references named in PLAN.md "So baut man hier"). Pattern page: `src/gitter/ionengitter.yaml`. Copy its structure and
+YAML notation.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+No single Lehrplan: the app follows the learning map <https://lernapps.net/apps/map/chemie.json>, strand
+`chemie/stoffe-und-teilchen` (Sekundarstufe I). Name no school year, Land or Schulform in any learner text.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Page id = competency id = `competencies: [<id>]`. Exercise ids are unique within a page and never change once
+published.
+
+| Chapter (folder) | Page | Ich kann … | Exercise ids |
+|---|---|---|---|
+| `gitter` | `ionenbindung` | die Ionenbindung beschreiben und sagen, welche Stoffe so gebunden sind | open |
+| | `ionengitter` (built) | den Aufbau eines Ionengitters beschreiben und Sprödigkeit und Schmelztemperatur erklären | `verschiebung-bricht`, `paare-zaehlen`, `bruch-kette`, `kaliumchlorid-leitet`, `beobachtung-teilchen` |
+| | `metallbindung` | die Metallbindung beschreiben und damit Eigenschaften von Metallen erklären | open |
+| `elektronen` | `ionen-bilden` | beschreiben, wie durch Abgeben oder Aufnehmen von Elektronen Ionen entstehen | open |
+| | `elektronenpaarbindung` | die Elektronenpaarbindung beschreiben und erklären, warum Nichtmetall-Atome Paare teilen | open |
+| | `lewis-formeln` | Lewis-Formeln einfacher Moleküle zeichnen und lesen | open |
+| `molekuele` | `raeumliche-struktur-von-molekuelen` | den räumlichen Bau einfacher Moleküle beschreiben (Wasser, Methan) | open |
+| | `partialladungen-und-dipole` | erklären, wie Partialladungen entstehen, und Dipole erkennen | open |
+| | `wechselwirkungen-zwischen-teilchen` | Wechselwirkungen wie Wasserstoffbrücken nennen und Stoffeigenschaften erklären | open |
+| `eigenschaften` | `bindungstypen-vergleichen` | Stoffe nach ihrer Bindung ordnen | open |
+| | `struktur-und-eigenschaften-verbinden` | aus Bau und Bindung auf Eigenschaften eines Stoffs schließen | open |
+
+Each chapter starts with a recap page `brauchst-du` (prerequisites: PLAN.md "Seiten"): no new content, names every
+competency of its `recap` list, at most two exercises.
+
+Scope. In: Na⁺, Mg²⁺, Al³⁺, F⁻, Cl⁻, O²⁻ and their salts; H₂, Cl₂, O₂, N₂, HCl, H₂O, NH₃, CH₄, CO₂. Out: building
+the atom (#420), organic classes (#423), how dissolving works (#426), orbitals, lattice energy, resonance.
+
+Misconception each page must catch (as distractor and feedback):
+
+| Page | Misconception |
+|---|---|
+| ionenbindung | NaCl is a molecule; an ion attracts only one partner |
+| ionengitter | salt breaks because its bonds are weak; crushing frees the ions |
+| metallbindung | each electron belongs to one atom; the atom itself is soft |
+| ionen-bilden | sign swapped; the number of protons changes |
+| elektronenpaarbindung | electrons move across as with ions |
+| lewis-formeln | lone pairs forgotten; a line is one electron |
+| räumliche Struktur | water is linear; lone pairs do not count |
+| Partialladungen | polar bond always means dipole; δ is an ion charge |
+| Wechselwirkungen | boiling breaks the bonds inside the molecule |
+| Bindungstypen | every solid that melts high is a salt |
+| Struktur und Eigenschaften | particles have the properties of the substance (a red atom) |
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Order on a page:
+1. `text`: what the learner can do at the end, plus terms needed from before (explain each, do not assume).
+2. Section `beobachten` („Das beobachtest du“ / "What you observe"): first an experiment (`VersuchAnzeige`, C-02) or
+   an observation in words, **before any model**. The experiment's sentences say only what is seen.
+3. Section `erklaeren` („So erklärst du es“ / "How to explain it"): `definition`, then model (Bindungsbaukasten), then
+   a `note` „Merke“ that adds nothing new.
+4. Section `uebung` („Übung“ / "Practice"): 4–5 exercises, at least three kinds, easy → transfer.
+5. `text`: answer is linked to the next page (outlook). The chapter's last page answers its substance question
+   (salt brittle, metal formable, water liquid).
+
+Limits: 350 words to read, 350 in tasks and feedback per page; at most 4 text blocks in a row.
+
+Story: Alex (no pronoun, no age) is curious and tries things. One or two sentences per page. The first time a
+component appears, tell a small story, then **„Das siehst du:“** and **„Das bedienst du:“** naming every button and
+what to watch. The pattern page does this for the Baukasten; `ionenbindung` then needs only the buttons.
+
+Components (props: see the pattern page and `.vibe/baukasten/README.md`, texts de/en: `.vibe/baukasten/texte.mjs`):
+
+| Component | For | Note |
+|---|---|---|
+| `IonengitterAnzeige`, `MetallgitterAnzeige`, `MolekuelAnzeige` | model | number of `saetze` must fit the view; no check does it |
+| `VersuchAnzeige` | experiment | `sicherheit` as the real experiment needs it; only pass the `texte` in use |
+| `TeilchenAnzeige` | particles as balls (`kugel` only) | keep the number per kind in all scenes |
+| `PeriodensystemAnzeige` | periodic table, view `en` | copy `elemente.yaml` first, see PLAN.md |
+
+Do not edit `src/components/` in a chapter task and do not rebuild what is missing (C-01 `atom`, `ion`): leave the
+spot open and report it. Every `vue-component` has `nojs` in both languages.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- `du` / `you`. German is the source, English complete. Every learner text is `{ de: …, en: … }`; in flow style
+  (`{ … }`) quote texts containing a comma or `: `.
+- Iod, Oxid, Calcium; Schmelztemperatur and Siedetemperatur (not -punkt); „Wasser-Molekül“ (water is the substance);
+  Ausgangsstoffe, Produkte; alkalisch; „Kochsalz (Natriumchlorid)“ once, then „Salz“ or „Kochsalz“.
+- Ionengitter / ionic lattice; Ionenbindung / ionic bonding; Metallgitter; Atomrumpf / atomic core; Elektronengas /
+  sea of electrons; Elektronenpaarbindung / covalent bond; Lewis-Formel / Lewis structure; spröde / brittle; Stoff /
+  substance; Teilchen / particle; Bindungsbaukasten / bonding kit.
+- Explain a term at first use on each page. `definition` (glossary) only in the chapter that needs the term first:
+  `Ionengitter` is defined on `ionengitter`.
+- Na⁺, Cl⁻, O²⁻ as Unicode. Say Chlorid-Ion, not Chlor-Ion. NaCl is a ratio formula, never a molecule.
+- Never switch level silently: „Kupfer ist rot“ is about the substance, not the atom.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+| Name | Block | Example | Use |
+|---|---|---|---|
+| Bild deuten | `multiple-choice` / `single-choice` with `material` figure | `ionengitter`: `verschiebung-bricht` | judge a new picture, not the one shown before |
+| Zählen im Modell | `number` with `mistakes` | `paare-zaehlen` | values the page did not show |
+| Ursachenkette | `ordering`, items without numbers | `bruch-kette` | cause → effect |
+| Übertragen | `multiple-choice` | `kaliumchlorid-leitet` | another substance, a trap from the misconceptions |
+| Stoff ↔ Teilchen | `matching` with one distractor | `beobachtung-teilchen` | observation to explanation |
+| Unbekannter Stoff | `single-choice` + `matching` | chapter 4 | clues → kind of bonding |
+| Ionen verrechnen, Elektronenbilanz | `number` or `generated` | chapters 1, 2 | ratio, electrons given and taken |
+
+Rules: a task solvable without the page is rebuilt. Feedback names the mistake and the way, never the result. Every
+option has `info`; correct answers stand at changing places. `generated`: 67 seeds, a naive solver wrong on ≥ 70 %, no
+fixed answer right on > 30 %; where YAML cannot export `naiv(task)`, use `number` with fixed values instead. The app
+checks no drawn formula and no free text: drawing Lewis formulas happens on paper.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Own SVG in `src/images/<chapter>-<name>.svg` (`source: eigene Zeichnung`, `licence: CC0-1.0`), or freely licensed
+  with credit. White background (dark mode), readable at 360 px, about 340 units wide; leave room at the bottom right
+  for the licence badge. Words inside an image need one file per language, so prefer letters and signs.
+- Level mark with word on every picture: **Stoff** (green), **Teilchen** (blue), **Formel** (violet). Components show
+  it themselves; for a `figure` start the caption with it (`**Teilchen:** …`).
+- Never colour alone: ions carry + and −. Atom colours as in `src/components/Baukasten.ts` (Na violet, Cl green).
+- `alt` says what is drawn, not the answer.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Facts only, no copied sentences. Opened 2026-12-23:
+- serlo „Salze“ <https://de.serlo.org/chemie/77125/salze> (CC BY-SA 4.0): lattice, brittle with smooth faces, shift →
+  repulsion, conducts only dissolved or molten.
+- Wikipedia „Natriumchlorid“ <https://de.wikipedia.org/wiki/Natriumchlorid>: 6 neighbours, 801 °C, solid does not
+  conduct, no GHS pictogram.
+
+For other pages see `.vibe/plans/01-chemie-bindung.md` "Quellen" and open each source before use. Material values:
+`git show origin/vorgaben:konzepte/daten/stoffe.yaml`, check each value you use. Hazards from GESTIS. Unverified:
+GESTIS for the experiment on `ionengitter`; second sources for chapter 4; bond angles; water jet deflection.
+Name global sources in `sources` of `src/app.yaml` only by asking the coordinator.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Read PLAN.md "Kapitel parallel bauen": change only your chapter's files and its entry in `chapters`.
+2. `src/<chapter>/chapter.yaml` (`title`, `pages`), recap page, one page per competency after the pattern.
+3. `npx vp build` after each page; before each commit `npx vp check --fix` and `npx --no -- lernapps check`.
+4. Look at each page: `npx --no -- lernapps screenshots --desktop` (writes `screenshots/`, do not commit it), and
+   click through components and exercises.
+5. Once `ionenbindung` exists, the hint `prerequisites-in-order` of `ionengitter` is gone.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- In `{ de: …, en: … }` a comma ends the value: quote it (build failed on the pattern page).
+- Option texts like „A“ still need a `{ de, en }` map.
+- A file in `src/data/` that no page uses fails the build: add data only with the page that uses it.

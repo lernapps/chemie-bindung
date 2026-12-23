@@ -8,10 +8,11 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 - [x] `lernapps init`/`update` (0.27.0), Recherche und Plan, genehmigt vom Orchestrator im Auftrag des Menschen.
 - [x] `lernapps create --archetype explainer` (app-templates 0.45.5), Plan in Phase `code`.
 - [x] Baukasten in `src/components/`; `vp check`, `vp test`, `lernapps check` grün (noch ohne Seite, die ihn nutzt).
-- [ ] Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen (nächste Planaufgabe, vor jedem Inhalt).
-- [ ] `src/app.yaml`: noch Platzhalter. Mit der Musterseite: `format: 2`, `strand: chemie/stoffe-und-teilchen`,
-      `languages: [de, en]`, Titel, `intro`; Platzhalterkapitel `src/thema/` löschen.
-- [ ] Musterseite, Kapitel 1–4, zwei Schlussprüfungen, PR `work` → `main`.
+- [x] Inhaltsleitfaden `.agents/skills/app-content/SKILL.md`; `src/app.yaml` (de, en), Platzhalter entfernt.
+- [x] Musterseite `gitter/ionengitter` gebaut (`lernapps check` grün; Hinweis `prerequisites-in-order` bis `ionenbindung`
+      steht). Offen: Lernenden- und Fachprüfung der Seite durch frische Agenten.
+- [x] C-02, C-01 (`kugel`), C-03 aus `vorgaben` aed363b nach `src/components/` kopiert (Herkunft im Dateikopf).
+- [ ] Kapitel 1–4, zwei Schlussprüfungen, PR `work` → `main`.
 
 ## Auflagen des Orchestrators
 
@@ -72,17 +73,21 @@ K4 nutzt die drei unverändert.
 
 ## Fremde Komponenten (nie nachbauen)
 
-Fehlt sie: Stelle offen lassen und hier eintragen. Kopieren mit Herkunft (Repo, Pfad, Commit) im Dateikopf.
-Stand prüfen: `git fetch origin vorgaben; git show origin/vorgaben:konzepte/komponenten/README.md` (heute leer).
+Stand prüfen: `git fetch origin vorgaben; git show origin/vorgaben:konzepte/komponenten/README.md`.
 
-| Was | Von | Wo offen |
-|---|---|---|
-| C-01 `TeilchenAnzeige`, Modell `kugel` | #418 | Stoff/Teilchen-Bilder, K4 |
-| C-01 Modelle `atom`, `ion` | #420 | `ionenbindung`, `ionengitter`, `ionen-bilden` (soweit nicht BB) |
-| C-02 `VersuchAnzeige` | #418 | `metallbindung`, `ionengitter` (Salz/Schmelze leitet), K3/K4 |
-| C-02 Labor (Vorhersage prüfen) | andere Session | `struktur-und-eigenschaften-verbinden` |
-| C-03 `PeriodensystemAnzeige` (Sicht `en`) | #420 | `ionen-bilden`, `partialladungen-und-dipole` |
-| Atom-Lupe mit Schalen (falls nötig) | #420 | K2 |
+| Was | Von | Stand | Wo gebraucht |
+|---|---|---|---|
+| C-02 `VersuchAnzeige` | #418 | kopiert | `ionengitter` (genutzt), `metallbindung`, K3/K4 |
+| C-01 `TeilchenAnzeige`, Modell `kugel` | #418 | kopiert, ungenutzt | Stoff/Teilchen-Bilder, K4 |
+| C-01 Modelle `atom`, `ion` | #420 | **offen** | `ionenbindung`, `ionen-bilden` (soweit nicht BB) |
+| C-03 `PeriodensystemAnzeige` (Sicht `en`) | #420 | kopiert, ungenutzt | `ionen-bilden`, `partialladungen-und-dipole` |
+| C-02 Labor (Vorhersage prüfen) | andere Session | **offen** | `struktur-und-eigenschaften-verbinden` |
+| Atom-Lupe mit Schalen (falls nötig) | #420 | **offen** | K2 |
+
+C-03 braucht `elemente.yaml`; erst mit der ersten Seite, die sie nutzt (ungenutzte Daten brechen den Bau):
+`git show origin/vorgaben:konzepte/komponenten/C-03/data/elemente.yaml > src/data/elemente.yaml`, Herkunft als Kommentar.
+Wer das Kapitel zuerst baut, meldet es (gemeinsame Datei). Bis Kapitel 4 Ungenutztes vor dem PR entfernen.
+`PeriodensystemAnzeige.test.ts` importiert hier `vite-plus/test` statt `vitest` (einzige Abweichung).
 
 C-02 kennt weder Wasserstrahl mit geladenem Stab noch Hammerschlag: Hammer zeigt der BB; der Wasserstrahl ist eine
 eigene gezeichnete `figure` (SVG). Salzschmelze nur zeigen, keine Anleitung.

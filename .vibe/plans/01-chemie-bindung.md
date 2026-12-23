@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 5 }
 ---
 
 # Plan: chemie-bindung, first version
@@ -25,6 +25,7 @@ begründen aus diesem Bau Eigenschaften von Stoffen (Leitidee aus Issue #422).
 
 ## Key decisions
 
+- Kein `scope`: keine `open-task`, kein Material eines Creators.
 - Archetyp `explainer`: Issue #422 verlangt ihn; die Bausteine brauchen Erklärseiten mit Figuren vor dem Üben.
 - `format: 2`, `strand: chemie/stoffe-und-teilchen`, `languages: [de, en]` (Issue #422, regeln.md §2).
 - 4 Kapitel wie im Issue, 11 Seiten mit je einem Baustein, dazu je Kapitel eine Sammel-Wiederholung.
@@ -297,14 +298,14 @@ ergänzen, `npx vp build`, `lernapps check`, Inhaltsleitfaden nachziehen.
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Baukasten IonengitterAnzeige (Ansichten gitter, schlag) mit Test nach src/components/ bringen und die Musterseite gitter/ionengitter bauen: zeigt Beobachtung, Modell und vier Übungen aus mindestens zwei Arten.
+- [x] Baukasten IonengitterAnzeige (Ansichten gitter, schlag) mit Test nach src/components/ bringen und die Musterseite gitter/ionengitter bauen: zeigt Beobachtung, Modell und vier Übungen aus mindestens zwei Arten.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

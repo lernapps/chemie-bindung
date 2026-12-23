@@ -1,10 +1,20 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: chemie/stoffe-und-teilchen
+languages: [de, en]
+title:
+  de: Chemische Bindung
+  en: Chemical bonding
+intro:
+  de: |
+    Salz zerspringt, Kupfer lässt sich biegen, Wasser ist flüssig. Warum? Hier beobachtest du zuerst und schaust dann
+    mit dem Bindungsbaukasten, wie die Teilchen zusammenhalten.
+  en: |
+    Salt shatters, copper bends, water is a liquid. Why? First you observe, then you use the bonding kit to see how the
+    particles hold together.
+chapters: [gitter]
+sources:
+  - title: { de: "Salze (Serlo, CC BY-SA 4.0)", en: "Salts (Serlo, German, CC BY-SA 4.0)" }
+    url: https://de.serlo.org/chemie/77125/salze
+  - title: { de: "Natriumchlorid (Wikipedia, CC BY-SA 4.0)", en: "Sodium chloride (German Wikipedia, CC BY-SA 4.0)" }
+    url: https://de.wikipedia.org/wiki/Natriumchlorid
