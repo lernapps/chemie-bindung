@@ -139,7 +139,7 @@ flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest a
 
 - Aufgabe: Vier neue Stoffe, von denen du nur den Bau kennst. Welches Eigenschaftsprofil passt zu welchem?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Gitter aus Mg²⁺ und O²⁻ – schmilzt heiß, kaum löslich; Kleine Moleküle mit O-H-Gruppe – flüssig, mischbar, leitet kaum; Lange Ketten nur aus C und H – weich, unlöslich, nie Strom; Atomrümpfe in einem Elektronengas – leitet fest, lässt sich walzen
+- Lösung: Gitter aus Mg²⁺ und O²⁻ – schmilzt heiß, spröde, kaum löslich; Kleine Moleküle mit O-H-Gruppe – flüssig, mischbar, leitet kaum; Lange Ketten nur aus C und H – weich, unlöslich, nie Strom; Atomrümpfe in einem Elektronengas – leitet fest, lässt sich walzen
 - Erklärung: Was sich löst, leitet noch nicht: Dafür braucht es Ionen. Nicht jedes Salz löst sich gut. Was fest leitet, hat freie Elektronen, und ein solches Metall zerspringt nicht.
 - Tipp der App: Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und kann Wasser anpacken?
 - Link: [../?via=tutor#bau-profil](../?via=tutor#bau-profil)
