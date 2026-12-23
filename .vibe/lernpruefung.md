@@ -267,3 +267,17 @@ stehen in der Tafel rechts davon als Metalle. Kein Widerspruch in den Aufgaben, 
 
 Nicht nachgeprüft: die miterledigten Funde aus „kann später“ (8 bis 20), 1280 px, Lauf ohne JavaScript, die neu
 kopierte Komponente C-02 und die fachliche Richtigkeit von Magnesiumoxid „kaum löslich“ (Quelle nicht geöffnet).
+
+### Nachprüfung von N1 (Commit 96ea862)
+
+Nur `bau-profil`, Browser, 360 px, Deutsch und Englisch. Je Sprache alle 24 Kombinationen geprüft (jede der vier
+Bauweisen mit jedem der sechs Profile, die anderen drei richtig).
+
+- **N1 behoben.** Der Ablenker heißt jetzt „leitet fest, zerspringt“ / „conducts solid, shatters“; das Profil zum
+  Ionengitter heißt „schmilzt heiß, spröde, kaum löslich“ / „melts hot, brittle, barely dissolves“. Die App nimmt je
+  Bauweise genau ein Profil an, und keine der 20 abgewiesenen Kombinationen trifft fachlich zu: Jedes falsche Profil
+  enthält für die Bauweise mindestens eine falsche Angabe. Die Erklärung („… ein solches Metall zerspringt nicht“)
+  widerlegt den neuen Ablenker. Damit ist Fund 5 **behoben**.
+- Keine neuen Fehler. Keine Seitenfehler, kein waagrechtes Scrollen, de und en gleich.
+- Zu N4 (Vorlage, klein): Das geschlossene Auswahlfeld zeigt vom längeren Profil bei 360 px nur „schmilzt heiß,
+  spröde, kaum“; in der offenen Liste steht es ganz.
