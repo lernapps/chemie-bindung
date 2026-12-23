@@ -26,11 +26,11 @@ blocks:
       - type: text
         text:
           de: |
-            Du darfst mit Alex im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
+            Du darfst im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
             lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
             macht nur eine Fachkraft, nie du selbst.
           en: |
-            You and Alex may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
+            You may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
             can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
             trained person does this, never you.
       - type: vue-component
@@ -293,5 +293,5 @@ blocks:
           en: "An ion and its atom have the same nucleus but different numbers of electrons."
       - type: text
         text:
-          de: Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
-          en: Non-metal atoms readily take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.
+          de: Nichtmetall-Atome nehmen oft Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
+          en: Non-metal atoms often take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.

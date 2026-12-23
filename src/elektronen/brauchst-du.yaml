@@ -17,7 +17,7 @@ blocks:
         beiden, deshalb ist es ungeladen. Die Elektronen der äußersten Schale heißen **Außenelektronen**.
 
         **Edelgase** wie Neon oder Argon reagieren fast nie. Sie haben acht Außenelektronen (Helium zwei). Andere Atome
-        reagieren, weil ihnen dieser Zustand noch fehlt.
+        haben weniger Außenelektronen und reagieren leichter.
       en: |
         Can you do this already? **I can use the number of outer electrons to predict how an atom reacts.**
 
@@ -25,7 +25,7 @@ blocks:
         both, so it has no charge. The electrons of the outermost shell are called **outer electrons**.
 
         **Noble gases** such as neon or argon hardly ever react. They have eight outer electrons (helium two). Other
-        atoms react because they have not got this state yet.
+        atoms have fewer outer electrons and react more easily.
   - type: number
     id: aussenelektronen
     text:

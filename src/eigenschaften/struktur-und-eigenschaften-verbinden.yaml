@@ -24,11 +24,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Stoff:** Am Labortisch gegenüber sitzt Alex. Alex legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
+            **Stoff:** Alex aus deiner Laborgruppe legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
             **Stearinsäure**, die in Kerzen stecken kann. Beim Erwärmen und im Wasser verhalten sie sich ganz
             verschieden.
           en: |
-            **Substance:** Alex sits across the lab bench from you. Alex puts fact files side by side. Two white substances look almost the same: table salt and
+            **Substance:** Alex from your lab group puts fact files side by side. Two white substances look almost the same: table salt and
             **stearic acid**, which can be found in candles. When warmed or put into water, they behave quite
             differently.
       - type: table
@@ -101,11 +101,11 @@ blocks:
           de: |
             Wasser zieht Ionen und Moleküle mit solchen Teilladungen an und kann sie zwischen sich aufnehmen. Zucker-Moleküle
             haben viele Stellen aus einem O- und einem H-Atom (O-H-Gruppen) und lösen sich gut. Stearinsäure ist eine lange Kette aus C- und H-Atomen mit nur
-            einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Das Wasser bleibt lieber unter sich.
+            einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Wasser-Moleküle halten untereinander stärker zusammen als an der Kette.
           en: |
             Water attracts ions and molecules with such partial charges and can take them in between its own molecules.
             Sugar molecules have many spots made of an O and an H atom (O-H groups) and dissolve well. Stearic acid is a long chain of C and H atoms with
-            just a small end that has O atoms. The chain is almost non-polar: the water prefers to stay together.
+            just a small end that has O atoms. The chain is almost non-polar: water molecules hold on to each other more strongly than to the chain.
       - type: note
         title: { de: Merke, en: Remember }
         blocks:
@@ -301,8 +301,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Suche nach Stellen mit Teilladungen, an denen Wasser anpacken könnte.",
-                en: "Look for places with partial charges where water could get hold.",
+                de: "Suche nach Stellen mit Teilladungen, an denen sich Wasser-Moleküle anlagern können.",
+                en: "Look for places with partial charges where water molecules can attach.",
               }
           - text: { de: "Kaliumbromid: ein Gitter aus K⁺ und Br⁻.", en: "Potassium bromide: a lattice of K⁺ and Br⁻." }
             correct: true
@@ -344,7 +344,7 @@ blocks:
           - { de: "löslich, Lösung leitet gut", en: "dissolves, solution conducts" }
           - { de: "leitet fest, zerspringt", en: "conducts solid, shatters" }
         hint:
-          de: "Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und kann Wasser anpacken?"
+          de: "Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und können sich Wasser-Moleküle anlagern?"
           en: "Ask for each substance: which particles are they, how strongly do they hold, what can move, and can water get hold?"
         explanation:
           de: "Was sich löst, leitet noch nicht: Dafür braucht es Ionen. Nicht jedes Salz löst sich gut. Was fest leitet, hat freie Elektronen, und ein solches Metall zerspringt nicht."

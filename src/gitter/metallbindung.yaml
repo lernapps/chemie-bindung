@@ -28,8 +28,8 @@ blocks:
     blocks:
       - type: "text"
         text:
-          de: "Im Labor prüft Alex, mit dir im Team, ob Strom durch feste Stoffe fließt. Dazu dienen zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Rate, dann tippe auf **Nächster Schritt**."
-          en: "In the lab Alex, on your team, tests whether electricity flows through solids, using two metal rods on a safe power supply (6 V ~) and a lamp. Guess, then press **Next step**."
+          de: "Alex aus deiner Laborgruppe prüft, ob Strom durch feste Stoffe fließt. Dazu dienen zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Rate, dann tippe auf **Nächster Schritt**."
+          en: "Alex from your lab group tests whether electricity flows through solids, using two metal rods on a safe power supply (6 V ~) and a lamp. Guess, then press **Next step**."
       - type: "vue-component"
         component: "VersuchAnzeige"
         props:

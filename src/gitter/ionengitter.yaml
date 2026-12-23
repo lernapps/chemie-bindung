@@ -85,10 +85,12 @@ blocks:
       - type: text
         text:
           de: |
-            **Stoff:** Dann schlägt ein Hammer auf einen großen Salzkristall. Eine Schutzbrille schützt dabei die Augen. Er verbiegt sich nicht. Er
+            **Stoff:** Dann schlägt Alex aus deiner Laborgruppe mit einem Hammer auf einen großen Salzkristall und trägt
+            dabei eine Schutzbrille. Der Kristall verbiegt sich nicht. Er
             zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spröde**.
           en: |
-            **Substance:** Then a hammer hits a large salt crystal. Safety goggles protect the eyes. It does not bend. It shatters into pieces
+            **Substance:** Then Alex from your lab group hits a large salt crystal with a hammer, wearing safety
+            goggles. The crystal does not bend. It shatters into pieces
             with flat faces. A substance like this is called **brittle**.
   - type: section
     id: erklaeren

@@ -64,7 +64,7 @@ find out). New words are introduced before they are used.
 - First learning page (`ionenbindung`): all four steps, 3–5 short sentences ("Stell dir vor …").
 - Other learning pages: a few short sentences that stand alone. No refrain: each page starts with its own concrete
   thing or process (a copper wire, a spoonful of sugar, a glass of water), no two alike. Everyday things need no lab.
-  Then what is new and the question. Where Alex appears, say in passing that Alex works with you.
+  Then what is new and the question. Alex: see Story.
 - App intro (`src/app.yaml`): 2–3 short sentences that also say what one does in the app.
 - `recap` pages: no world, no role.
 - The learning goal („Am Ende kannst du …“) comes after the world. Hazard notes stay with the experiment.
@@ -89,6 +89,9 @@ Order on a page:
 Limits: 350 words to read, 350 in tasks and feedback per page; at most 4 text blocks in a row.
 
 Story: the learner works in a chemistry lab together with Alex (no pronoun, no age), who is curious and tries things.
+At the first mention on a page add only „aus deiner Laborgruppe“ / "from your lab group", then just „Alex“. No sentence
+that only introduces or describes Alex. Where Alex contributes nothing, leave Alex out.
+No humanizing of particles or substances (no „Atome wollen …“, „nimmt gern“): say what is stable, attracts or happens.
 One or two sentences per page (first learning page: see Openings). The first time a
 component appears, tell a small story, then **„Das siehst du:“** and **„Das bedienst du:“** naming every button and
 what to watch. The pattern page does this for the Baukasten; `ionenbindung` then needs only the buttons.

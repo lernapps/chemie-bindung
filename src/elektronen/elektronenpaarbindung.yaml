@@ -23,9 +23,9 @@ blocks:
       - type: text
         text:
           de: |
-            Alex, mit dir im Labor, löst Zucker in reinem Wasser. Fließt jetzt Strom hindurch? Rate vor jedem Schritt.
+            Alex aus deiner Laborgruppe löst Zucker in reinem Wasser. Fließt jetzt Strom hindurch? Rate vor jedem Schritt.
           en: |
-            Alex, in the lab with you, dissolves sugar in pure water. Does electricity flow through it now? Guess before each step.
+            Alex from your lab group dissolves sugar in pure water. Does electricity flow through it now? Guess before each step.
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -70,14 +70,14 @@ blocks:
         text:
           de: |
             Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen
-            Teilchen aus mehreren Atomen. Du weißt schon: Atome wollen eine Schale wie ein **Edelgas**. Das
-            sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
-            Atome darin zusammen?
+            Teilchen aus mehreren Atomen. Du weißt schon: Atome sind besonders stabil, wenn ihre Schale wie bei
+            einem **Edelgas** besetzt ist. Das sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
+            Atome in einem Molekül zusammen?
           en: |
             Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without
-            charge, made of several atoms. You know already: atoms tend towards a shell like a **noble gas**.
-            That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
-            holds the atoms in them together?
+            charge, made of several atoms. You know already: atoms are especially stable when their shell is filled
+            like that of a **noble gas**. That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
+            holds the atoms in a molecule together?
       - type: definition
         term: { de: Elektronenpaarbindung, en: Covalent bond }
         explanation:
@@ -86,12 +86,12 @@ blocks:
       - type: text
         text:
           de: |
-            Ein Chlor-Atom hat sieben Außenelektronen. Treffen zwei, will jedes eines dazu, keines gibt ab.
+            Ein Chlor-Atom hat sieben Außenelektronen. Treffen zwei, fehlt jedem eines, und keines gibt ab.
 
             **Das siehst du:** zwei Chlor-Atome, jeder Punkt ein Außenelektron. **Das bedienst du:** *Teilen* schiebt
             die Atome zusammen. Zähle danach, was bei jedem Atom liegt, die zwei in der Mitte mit.
           en: |
-            A chlorine atom has seven outer electrons. When two meet, each wants one more and neither gives one away.
+            A chlorine atom has seven outer electrons. When two meet, each is one short and neither gives one away.
 
             **What you see:** two chlorine atoms, each dot an outer electron. **What you use:** *Share* pushes the atoms
             together. Then count what each atom has, including the two in the middle.
@@ -206,8 +206,8 @@ blocks:
               en: Not every outer electron has to be shared. How many is phosphorus short?
           - answer: 8
             message:
-              de: Acht will das P-Atom am Ende haben. Fünf hat es schon.
-              en: Eight is what the P atom wants in the end. It already has five.
+              de: Mit acht ist die Schale voll. Fünf hat das P-Atom schon.
+              en: Eight fills the shell. The P atom already has five.
           - answer: 1
             message:
               de: Nach einem geteilten Paar zählt das P-Atom erst sechs.
