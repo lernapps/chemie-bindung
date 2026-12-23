@@ -87,3 +87,30 @@ ok: keine Welt, keine Rolle.
   Stoffe. Alex forscht mit dir.“ en: “In the chemistry lab you study substances. Alex does research with you.”
 - kann: Die Einstiege haben drei bis fünf Sätze; die Regel nennt für Folgeseiten ein bis zwei. Die zusätzlichen Sätze
   tragen Gegenstand und Frage, daher kein Muss.
+
+## Nachprüfung 17ed43b (de, en, 360 px)
+
+Einstiege und App-Einleitung: ok. Die Anfänge sind verschieden (kein Kehrvers), die Einleitung sagt, was man tut, die
+früheren „muss“ sind behoben. Kein Überlauf bei 360 px.
+- kann: `raeumliche-struktur-von-molekuelen`: „Moleküle“ erst erklären, dann fragen: „**Moleküle** sind Teilchen aus
+  fest verbundenen Atomen. Welche Form haben sie wirklich?“ en: “**Molecules** are particles of firmly joined atoms.
+  What shape do they really have?”
+
+### „Alex“ ohne Vorstellung
+Vorgestellt ist Alex auf `ionenbindung`, `ionen-bilden`, `elektronenpaarbindung` und `metallbindung`: ok.
+
+**muss:** Auf diesen Seiten erfährt nicht, wer Alex ist, wer sie zuerst öffnet. Vorschlag jeweils für die erste
+Nennung (verschieden formuliert, damit kein Kehrvers entsteht):
+
+| Seite | Erste Nennung | Vorschlag de / en |
+|---|---|---|
+| `ionengitter` | „Dann schlägt Alex …“ | „Dann schlägt Alex, mit dir im Labor, …“ / “Then Alex, in the lab with you, …” |
+| `raeumliche-struktur-von-molekuelen` | „Alex knotet …“ | „Alex forscht mit dir. Alex knotet …“ / “Alex does research with you. Alex ties …” |
+| `partialladungen-und-dipole` | „Alex reibt …“ | „Alex aus deinem Team reibt …“ / “Your teammate Alex rubs …” |
+| `wechselwirkungen-zwischen-teilchen` | „Alex tropft …“ | „Im Labor tropft Alex, mit dir im Team, …“ / “In the lab your teammate Alex drips …” |
+| `lewis-formeln` | „In Alex' Chipstüte …“ | „Alex lernt mit dir. In Alex' Chipstüte …“ / “Alex is learning with you. …” |
+| `bindungstypen-vergleichen` | „Alex nimmt …“ | „Im Labor nimmt Alex, mit dir im Team, …“ / “In the lab your teammate Alex takes …” |
+| `struktur-und-eigenschaften-verbinden` | „Alex legt …“ | „Alex, mit dir im Labor, legt …“ / “Alex, in the lab with you, puts …” |
+
+- kann: `eigenschaften/brauchst-du` (Wiederholung, Aufgabe „Alex beschreibt Kupfer“): „Jemand beschreibt Kupfer.“ /
+  “Someone describes copper.” So braucht die Seite keine Rolle.
