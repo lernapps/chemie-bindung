@@ -1,6 +1,7 @@
 # Versuch Natrium + Chlor: nur zeigen, keine Mengen, keine Anleitung. Gefahren belegt (geöffnet 2026-12-23):
 # Natrium H260, H314, EUH014 (SDB Carl Roth, bl.physik.uni-muenchen.de/tandem/asi/sdb/natrium.pdf);
-# Chlor H270, H280, H315, H319, H330, H335, H400, H410 (SDB Air Liquide Chlor, de.airliquide.com, Gasflasche P1722).
+# Chlor H270, H280, H315, H319, H330, H335, H400, H410, Zeichen GHS03, 04, 06, 09 (SDB Air Liquide Chlor, Rev. 5.01,
+# de.airliquide.com/statics/2026-05/air-liquide-de-sicherheitsdatenblatt-chlor-gasflasche-p1722.pdf).
 # Beobachtung (gelbe Flamme, weiches Metall): de.wikipedia.org/wiki/Natrium.
 title: { de: Ionen bilden, en: Forming ions }
 description:
@@ -24,18 +25,18 @@ blocks:
         text:
           de: |
             Alex darf zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
-            lebensgefährlich. Natrium ätzt und entzündet sich mit Wasser. Das macht nur eine Fachkraft, nie du selbst. Auf
-            der Chlorflasche steht auch das Totenkopf-Zeichen für Lebensgefahr; in der Anzeige unten fehlt es.
+            lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
+            macht nur eine Fachkraft, nie du selbst.
           en: |
             Alex may watch: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
-            can kill. Sodium is corrosive and catches fire with water. Only a trained person does this, never you. The
-            chlorine cylinder also carries the skull and crossbones for danger to life; the display below lacks it.
+            can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
+            trained person does this, never you.
       - type: vue-component
         component: VersuchAnzeige
         props:
           gefaess: reagenzglas
           geraete: [brenner]
-          sicherheit: [abzug, schutzbrille, ghs02, ghs03, ghs05]
+          sicherheit: [abzug, schutzbrille, ghs02, ghs05, ghs03, ghs04, ghs06, ghs09]
           texte:
             bild:
               de: Reagenzglas über einem Brenner. Was man sieht, steht im Satz darunter.
@@ -48,8 +49,20 @@ blocks:
               abzug: { de: Abzug benutzen, en: Use a fume cupboard }
               schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
               ghs02: { de: "Natrium: entzündbar mit Wasser", en: "Sodium: flammable with water" }
-              ghs03: { de: "Chlor: brandfördernd", en: "Chlorine: oxidising" }
               ghs05: { de: "Natrium: ätzend", en: "Sodium: corrosive" }
+              ghs03:
+                { de: "Chlor: kann Brand verursachen oder verstärken", en: "Chlorine: may cause or intensify fire" }
+              ghs04:
+                {
+                  de: "Chlor: Gas unter Druck, kann beim Erwärmen explodieren",
+                  en: "Chlorine: gas under pressure, may explode if heated",
+                }
+              ghs06: { de: "Chlor: Lebensgefahr beim Einatmen", en: "Chlorine: fatal if inhaled" }
+              ghs09:
+                {
+                  de: "Chlor: sehr giftig für Wasserlebewesen, mit langer Wirkung",
+                  en: "Chlorine: very toxic to aquatic life with long lasting effects",
+                }
             brennerAn: { de: Brenner an, en: Burner on }
             brennerAus: { de: Brenner aus, en: Burner off }
           schritte:

@@ -77,8 +77,8 @@ blocks:
               stand:
                 brenner: false
             - satz:
-                de: "Das Salz bleibt fest und weiß, auch nach längerem Erhitzen."
-                en: "The salt stays solid and white, even after longer heating."
+                de: "Das Salz bleibt fest und weiß. Es schmilzt erst bei 801 °C (Schmelztemperatur): Seine Teilchen halten sehr fest zusammen. Womit?"
+                en: "The salt stays solid and white. It melts only at 801 °C (melting temperature): its particles hold together very tightly. How?"
               inhalt:
                 feststoff: "weiss"
               stand:
@@ -86,10 +86,6 @@ blocks:
         nojs:
           de: "Versuch: Erhitzter Zucker schmilzt schnell und wird braun. Kochsalz bleibt in derselben Flamme fest."
           en: "Experiment: heated sugar quickly melts and turns brown. Table salt stays solid in the same flame."
-      - type: "text"
-        text:
-          de: "**Stoff:** Kochsalz schmilzt erst bei 801 °C (Schmelztemperatur). Seine Teilchen halten also sehr fest zusammen. Womit?"
-          en: "**Substance:** table salt melts only at 801 °C (melting temperature). So its particles hold together very tightly. How?"
   - type: "section"
     id: "erklaeren"
     title:

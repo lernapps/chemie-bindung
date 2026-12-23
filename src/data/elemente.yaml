@@ -1,6 +1,8 @@
 # Elemente der Karte (PeriodensystemAnzeige, C-03): die 90 Einträge mit IUPAC-Gruppe, ohne Lanthanoide und Actinoide
 # (La–Yb, Ac–No). Unverändert übernommen aus lernapps/apps, Branch konzepte/chemie, konzepte/daten/elemente.yaml
 # (2026-12-23). Nicht von Hand ändern: Fehler dem Orchestrator melden.
+# Abweichung (Fachabnahme, Auftrag des Orchestrators, am Ursprung nachzuziehen): art bei Se nichtmetall (rotes Selen;
+# graues gilt als Halbmetall), bei Bi und Po metall (Wikipedia, Serie „Metall“), bei At unbekannt (Einordnung offen).
 # masse: CIAAW, abgekürzte Standard-Atommasse in u (https://www.ciaaw.org/abridged-atomic-weights.htm).
 # en: Pauling-Tabelle (https://en.wikipedia.org/wiki/Electronegativities_of_the_elements_(data_page)). Namen: Wikidata.
 - {
@@ -362,7 +364,7 @@
     hauptgruppe: 6,
     masse: 78.971,
     en: 2.55,
-    art: { de: grenzfall, en: grenzfall },
+    art: { de: nichtmetall, en: nichtmetall },
   }
 - {
     symbol: { de: "Br", en: "Br" },
@@ -726,7 +728,7 @@
     hauptgruppe: 5,
     masse: 208.98,
     en: 2.02,
-    art: { de: grenzfall, en: grenzfall },
+    art: { de: metall, en: metall },
   }
 - {
     symbol: { de: "Po", en: "Po" },
@@ -736,7 +738,7 @@
     gruppe: 16,
     hauptgruppe: 6,
     en: 2.0,
-    art: { de: grenzfall, en: grenzfall },
+    art: { de: metall, en: metall },
   }
 - {
     symbol: { de: "At", en: "At" },
@@ -746,7 +748,7 @@
     gruppe: 17,
     hauptgruppe: 7,
     en: 2.2,
-    art: { de: grenzfall, en: grenzfall },
+    art: { de: unbekannt, en: unbekannt },
   }
 - {
     symbol: { de: "Rn", en: "Rn" },

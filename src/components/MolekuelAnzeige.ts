@@ -220,9 +220,9 @@ export function teilladungen(name: Name): ("δ+" | "δ−" | "")[] {
   });
 }
 
-/** An electronegativity with one decimal and the sign of the language. */
+/** An electronegativity with two decimals and the sign of the language. */
 export const enText = (symbol: Kuerzel, dezimal: string): string =>
-  ELEMENTE[symbol].en.toFixed(1).replace(".", dezimal);
+  ELEMENTE[symbol].en.toFixed(2).replace(".", dezimal);
 
 /** Two water molecules; together: a hydrogen of the left one points to a free pair of the oxygen of the right one. */
 export function bruecke(nah: boolean) {

@@ -90,8 +90,8 @@ blocks:
             enGross: { de: große Elektronegativität, en: high electronegativity }
             keinWert: { de: ohne Wert, en: no value }
         nojs:
-          de: "Periodensystem: Die Elektronegativität wächst in einer Periode nach rechts und sinkt in einer Gruppe nach unten. H hat 2,2, C 2,55, N 3,04, O 3,44, Cl 3,16."
-          en: "Periodic table: electronegativity grows to the right in a period and falls down a group. H has 2.2, C 2.55, N 3.04, O 3.44, Cl 3.16."
+          de: "Periodensystem: Die Elektronegativität wächst in einer Periode nach rechts und sinkt in einer Gruppe nach unten. H hat 2,20, C 2,55, N 3,04, O 3,44, Cl 3,16."
+          en: "Periodic table: electronegativity grows to the right in a period and falls down a group. H has 2.20, C 2.55, N 3.04, O 3.44, Cl 3.16."
       - type: text
         text:
           de: |
@@ -99,12 +99,18 @@ blocks:
             **polar**. Dieses Atom trägt eine kleine **Teilladung** (Fachwort: **Partialladung**) δ− (delta minus), das andere δ+. Das ist viel
             weniger als die Ladung eines Ions. Zwischen C und H (0,35) gilt die Bindung als unpolar.
 
+            Die 0,4 sind nur eine Faustregel, und der Übergang zu Ionen ist fließend: Ist der Unterschied sehr groß, wie
+            bei Natrium und Chlor (2,23), geht das Elektron fast ganz hinüber. Dann entstehen Ionen, wie im Kochsalz.
+
             Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
             Kohlenstoffdioxid.
           en: |
             If the difference is larger than about 0.4, one atom draws the electrons closer: the bond is **polar**. That
             atom carries a small **partial charge** δ− (delta minus), the other δ+. This is much less than the charge of
             an ion. Between C and H (0.35) the bond counts as non-polar.
+
+            The 0.4 is only a rule of thumb, and the change to ions is gradual: if the difference is very large, as with
+            sodium and chlorine (2.23), the electron moves over almost completely. Then ions form, as in table salt.
 
             In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon dioxide.
       - type: vue-component
@@ -130,8 +136,8 @@ blocks:
           zurueck: { de: Zurücksetzen, en: Reset }
           dezimal: { de: ",", en: "." }
         nojs:
-          de: "Bild: Wasser mit O (3,4) δ− und zwei H (2,2) δ+."
-          en: "Picture: water with O (3.4) δ− and two H (2.2) δ+."
+          de: "Bild: Wasser mit O (3,44) δ− und zwei H (2,20) δ+."
+          en: "Picture: water with O (3.44) δ− and two H (2.20) δ+."
       - type: vue-component
         component: MolekuelAnzeige
         props:

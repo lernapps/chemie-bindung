@@ -29,7 +29,7 @@ published.
 | | `lewis-formeln` | Lewis-Formeln einfacher Moleküle zeichnen und lesen | open |
 | `molekuele` | `raeumliche-struktur-von-molekuelen` | den räumlichen Bau einfacher Moleküle beschreiben (Wasser, Methan) | `ammoniak-form`, `bereiche-zaehlen`, `kohlendioxid-form`, `form-zuordnen` |
 | | `partialladungen-und-dipole` | erklären, wie Partialladungen entstehen, und Dipole erkennen | `unterschied-nh`, `ammoniak-ladung`, `welche-dipole`, `strahl-beweis` |
-| | `wechselwirkungen-zwischen-teilchen` | Wechselwirkungen wie Wasserstoffbrücken nennen und Stoffeigenschaften erklären | `bruecke-bild`, `sieden-was-trennt`, `schwefelwasserstoff-kette`, `kraft-zuordnen` |
+| | `wechselwirkungen-zwischen-teilchen` | Wechselwirkungen wie Wasserstoffbrücken nennen und Stoffeigenschaften erklären | `bruecke-bild`, `sieden-was-trennt`, `schwefelwasserstoff-kette`, `kraft-zuordnen`, `gleiche-formel`, `kraefte-ohne-bruecke` |
 | `eigenschaften` | `bindungstypen-vergleichen` | Stoffe nach ihrer Bindung ordnen | open |
 | | `struktur-und-eigenschaften-verbinden` | aus Bau und Bindung auf Eigenschaften eines Stoffs schließen | open |
 

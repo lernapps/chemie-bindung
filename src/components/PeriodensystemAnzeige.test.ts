@@ -97,6 +97,7 @@ describe("texts", () => {
     expect(feldwert(Na, "masse", ",")).toBe("22,99");
     expect(feldwert(Na, "en", ".")).toBe("0.93");
     expect(feldwert(H, "en", ",")).toBe("–");
+    expect(feldwert({ ...Na, en: 2.2 }, "en", ",")).toBe("2,20");
   });
 
   it("names the kind or the value in the list for narrow screens", () => {

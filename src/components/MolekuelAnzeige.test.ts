@@ -56,8 +56,9 @@ test("partial charges and electronegativity", () => {
   expect(teilladungen("co2")).toEqual(["δ+", "δ−", "δ−"]);
   expect(teilladungen("ch4").join("")).toBe("");
   expect(teilladungen("cl2").join("")).toBe("");
-  expect(enText("O", ",")).toBe("3,4");
-  expect(enText("H", ".")).toBe("2.2");
+  expect(enText("O", ",")).toBe("3,44");
+  expect(enText("H", ".")).toBe("2.20");
+  expect(enText("C", ",")).toBe("2,55");
 });
 
 test("steps per view; the hydrogen bond joins δ+ H and O", () => {

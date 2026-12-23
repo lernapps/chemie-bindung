@@ -75,11 +75,15 @@ export function enFarbe(wert: number | undefined): string {
 /** A number with the decimal sign of the page's language. */
 export const zahl = (wert: number, komma: string): string => String(wert).replace(".", komma);
 
+/** Electronegativities always with two decimals (local change in lernapps/chemie-bindung). */
+const wertText = (sicht: Sicht, wert: number, komma: string): string =>
+  sicht === "en" ? wert.toFixed(2).replace(".", komma) : zahl(wert, komma);
+
 /** What a cell shows under the symbol in a view. */
 export function feldwert(element: Eintrag, sicht: Sicht, komma: string): string {
   if (sicht === "art") return String(element.nummer);
   const wert = sicht === "masse" ? element.masse : element.en;
-  return wert === undefined ? "–" : zahl(wert, komma);
+  return wert === undefined ? "–" : wertText(sicht, wert, komma);
 }
 
 /** What the list for narrow screens says about an element: its kind, or the value of the view. */
@@ -120,9 +124,9 @@ export function satz(element: Eintrag, sichten: readonly Sicht[], texte: Satztex
     artName(element.art, texte),
   ];
   const werte: string[] = [];
-  const nenne = (name: string | undefined, wert: number | undefined, einheit: string) =>
-    werte.push(`${name ?? ""} ${wert === undefined ? texte.ohne : zahl(wert, texte.komma) + einheit}.`);
-  if (sichten.includes("masse")) nenne(texte.masseName, element.masse, "\u00a0u");
-  if (sichten.includes("en")) nenne(texte.enName, element.en, "");
+  const nenne = (name: string | undefined, sicht: Sicht, wert: number | undefined, einheit: string) =>
+    werte.push(`${name ?? ""} ${wert === undefined ? texte.ohne : wertText(sicht, wert, texte.komma) + einheit}.`);
+  if (sichten.includes("masse")) nenne(texte.masseName, "masse", element.masse, "\u00a0u");
+  if (sichten.includes("en")) nenne(texte.enName, "en", element.en, "");
   return [`${teile.join(", ")}.`, ...werte].join(" ");
 }

@@ -153,8 +153,8 @@ blocks:
               de: N hat ein freies Paar und zieht das H von Wasser an.
               en: N has a lone pair and attracts the H of water.
         explanation:
-          de: Prüfe das H (an O, N oder F?) und das Ziel (freies Paar an O, N oder F?).
-          en: Check the H (bonded to O, N or F?) and the target (lone pair on O, N or F?).
+          de: Prüfe H und Ziel.
+          en: Check the H and the target.
       - type: single-choice
         id: sieden-was-trennt
         text:
@@ -168,8 +168,8 @@ blocks:
               }
             correct: false
             info:
-              de: Kondensiert Dampf, entsteht wieder Wasser. Was blieb also ganz?
-              en: When steam condenses you get water again. So what stayed whole?
+              de: Dampf wird wieder Wasser. Was blieb ganz?
+              en: Steam turns back into water. What stayed whole?
           - text:
               {
                 de: "Die Wasser-Moleküle dehnen sich aus und werden leichter.",
@@ -177,8 +177,8 @@ blocks:
               }
             correct: false
             info:
-              de: Moleküle verändern ihre Größe nicht. Ändert sich ihr Abstand?
-              en: Molecules do not change size. Does their distance change?
+              de: Ändert sich ihre Größe oder ihr Abstand?
+              en: Does their size change, or their distance?
           - text:
               {
                 de: "Die Moleküle reißen sich voneinander los und bleiben selbst ganz.",
@@ -237,11 +237,11 @@ blocks:
             }
           - { de: "Die Teilchen selbst werden flüssig.", en: "The particles themselves become liquid." }
         hint:
-          de: "Frage: Ändert sich beim Sieden oder Kondensieren etwas in den Molekülen oder nur zwischen ihnen?"
-          en: "Ask: when something boils or condenses, does anything change inside the molecules, or only between them?"
+          de: "Ändert sich beim Sieden etwas in oder zwischen den Molekülen?"
+          en: "On boiling, does something change inside or between the molecules?"
         explanation:
-          de: "Die Bindungen im Molekül bleiben beim Sieden ganz, sie erklären den Unterschied nicht. Ein einzelnes Molekül ist nie flüssig, erst der Stoff aus sehr vielen."
-          en: "The bonds inside the molecule stay whole on boiling, so they do not explain the difference. A single molecule is never liquid; only the substance made of very many is."
+          de: "Sieden trennt Moleküle, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül."
+          en: "Boiling parts molecules, not bonds. Only the substance is liquid, never a molecule."
         links:
           - title: { de: "Methan (Wikipedia)", en: "Methane (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Methan
@@ -250,8 +250,8 @@ blocks:
       - type: single-choice
         id: schwefelwasserstoff-kette
         text:
-          de: "Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,2). Welche Kette erklärt das?"
-          en: "Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.2). Which chain explains this?"
+          de: "Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,20). Welche Kette erklärt das?"
+          en: "Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.20). Which chain explains this?"
         options:
           - text:
               {
@@ -260,8 +260,8 @@ blocks:
               }
             correct: false
             info:
-              de: Beim Sieden bleiben die Bindungen im Molekül. Welche Kräfte werden überwunden?
-              en: Bonds inside the molecule stay when boiling. Which forces are overcome?
+              de: Welche Kräfte überwindet Sieden?
+              en: Which forces does boiling overcome?
           - text:
               {
                 de: "S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur.",
@@ -278,8 +278,8 @@ blocks:
               }
             correct: false
             info:
-              de: Schwerere Teilchen fliegen nicht leichter davon. Vergleiche die Anziehung.
-              en: Heavier particles do not fly off more easily. Compare the attraction.
+              de: Vergleiche die Anziehung.
+              en: Compare the attraction.
           - text:
               {
                 de: "H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur.",
@@ -287,8 +287,8 @@ blocks:
               }
             correct: false
             info:
-              de: Auch unpolare Moleküle ziehen sich an. Ganz ohne Kräfte geht es nicht.
-              en: Even non-polar molecules attract each other. There are always forces.
+              de: Auch unpolare Moleküle ziehen sich an.
+              en: Even non-polar molecules attract each other.
         explanation:
           de: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
           en: Compare the partial charges first, then the kind of attraction.
@@ -346,11 +346,55 @@ blocks:
                 en: "What comes apart on boiling: atoms or whole molecules?",
               }
         explanation:
-          de: "Gleiche Atome, anders verbunden: Wo das H sitzt, entscheidet über die Kräfte zwischen den Molekülen."
-          en: "Same atoms, joined differently: where the H sits decides the forces between the molecules."
+          de: "Wo das H sitzt, entscheidet über die Kräfte."
+          en: "Where the H sits decides the forces."
         links:
           - title: { de: "Dimethylether (Wikipedia)", en: "Dimethyl ether (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Dimethylether
+      - type: multiple-choice
+        id: kraefte-ohne-bruecke
+        text:
+          de: "Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan (unpolar) siedet bei −42 °C, das gleich schwere Ethanal (Dipol, alle H am C) bei 20 °C. Was stimmt?"
+          en: "Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane (non-polar) boils at −42 °C, ethanal of the same mass (dipole, all H on C) at 20 °C. What is correct?"
+        options:
+          - text:
+              {
+                de: "Br₂ ist größer: stärkere Van-der-Waals-Kräfte.",
+                en: "Br₂ is larger: stronger Van der Waals forces.",
+              }
+            correct: true
+            info:
+              {
+                de: "Große Elektronenhüllen verschieben sich leichter.",
+                en: "Large electron clouds shift more easily.",
+              }
+          - text: { de: "Die Br–Br-Bindung ist fester als Cl–Cl.", en: "The Br–Br bond is stronger than Cl–Cl." }
+            correct: false
+            info: { de: "Was trennt sich beim Sieden?", en: "What comes apart on boiling?" }
+          - text:
+              {
+                de: "Bei Ethanal wirken zusätzlich Dipol-Dipol-Kräfte.",
+                en: "In ethanal, dipole-dipole forces act in addition.",
+              }
+            correct: true
+            info: { de: "Plus- und Minusseiten ziehen sich an.", en: "Plus and minus sides attract." }
+          - text:
+              {
+                de: "Ethanal bildet untereinander Wasserstoffbrücken.",
+                en: "Ethanal molecules form hydrogen bonds with each other.",
+              }
+            correct: false
+            info: { de: "Woran hängen seine H?", en: "What are its H atoms bonded to?" }
+        explanation: { de: "Prüfe Größe, Dipol und H an O, N oder F.", en: "Check size, dipole and H on O, N or F." }
+        links:
+          - title: { de: "Propan (Wikipedia)", en: "Propane (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Propan
+          - title: { de: "Acetaldehyd (Wikipedia)", en: "Acetaldehyde (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Acetaldehyd
+          - title: { de: "Brom (Wikipedia)", en: "Bromine (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Brom
+          - title: { de: "Chlor (Wikipedia)", en: "Chlorine (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Chlor
       - type: text
         text:
           de: |
