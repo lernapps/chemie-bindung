@@ -109,7 +109,7 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
   - ✗ Bild C – An welches Atom ist dieses H gebunden? Ist es dadurch stark δ+?
   - ✓ Bild D – N hat ein freies Paar und zieht das H von Wasser an.
 - Lösung: Bild A; Bild D
-- Erklärung: Prüfe H und Ziel.
+- Erklärung: Nötig: H an O, N oder F, gegenüber ein freies Paar.
 - Link: [../?via=tutor#bruecke-bild](../?via=tutor#bruecke-bild)
 
 ### Aufgabe sieden-was-trennt
@@ -130,7 +130,7 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 - Aufgabe: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Methan ist schon bei −162 °C gasförmig. – Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.; Wasser ist flüssig. – Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.; Wasserdampf kondensiert zu Wasser. – Teilchen, die ganz geblieben sind, finden wieder zueinander.; Ammoniak siedet viel höher als Methan. – Am N sitzt ein freies Paar: Auch hier entstehen Wasserstoffbrücken.
-- Erklärung: Sieden trennt Moleküle, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül.
+- Erklärung: Sieden trennt Moleküle voneinander, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül.
 - Tipp der App: Ändert sich beim Sieden etwas in oder zwischen den Molekülen?
 - Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)
 
@@ -142,7 +142,7 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
   - ✗ Die S–H-Bindungen sind schwächer als O–H → sie brechen schon bei wenig Wärme → einzelne Atome entweichen als Gas → niedrige Siedetemperatur. – Welche Kräfte überwindet Sieden?
   - ✓ S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur. – Die Elektronegativität von S liegt nahe bei der von H.
   - ✗ H₂S-Moleküle sind schwerer als Wasser-Moleküle → sie haben beim Stoßen mehr Schwung → sie reißen sich leichter los → niedrige Siedetemperatur. – Vergleiche die Anziehung.
-  - ✗ H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur. – Auch unpolare Moleküle ziehen sich an.
+  - ✗ H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur. – Gewinkelt hebt sich nichts auf. Auch unpolare Moleküle ziehen sich an.
 - Lösung: S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur.
 - Erklärung: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
@@ -170,5 +170,5 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
   - ✓ Bei Ethanal wirken zusätzlich Dipol-Dipol-Kräfte. – Plus- und Minusseiten ziehen sich an.
   - ✗ Ethanal bildet untereinander Wasserstoffbrücken. – Woran hängen seine H?
 - Lösung: Br₂ ist größer: stärkere Van-der-Waals-Kräfte.; Bei Ethanal wirken zusätzlich Dipol-Dipol-Kräfte.
-- Erklärung: Prüfe Größe, Dipol und H an O, N oder F.
+- Erklärung: Größere Moleküle: stärkere Van-der-Waals-Kräfte. Dipole: zusätzlich Dipol-Dipol-Kräfte.
 - Link: [../?via=tutor#kraefte-ohne-bruecke](../?via=tutor#kraefte-ohne-bruecke)

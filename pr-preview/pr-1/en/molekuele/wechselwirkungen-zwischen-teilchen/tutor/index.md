@@ -109,7 +109,7 @@ the molecules. The molecules stay close and slide past one another.
   - ✗ Picture C – Which atom is this H bonded to? Is it strongly δ+ because of that?
   - ✓ Picture D – N has a lone pair and attracts the H of water.
 - Solution: Picture A; Picture D
-- Explanation: Check the H and the target.
+- Explanation: Needed: H on O, N or F, facing a lone pair.
 - Link: [../?via=tutor#bruecke-bild](../?via=tutor#bruecke-bild)
 
 ### Exercise sieden-was-trennt
@@ -130,7 +130,7 @@ the molecules. The molecules stay close and slide past one another.
 - Task: Substance and particles. Which explanation fits which observation?
 - Answer format: match each item on the left with one on the right
 - Solution: Methane is already a gas at −162 °C. – Only very weak forces act between the non-polar particles.; Water is a liquid. – Each particle can form several bridges to its neighbours.; Steam condenses to water. – Particles that stayed whole come together again.; Ammonia boils much higher than methane. – The N has a lone pair: hydrogen bonds form here too.
-- Explanation: Boiling parts molecules, not bonds. Only the substance is liquid, never a molecule.
+- Explanation: Boiling separates molecules from each other; it breaks no bonds. Only the substance is liquid, never a molecule.
 - The app's hint: On boiling, does something change inside or between the molecules?
 - Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)
 
@@ -142,7 +142,7 @@ the molecules. The molecules stay close and slide past one another.
   - ✗ The S–H bonds are weaker than O–H → they break with little heat → single atoms escape as a gas → low boiling temperature. – Which forces does boiling overcome?
   - ✓ S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature. – The electronegativity of S is close to that of H.
   - ✗ H₂S molecules are heavier than water molecules → they have more momentum in collisions → they break loose more easily → low boiling temperature. – Compare the attraction.
-  - ✗ H₂S is bent, so the partial charges cancel → it is not a dipole → no forces act between the molecules → low boiling temperature. – Even non-polar molecules attract each other.
+  - ✗ H₂S is bent, so the partial charges cancel → it is not a dipole → no forces act between the molecules → low boiling temperature. – Bent, nothing cancels. Even non-polar molecules attract each other.
 - Solution: S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature.
 - Explanation: Compare the partial charges first, then the kind of attraction.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
@@ -170,5 +170,5 @@ the molecules. The molecules stay close and slide past one another.
   - ✓ In ethanal, dipole-dipole forces act in addition. – Plus and minus sides attract.
   - ✗ Ethanal molecules form hydrogen bonds with each other. – What are its H atoms bonded to?
 - Solution: Br₂ is larger: stronger Van der Waals forces.; In ethanal, dipole-dipole forces act in addition.
-- Explanation: Check size, dipole and H on O, N or F.
+- Explanation: Larger molecules: stronger Van der Waals forces. Dipoles: dipole-dipole forces in addition.
 - Link: [../?via=tutor#kraefte-ohne-bruecke](../?via=tutor#kraefte-ohne-bruecke)
