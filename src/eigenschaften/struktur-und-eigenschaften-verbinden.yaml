@@ -105,11 +105,11 @@ blocks:
           - type: text
             text:
               de: |
-                Schmelzen Molekülstoffe, lösen sich vor allem die Moleküle voneinander, nicht die Atome im Molekül.
-                Darum reicht dafür oft wenig Wärme.
+                Frage immer zuerst nach den Teilchen, weil davon abhängt, wie stark sie zusammenhalten und ob Ladungen
+                wandern können. Erst dann folgt die Eigenschaft.
               en: |
-                When substances made of molecules melt, mainly the molecules come apart, not the atoms inside a molecule.
-                That is why little heat is often enough.
+                Always ask about the particles first, because they decide how strongly the substance holds together and
+                whether charges can move. The property follows from that.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -156,51 +156,16 @@ blocks:
         explanation:
           de: Beim Schmelzen kommt es darauf an, wie stark sich die Teilchen untereinander anziehen.
           en: For melting, what counts is how strongly the particles attract each other.
-      - type: multiple-choice
-        id: vorhersage-x
-        text:
-          de: "Stoff X ist unbekannt. Du weißt nur: Er ist ein Gitter aus K⁺- und Cl⁻-Ionen. Sage voraus, was stimmt. Danach prüfst du es im Labor."
-          en: "Substance X is unknown. You only know: it is a lattice of K⁺ and Cl⁻ ions. Predict what is true. Then you test it in the lab."
-        options:
-          - text: { de: "Er zerspringt bei einem Schlag.", en: "It shatters when hit." }
-            correct: true
-            info:
-              {
-                de: "Verschobene Schichten bringen gleiche Ladungen zusammen.",
-                en: "Shifted layers bring equal charges together.",
-              }
-          - text: { de: "Er leitet schon als trockener Feststoff.", en: "It conducts even as a dry solid." }
-            correct: false
-            info:
-              {
-                de: "Überlege, ob die Ionen im Gitter wandern können.",
-                en: "Think about whether the ions can move in the lattice.",
-              }
-          - text:
-              { de: "Über dem Brenner bleibt er lange fest.", en: "Over the burner it stays solid for a long time." }
-            correct: true
-            info: { de: "Ionen ziehen sich stark an.", en: "Ions attract each other strongly." }
-          - text: { de: "In Wasser gelöst leitet er Strom.", en: "Dissolved in water it conducts electricity." }
-            correct: true
-            info: { de: "Gelöst sind die Ionen beweglich.", en: "Once dissolved the ions can move." }
-          - text:
-              {
-                de: "Er ist ein Metall, weil Kalium ein Metall ist.",
-                en: "It is a metal because potassium is a metal.",
-              }
-            correct: false
-            info:
-              {
-                de: "Im Gitter liegt Kalium als Ion K⁺ vor, nicht als Metall.",
-                en: "In the lattice potassium is an ion K⁺, not a metal.",
-              }
-        explanation:
-          de: Aus dem Bau (Ionengitter) folgen Sprödigkeit, hohe Schmelztemperatur und Leitfähigkeit nur mit beweglichen Ionen.
-          en: From the structure (ionic lattice) follow brittleness, a high melting temperature and conduction only with mobile ions.
       - type: text
         text:
-          de: Jetzt prüft Alex Stoff X im Labor. Vergleiche jeden Befund mit deiner Vorhersage.
-          en: Now Alex tests substance X in the lab. Compare each finding with your prediction.
+          de: |
+            Stoff X ist unbekannt. Du weißt nur: Er ist ein Gitter aus K⁺- und Cl⁻-Ionen. Schreibe auf Papier vier
+            Vermutungen auf: Was passiert beim Schlag, an der Lampe (trocken), über dem Brenner und in Wasser? Dann
+            prüft Alex X im Labor. Vergleiche jeden Befund mit deiner Vermutung.
+          en: |
+            Substance X is unknown. You only know: it is a lattice of K⁺ and Cl⁻ ions. Write four guesses on paper: what
+            happens when it is hit, at the lamp (dry), over the burner and in water? Then Alex tests X in the lab.
+            Compare each finding with your guess.
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -267,6 +232,47 @@ blocks:
         nojs:
           de: "Versuch: X zerspringt beim Schlag, leitet trocken nicht, bleibt über dem Brenner fest, löst sich in Wasser und leitet dann."
           en: "Experiment: X shatters when hit, does not conduct when dry, stays solid over the burner, dissolves in water and then conducts."
+      - type: multiple-choice
+        id: vorhersage-x
+        text:
+          de: "Stoff Y wurde nicht getestet. Er ist ein Gitter aus Na⁺- und I⁻-Ionen. Was sagst du für Y voraus?"
+          en: "Substance Y has not been tested. It is a lattice of Na⁺ and I⁻ ions. What do you predict for Y?"
+        options:
+          - text: { de: "Er zerspringt bei einem Schlag.", en: "It shatters when hit." }
+            correct: true
+            info:
+              {
+                de: "Verschobene Schichten bringen gleiche Ladungen zusammen.",
+                en: "Shifted layers bring equal charges together.",
+              }
+          - text: { de: "Er leitet schon als trockener Feststoff.", en: "It conducts even as a dry solid." }
+            correct: false
+            info:
+              {
+                de: "Überlege, ob die Ionen im Gitter wandern können.",
+                en: "Think about whether the ions can move in the lattice.",
+              }
+          - text: { de: "Geschmolzen leitet er Strom.", en: "When molten it conducts electricity." }
+            correct: true
+            info: { de: "In der Schmelze sind die Ionen beweglich.", en: "In the melt the ions can move." }
+          - text: { de: "Er schmilzt schon in warmem Wasser.", en: "It melts even in warm water." }
+            correct: false
+            info:
+              {
+                de: "Vergleiche, wie stark sich Ionen und wie stark sich Moleküle anziehen.",
+                en: "Compare how strongly ions and how strongly molecules attract each other.",
+              }
+          - text:
+              { de: "Er ist ein Metall, weil Natrium ein Metall ist.", en: "It is a metal because sodium is a metal." }
+            correct: false
+            info:
+              {
+                de: "Im Gitter liegt Natrium als Ion Na⁺ vor, nicht als Metall.",
+                en: "In the lattice sodium is an ion Na⁺, not a metal.",
+              }
+        explanation:
+          de: "Aus dem Bau (Ionengitter) folgen Sprödigkeit, hohe Schmelztemperatur und Leitfähigkeit nur mit beweglichen Ionen."
+          en: "From the structure (ionic lattice) follow brittleness, a high melting temperature and conduction only with mobile ions."
       - type: multiple-choice
         id: loeslich-vorhersagen
         text:
@@ -346,6 +352,43 @@ blocks:
           - title:
               { de: "Magnesiumoxid (Wikipedia, CC BY-SA 4.0)", en: "Magnesium oxide (German Wikipedia, CC BY-SA 4.0)" }
             url: https://de.wikipedia.org/wiki/Magnesiumoxid
+      - type: single-choice
+        id: pulver-plan
+        text:
+          de: "Drei weiße Pulver ohne Etikett: Kochsalz, Zucker und Magnesiumoxid. Welcher Plan ordnet alle drei sicher zu?"
+          en: "Three white powders without labels: table salt, sugar and magnesium oxide. Which plan identifies all three for sure?"
+        options:
+          - text:
+              {
+                de: "Erst jedes stark erhitzen, dann jedes trocken an der Lampe prüfen.",
+                en: "First heat each strongly, then test each one dry at the lamp.",
+              }
+            correct: false
+            info: { de: "Leitet einer davon trocken?", en: "Does any of them conduct when dry?" }
+          - text:
+              {
+                de: "Erst jedes in Wasser geben, dann jede Mischung an der Lampe prüfen.",
+                en: "First put each into water, then test each mixture at the lamp.",
+              }
+            correct: true
+            info: { de: "Zwei Befunde trennen drei Stoffe.", en: "Two findings separate three substances." }
+          - text:
+              {
+                de: "Erst auf jedes mit dem Hammer schlagen, dann jedes stark erhitzen.",
+                en: "First hit each with a hammer, then heat each strongly.",
+              }
+            correct: false
+            info: { de: "Was zerspringt, und was bleibt fest?", en: "What shatters, and what stays solid?" }
+          - text:
+              {
+                de: "Erst jedes trocken an der Lampe prüfen, dann jedes in Wasser geben und nur hinschauen.",
+                en: "First test each dry at the lamp, then put each into water and just look.",
+              }
+            correct: false
+            info: { de: "Was verschwindet beides im Wasser?", en: "Which two disappear in water?" }
+        explanation:
+          de: "Löslichkeit und Leitfähigkeit ergeben drei verschiedene Befunde."
+          en: "Solubility and conductivity give three different findings."
       - type: text
         text:
           de: |

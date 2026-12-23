@@ -96,13 +96,6 @@ blocks:
       de: "So erklärst du es"
       en: "How to explain it"
     blocks:
-      - type: "definition"
-        term:
-          de: "Ionenbindung"
-          en: "Ionic bonding"
-        explanation:
-          de: "Der Zusammenhalt durch die Anziehung zwischen positiven und negativen Ionen. Sie wirkt nach allen Seiten."
-          en: "Holding together through the attraction between positive and negative ions. It acts in all directions."
       - type: "text"
         text:
           de: |
@@ -151,6 +144,13 @@ blocks:
             Substances made of such ions are called **salts**. Mostly they form from a metal and a non-metal: the metal ions are positive, the non-metal ions negative.
 
             A salt as a whole has no charge. The **ratio formula** gives the smallest whole-number ratio in which the charges cancel. Magnesium chloride: one Mg²⁺ needs two Cl⁻, so **MgCl₂**. Table salt: **NaCl**.
+      - type: "definition"
+        term:
+          de: "Ionenbindung"
+          en: "Ionic bonding"
+        explanation:
+          de: "Der Zusammenhalt durch die Anziehung zwischen positiven und negativen Ionen. Sie wirkt nach allen Seiten."
+          en: "Holding together through the attraction between positive and negative ions. It acts in all directions."
       - type: "note"
         title:
           de: "Merke"
@@ -217,48 +217,38 @@ blocks:
         explanation:
           de: "Sieh dir die Elemente an: Metall und Nichtmetall zusammen geben meist ein Salz."
           en: "Look at the elements: a metal together with a non-metal usually gives a salt."
-      - type: "single-choice"
-        id: "ein-oder-viele"
+      - type: single-choice
+        id: ein-oder-viele
         text:
-          de: "In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?"
-          en: "In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?"
+          de: "Jemand behauptet: „Im Salz hält jedes Na⁺ nur sein eigenes Cl⁻ fest. Zwischen diesen Paaren zieht fast nichts.“ Welche Beobachtung spricht dagegen?"
+          en: "Someone claims: “In salt each Na⁺ holds only its own Cl⁻. Between these pairs there is hardly any attraction.” Which observation speaks against this?"
         options:
-          - text:
-              de: "Zum linken: Es entstand zusammen mit ihm."
-              en: "To the left one: it was formed together with it."
+          - text: { de: "Kochsalz sieht weiß aus, ähnlich wie Zucker.", en: "Table salt looks white, much like sugar." }
             correct: false
             info:
-              de: "Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?"
-              en: "An ion does not remember whom it was formed with. What counts for attraction?"
-          - text:
-              de: "Zu keinem allein: Beide ziehen es gleich stark an."
-              en: "To neither alone: both attract it equally."
+              {
+                de: "Farbe zeigt keinen Zusammenhalt.",
+                en: "The colour says nothing about how tightly the particles hold.",
+              }
+          - text: { de: "Kochsalz schmilzt erst bei 801 °C.", en: "Table salt melts only at 801 °C." }
             correct: true
             info:
-              de: "Gleiche Ladung, gleicher Abstand, gleiche Anziehung."
-              en: "Same charge, same distance, same attraction."
-          - text:
-              de: "Zu dem, mit dem es ein NaCl-Molekül bildet."
-              en: "To the one with which it forms an NaCl molecule."
+              {
+                de: "Lose Paare ließen sich leicht trennen.",
+                en: "If the pairs hardly held each other, they would part easily.",
+              }
+          - text: { de: "Kochsalz löst sich gut in Wasser.", en: "Table salt dissolves well in water." }
             correct: false
-            info:
-              de: "NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht."
-              en: "NaCl only gives a ratio. There are no molecules in salt."
-          - text:
-              de: "Es pendelt: erst zum einen, dann zum anderen."
-              en: "It swings: first to one, then to the other."
+            info: { de: "Auch Zucker löst sich.", en: "Sugar dissolves too." }
+          - text: { de: "Kochsalz hat die Formel NaCl.", en: "Table salt has the formula NaCl." }
             correct: false
-            info:
-              de: "Die Anziehung wirkt von beiden Seiten zur selben Zeit."
-              en: "The attraction acts from both sides at the same time."
+            info: { de: "Die Formel nennt nur ein Verhältnis.", en: "The formula only gives a ratio." }
         explanation:
-          de: "Die Anziehung wirkt nach allen Seiten."
-          en: "The attraction acts in all directions."
+          de: "Der ganze Kristall hält fest zusammen."
+          en: "The attraction acts in all directions, so the whole crystal holds tightly."
         links:
-          - title:
-              de: "Ionenbindung (Serlo)"
-              en: "Ionic bonding (Serlo, German)"
-            url: "https://de.serlo.org/chemie/157270/ionenbindung"
+          - title: { de: "Ionenbindung (Serlo)", en: "Ionic bonding (Serlo, German)" }
+            url: https://de.serlo.org/chemie/157270/ionenbindung
       - type: "multiple-choice"
         id: "formel-ausgleich"
         text:

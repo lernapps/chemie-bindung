@@ -261,11 +261,11 @@ blocks:
             info:
               de: Cl zieht stärker, und es gibt nur eine Bindung.
               en: Cl pulls harder, and there is only one bond.
-          - text: { de: "CO₂ (gerade)", en: "CO₂ (straight)" }
+          - text: { de: "CCl₄ (Tetraeder)", en: "CCl₄ (tetrahedron)" }
             correct: false
             info:
-              de: Polare Bindungen, doch ihre Wirkungen zeigen in entgegengesetzte Richtungen.
-              en: Polar bonds, but their effects point in opposite directions.
+              de: Vier polare Bindungen, doch ihre Wirkungen heben sich bei dieser Form auf.
+              en: Four polar bonds, but in this shape their effects cancel.
           - text: { de: "NH₃ (flache Pyramide)", en: "NH₃ (shallow pyramid)" }
             correct: true
             info:

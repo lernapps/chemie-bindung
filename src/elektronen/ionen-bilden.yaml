@@ -23,11 +23,11 @@ blocks:
       - type: text
         text:
           de: |
-            Alex darf zuschauen: Die Lehrkraft zeigt im Abzug, wie Natrium in Chlor verbrennt. Chlor einzuatmen ist
+            Alex darf zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
             lebensgefährlich. Natrium ätzt und entzündet sich mit Wasser. Das macht nur eine Fachkraft, nie du selbst. Auf
             der Chlorflasche steht auch das Totenkopf-Zeichen für Lebensgefahr; in der Anzeige unten fehlt es.
           en: |
-            Alex may watch: in the fume cupboard the teacher shows sodium burning in chlorine. Breathing in chlorine
+            Alex may watch: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
             can kill. Sodium is corrosive and catches fire with water. Only a trained person does this, never you. The
             chlorine cylinder also carries the skull and crossbones for danger to life; the display below lacks it.
       - type: vue-component
@@ -245,36 +245,36 @@ blocks:
       - type: multiple-choice
         id: natrium-ion
         text:
-          de: Welche Aussagen über ein Na⁺-Ion im Salz stimmen?
-          en: Which statements about an Na⁺ ion in salt are true?
+          de: "Ein Magnesium-Atom hat 12 Protonen und zwei Außenelektronen. Welche Aussagen über das Mg²⁺-Ion stimmen?"
+          en: "A magnesium atom has 12 protons and two outer electrons. Which statements about the Mg²⁺ ion are true?"
         options:
-          - text:
+          - text: { de: "Es reagiert genauso wie das Metall Magnesium.", en: "It reacts just like magnesium metal." }
+            correct: false
+            info:
               {
-                de: Es reagiert mit Wasser so heftig wie das Metall Natrium.,
-                en: "It reacts with water as violently as sodium metal.",
+                de: "Teilchen mit anderer Elektronenzahl verhalten sich anders.",
+                en: "A particle with a different number of electrons behaves differently.",
               }
+          - text: { de: "Es hat 10 Elektronen.", en: "It has 10 electrons." }
+            correct: true
+            info: { de: "Zwei von zwölf sind abgegeben.", en: "Two of twelve have been given away." }
+          - text: { de: "Es hat 10 Protonen.", en: "It has 10 protons." }
             correct: false
             info:
-              de: Teilchen mit anderer Elektronenzahl verhalten sich anders. Was isst du mit dem Frühstücksei?
-              en: A particle with a different number of electrons behaves differently. What do you sprinkle on a boiled egg?
-          - text: { de: Es hat 11 Protonen., en: It has 11 protons. }
+              {
+                de: "Beim Reagieren ändert sich nur die Elektronenhülle.",
+                en: "A reaction changes only the electrons.",
+              }
+          - text: { de: "Seine äußerste Schale hat acht Elektronen.", en: "Its outermost shell has eight electrons." }
             correct: true
             info:
-              de: Der Kern hat sich nicht geändert.
-              en: The nucleus has not changed.
-          - text: { de: Es hat 12 Protonen und ist deshalb positiv., en: It has 12 protons and is therefore positive. }
-            correct: false
-            info:
-              de: Beim Reagieren ändert sich nur die Elektronenhülle.
-              en: A reaction changes only the electrons.
-          - text: { de: Seine äußerste Schale hat acht Elektronen., en: Its outermost shell has eight electrons. }
-            correct: true
-            info:
-              de: Die alte äußerste Schale ist leer, darunter liegt eine volle.
-              en: The former outermost shell is empty, a full one lies underneath.
+              {
+                de: "Die alte äußerste Schale ist leer, darunter liegt eine volle.",
+                en: "The former outermost shell is empty, a full one lies underneath.",
+              }
         explanation:
-          de: Ion und Atom haben denselben Kern, aber verschiedene Elektronenzahlen.
-          en: An ion and its atom have the same nucleus but different numbers of electrons.
+          de: "Ion und Atom haben denselben Kern, aber verschiedene Elektronenzahlen."
+          en: "An ion and its atom have the same nucleus but different numbers of electrons."
       - type: text
         text:
           de: Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.

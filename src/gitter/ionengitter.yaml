@@ -1,7 +1,7 @@
 title: { de: Ionengitter, en: Ionic lattice }
 description:
-  de: Warum Salz zerspringt und erst gelöst oder geschmolzen Strom leitet.
-  en: Why salt shatters and conducts electricity only when dissolved or melted.
+  de: Warum Salz zerspringt und wann es Strom leitet.
+  en: Why salt shatters and when it conducts electricity.
 competencies: [ionengitter]
 blocks:
   - type: text
@@ -272,40 +272,56 @@ blocks:
       - type: single-choice
         id: bruch-kette
         text:
-          de: Alex schlägt auf einen Salzkristall. Welche Kette erklärt, warum er zerspringt?
-          en: Alex hits a salt crystal. Which chain explains why it shatters?
+          de: "Die Bruchstücke eines Salzkristalls haben glatte Flächen. Welche Kette erklärt das?"
+          en: "The pieces of a broken salt crystal have flat faces. Which chain explains that?"
         options:
           - text:
-              de: "Die Ionen verlieren beim Schlag ihre Ladung → nichts hält sie mehr → der Kristall zerfällt."
-              en: "The blow makes the ions lose their charge → nothing holds them any more → the crystal falls apart."
+              {
+                de: "NaCl-Moleküle sind flach → sie liegen wie Blätter übereinander → der Schlag trennt Blatt von Blatt.",
+                en: "NaCl molecules are flat → they lie on each other like sheets → the blow parts sheet from sheet.",
+              }
             correct: false
             info:
-              de: Ein Schlag nimmt keine Ladung weg. Was ändert sich, wenn Ionen den Platz wechseln?
-              en: A blow takes no charge from the ions. Think about what changes when they only change places.
+              {
+                de: "Im Salz gibt es keine Moleküle. Woraus besteht das Gitter?",
+                en: "There are no molecules in salt. What is the lattice made of?",
+              }
           - text:
-              de: "Die Ionen ziehen sich nur schwach an → der Schlag reißt sie auseinander → der Kristall zerfällt."
-              en: "The ions attract each other only weakly → the blow pulls them apart → the crystal falls apart."
+              {
+                de: "Der Hammer ist flach → er schmilzt die getroffene Stelle → sie erstarrt wieder als glatte Fläche.",
+                en: "The hammer is flat → it melts the spot it hits → the spot sets again as a flat face.",
+              }
             correct: false
             info:
-              de: Die Anziehung ist stark, das zeigt die hohe Schmelztemperatur.
-              en: The attraction is strong, as the high melting temperature shows.
+              {
+                de: "Ein Schlag schmilzt Kochsalz nicht. Die Flächen entstehen auch quer durch den Kristall.",
+                en: "A blow does not melt salt. The faces also run right through the crystal.",
+              }
           - text:
-              de: "Eine Schicht rutscht → gleiche Ladungen liegen sich gegenüber → sie stoßen sich ab → der Kristall spaltet."
-              en: "A layer slides → equal charges face each other → they repel → the crystal splits."
+              {
+                de: "Eine ganze Schicht rutscht → entlang der Grenze treffen gleiche Ladungen aufeinander → die Teile trennen sich in einer Ebene.",
+                en: "A whole layer slides → equal charges meet all along the border → the parts separate along a plane.",
+              }
             correct: true
             info:
-              de: Erst das Verschieben bringt gleiche Ladungen zusammen.
-              en: Only the shift brings equal charges together.
+              {
+                de: "Die Abstoßung wirkt überall in derselben Ebene.",
+                en: "The repulsion acts everywhere in the same plane.",
+              }
           - text:
-              de: "Salz besteht aus NaCl-Molekülen → der Schlag zerbricht jedes Molekül → der Kristall zerfällt."
-              en: "Salt consists of NaCl molecules → the blow breaks each molecule → the crystal falls apart."
+              {
+                de: "Einzelne Ionen springen heraus → sie verlieren ihre Ladung → zurück bleibt eine ebene Fläche.",
+                en: "Single ions jump out → they lose their charge → a flat face is left behind.",
+              }
             correct: false
             info:
-              de: Im Gitter gehört kein Cl⁻ nur zu einem Na⁺. Es gibt keine Moleküle.
-              en: In the lattice no Cl⁻ belongs to just one Na⁺. There are no molecules.
+              {
+                de: "Ein Schlag nimmt keine Ladung weg. Was passiert mit ganzen Schichten?",
+                en: "A blow takes no charge away. What happens to whole layers?",
+              }
         explanation:
-          de: Durch das Verschieben kommen andere Nachbarn zusammen.
-          en: The shift brings different neighbours together.
+          de: "Die regelmäßigen Schichten des Gitters geben die Bruchfläche vor."
+          en: "The regular layers of the lattice set where the crystal splits."
         links:
           - title: { de: "Salze (Serlo)", en: "Salts (Serlo, German)" }
             url: https://de.serlo.org/chemie/77125/salze

@@ -1,7 +1,7 @@
 title: { de: Räumlicher Bau von Molekülen, en: Molecular geometry }
 description:
-  de: Warum Wasser gewinkelt und Methan ein Tetraeder ist.
-  en: Why water is bent and methane is a tetrahedron.
+  de: Welche Form kleine Moleküle wie Wasser und Methan haben und warum.
+  en: What shape small molecules such as water and methane have, and why.
 competencies: [raeumliche-struktur-von-molekuelen]
 blocks:
   - type: text

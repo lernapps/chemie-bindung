@@ -88,8 +88,7 @@ blocks:
 
             Ein Wasser-Molekül kann bis zu vier Wasserstoffbrücken bilden, weil es zwei H-Atome und zwei freie Paare hat.
 
-            Alle sind viel schwächer als die Bindung **im** Molekül. Beim Sieden trennen sich Moleküle voneinander. Die
-            Bindungen im Molekül bleiben: Der Dampf besteht aus Wasser-Molekülen.
+            Alle sind viel schwächer als eine Elektronenpaarbindung **im** Molekül.
           en: |
             Three kinds of attraction between molecules. For molecules of similar size they are listed here from weak to
             strong. Van der Waals forces grow with size.
@@ -100,8 +99,7 @@ blocks:
 
             A water molecule can form up to four hydrogen bonds, because it has two H atoms and two lone pairs.
 
-            All are much weaker than the bond **inside** a molecule. When water boils, molecules part from each other.
-            The bonds inside stay: steam consists of water molecules.
+            All are much weaker than a covalent bond **inside** a molecule.
       - type: note
         title: { de: Merke, en: Remember }
         blocks:
@@ -297,6 +295,62 @@ blocks:
         links:
           - title: { de: "Schwefelwasserstoff (Wikipedia)", en: "Hydrogen sulfide (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Schwefelwasserstoff
+      - type: single-choice
+        id: gleiche-formel
+        text:
+          de: "Ethanol (CH₃–CH₂–O–H) und Dimethylether (CH₃–O–CH₃) haben beide die Formel C₂H₆O. Ethanol siedet bei 78 °C, Dimethylether schon bei −25 °C. Welche Erklärung stimmt?"
+          en: "Ethanol (CH₃–CH₂–O–H) and dimethyl ether (CH₃–O–CH₃) both have the formula C₂H₆O. Ethanol boils at 78 °C, dimethyl ether already at −25 °C. Which explanation is correct?"
+        options:
+          - text:
+              {
+                de: "Nur beim Ether fehlen am O die freien Paare. Darum ziehen sich seine Moleküle kaum an.",
+                en: "Only the ether has no lone pairs on O. So its molecules hardly attract each other.",
+              }
+            correct: false
+            info:
+              {
+                de: "Zeichne die Lewis-Formel: Wie viele Bindungen und Paare hat O in beiden?",
+                en: "Draw the Lewis structure: how many bonds and lone pairs does O have in each?",
+              }
+          - text:
+              {
+                de: "Nur bei Ethanol hängt ein H am O. Darum bilden seine Moleküle untereinander Wasserstoffbrücken.",
+                en: "Only ethanol has an H on the O. So its molecules form hydrogen bonds with each other.",
+              }
+            correct: true
+            info:
+              {
+                de: "Für eine Brücke braucht es ein H an O, N oder F und ein freies Paar.",
+                en: "A bridge needs an H on O, N or F and a lone pair.",
+              }
+          - text:
+              {
+                de: "Ethanol hat die schwereren Moleküle. Darum wirken bei ihm viel stärkere Van-der-Waals-Kräfte.",
+                en: "Ethanol has the heavier molecules. So much stronger Van der Waals forces act in it.",
+              }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Formeln: Unterscheiden sich die Moleküle im Gewicht?",
+                en: "Compare the formulas: do the molecules differ in mass?",
+              }
+          - text:
+              {
+                de: "Bei Ethanol sind die Bindungen im Molekül fester. Darum braucht sein Sieden mehr Wärme.",
+                en: "In ethanol the bonds inside the molecule are stronger. So boiling it needs more heat.",
+              }
+            correct: false
+            info:
+              {
+                de: "Was trennt sich beim Sieden: Atome oder ganze Moleküle?",
+                en: "What comes apart on boiling: atoms or whole molecules?",
+              }
+        explanation:
+          de: "Gleiche Atome, anders verbunden: Wo das H sitzt, entscheidet über die Kräfte zwischen den Molekülen."
+          en: "Same atoms, joined differently: where the H sits decides the forces between the molecules."
+        links:
+          - title: { de: "Dimethylether (Wikipedia)", en: "Dimethyl ether (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Dimethylether
       - type: text
         text:
           de: |

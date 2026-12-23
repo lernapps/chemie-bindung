@@ -2,14 +2,14 @@ title:
   de: "Metallbindung"
   en: "Metallic bonding"
 description:
-  de: "Warum Metalle Strom leiten und sich verformen lassen."
-  en: "Why metals conduct electricity and can be shaped."
+  de: "Was Metalle zusammenhält und was sie von Salz unterscheidet."
+  en: "What holds metals together and how they differ from salt."
 competencies: ["metallbindung"]
 blocks:
   - type: "text"
     text:
-      de: "Am Ende kannst du erklären, warum Metalle Strom leiten und sich verformen lassen, obwohl Salz zerspringt. Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen in der äußersten Schale eines Atoms."
-      en: "By the end you can explain why metals conduct electricity and can be shaped, although salt shatters. A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the outermost shell of an atom."
+      de: "Am Ende kannst du erklären, wie sich Metalle bei Strom und Hammerschlag verhalten und warum. Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen in der äußersten Schale eines Atoms."
+      en: "By the end you can explain how metals behave with electricity and under a hammer, and why. A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the outermost shell of an atom."
   - type: "section"
     id: "beobachten"
     title:
@@ -248,48 +248,62 @@ blocks:
         explanation:
           de: "Ein Rumpf je Atom, drei Elektronen je Rumpf."
           en: "One core per atom, three electrons per core."
-      - type: "single-choice"
-        id: "blech-kette"
+      - type: single-choice
+        id: blech-kette
         text:
-          de: "Kupfer lässt sich zu einer Schale hämmern, ohne zu reißen. Welche Kette erklärt das?"
-          en: "Copper can be hammered into a bowl without tearing. Which chain explains that?"
+          de: "Gedankenversuch: Alex nimmt im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?"
+          en: "Thought experiment: in the model Alex takes all free electrons out of a piece of copper. What do you expect?"
         options:
           - text:
-              de: "Die Atome sind weich → der Hammer drückt jedes Atom flach → das Blech wird breit."
-              en: "The atoms are soft → the hammer squashes each atom → the sheet gets wider."
+              {
+                de: "Das Stück bleibt fest, weil sich die Atomrümpfe weiter anziehen.",
+                en: "The piece stays solid because the atomic cores still attract each other.",
+              }
             correct: false
             info:
-              de: "Weich ist der Stoff, nicht das Atom. Was passiert mit den Plätzen der Teilchen?"
-              en: "The substance is soft, not the atom. What happens to the places of the particles?"
+              {
+                de: "Welche Ladung haben alle Rümpfe? Was tun gleiche Ladungen?",
+                en: "What charge do all the cores have? What do equal charges do?",
+              }
           - text:
-              de: "Rümpfe verschieben sich → Elektronengas umgibt sie auch dort → der Zusammenhalt bleibt."
-              en: "Cores move → the electrons surround them there too → they keep holding together."
+              {
+                de: "Das Stück fällt auseinander, weil sich die Atomrümpfe nur noch abstoßen.",
+                en: "The piece falls apart because the atomic cores now only repel each other.",
+              }
             correct: true
             info:
-              de: "Der Zusammenhalt hängt nicht an bestimmten Nachbarn."
-              en: "Holding together does not depend on particular neighbours."
+              {
+                de: "Die Elektronen dazwischen waren der Zusammenhalt.",
+                en: "The electrons in between were what held it together.",
+              }
           - text:
-              de: "Jedes Elektron bleibt bei seinem Atom → Atompaare gleiten → nichts zerreißt."
-              en: "Each electron stays with its atom → atoms slide in pairs → nothing tears."
+              {
+                de: "Das Stück wird weicher, weil jedes Atom jetzt weniger wiegt.",
+                en: "The piece gets softer because each atom now weighs less.",
+              }
             correct: false
             info:
-              de: "Im Metall gehört ein Außenelektron nicht mehr zu einem Atom."
-              en: "In a metal an outer electron no longer belongs to one atom."
+              {
+                de: "Das Gewicht hält nichts zusammen. Achte auf die Ladungen.",
+                en: "Weight does not hold anything together. Look at the charges.",
+              }
           - text:
-              de: "Rümpfe verschieben sich → gleiche Ladungen stoßen sich ab → das Blech dehnt sich."
-              en: "Cores move → equal charges repel → the sheet stretches."
+              {
+                de: "Das Stück bleibt fest, weil jeder Atomrumpf an seinem Platz sitzt.",
+                en: "The piece stays solid because each atomic core sits in its place.",
+              }
             correct: false
             info:
-              de: "Abstoßung allein würde das Stück sprengen. Was liegt zwischen den Rümpfen?"
-              en: "Repulsion alone would blow the piece apart. What lies between the cores?"
+              {
+                de: "Was hält einen Rumpf an seinem Platz, wenn nur noch positive Ladungen da sind?",
+                en: "What keeps a core in place if only positive charges are left?",
+              }
         explanation:
-          de: "Der Vergleich mit dem Salz hilft: Dort fehlt etwas zwischen den gleichen Ladungen."
-          en: "Compare with salt: there something is missing between equal charges."
+          de: "Das Elektronengas hält die positiven Rümpfe zusammen, auch wenn sie sich verschieben."
+          en: "The sea of electrons holds the positive cores together, even when they move."
         links:
-          - title:
-              de: "Metalle (Serlo)"
-              en: "Metals (Serlo, German)"
-            url: "https://de.serlo.org/chemie/151914/metallbindung"
+          - title: { de: "Metalle (Serlo)", en: "Metals (Serlo, German)" }
+            url: https://de.serlo.org/chemie/151914/metallbindung
       - type: "matching"
         id: "metall-beobachtung"
         text:
