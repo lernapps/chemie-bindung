@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" font-family="sans-serif" font-weight="700">
+<rect width="340" height="260" fill="#ffffff"/>
+<text x="14" y="24" font-size="22" text-anchor="middle" fill="#111111">A</text>
+<path d="M25 30h45q10 0 10 10v16h-10v-14h-45z" fill="#9ca3af" stroke="#111111"/>
+<line x1="75" y1="56" x2="75" y2="225" stroke="#2563eb" stroke-width="6"/>
+<text x="184" y="24" font-size="22" text-anchor="middle" fill="#111111">B</text>
+<path d="M180 30h45q10 0 10 10v16h-10v-14h-45z" fill="#9ca3af" stroke="#111111"/>
+<path d="M230 56 C230 110 238 150 272 225" fill="none" stroke="#2563eb" stroke-width="6"/>
+<rect x="292" y="80" width="22" height="120" rx="8" fill="#fde68a" stroke="#111111"/>
+<text x="303" y="102" font-size="20" text-anchor="middle" fill="#111111">−</text>
+<text x="303" y="132" font-size="20" text-anchor="middle" fill="#111111">−</text>
+<text x="303" y="162" font-size="20" text-anchor="middle" fill="#111111">−</text>
+<text x="303" y="188" font-size="20" text-anchor="middle" fill="#111111">−</text>
+<line x1="170" y1="10" x2="170" y2="240" stroke="#999999" stroke-width="1"/>
+</svg>
