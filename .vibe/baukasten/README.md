@@ -31,6 +31,11 @@ Tastatur: alle Knöpfe; die drehbare Ansicht auch mit Pfeiltasten (und Ziehen). 
 - Stand der fremden Komponenten: PLAN.md „Fremde Komponenten“.
 - Der abgelenkte Wasserstrahl ist eine eigene `figure` der Seite, nicht Teil des Baukastens.
 
+## Lokale Erweiterungen fremder Komponenten
+
+C-02 `VersuchAnzeige`: `sicherheit` kennt zusätzlich `ghs04`, `ghs06`, `ghs09` (Texte in `texte.sicherheit`), Pfade mit
+Umriss (`stroke`, `strokeWidth`). C-03: Elektronegativität mit zwei Nachkommastellen. Näheres in PLAN.md.
+
 ## Ungeprüft
 
 Screenreader, Fachprüfung; in der App angesehen nur `gitter` und `schlag` des Ionengitters. Das frühere Vorschauskript

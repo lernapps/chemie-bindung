@@ -151,3 +151,11 @@ test("the label of the sample stands below the feet, in a drawing of the same he
   expect(mit.nameY + 4).toBeLessThanOrEqual(mit.hoehe);
   expect(bildMasse([schritt({})])).toEqual({ hoehe: 260, nameY: 257 });
 });
+
+test("the added signs GHS04, 06 and 09 have their red border and their symbol", () => {
+  for (const name of ["ghs04", "ghs06", "ghs09"] as const) {
+    const fills = zeichen[name].pfade.map((p) => p.fill);
+    expect(fills.some((f) => f === "red" || f === "#f00")).toBe(true);
+    expect(fills).toContain("#000");
+  }
+});

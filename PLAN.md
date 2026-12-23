@@ -18,6 +18,8 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 - [x] Lernprüfung (.vibe/lernpruefung.md): Funde behoben (.vibe/lernpruefung-behoben.md). Offen: Nachprüfung der
       behobenen Stellen (Regeln, Nachtrag 3).
 - [ ] PR `work` → `main`.
+- [x] Auflagen der Fachabnahme umgesetzt (Chlor-Zeichen, zwei Nachkommastellen, Übergang zu Ionen, Vermutung bei
+      Kochsalz, Übung zu Dipol-Dipol/Van-der-Waals, „Halbmetall“).
 - [x] Kapitel 4 `eigenschaften` gebaut. Zweitquellen: Wikipedia „Chemische Bindung“, „Löslichkeit“, Wikibooks „Ionen,
       Salze“. Stoffwerte KCl, Stearinsäure, Saccharose (ohne GHS) aus Wikipedia. Ungeprüft: Beobachtungen der Versuche
       (Brenner, Hammer), Gefahren nach RiSU/SDB, Schmelztemperatur Kupfer (aus `stoffe.yaml`), Fachprüfung.
@@ -31,10 +33,10 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
 - `ordering` und `matching` sagen bei Fehlern nur „Lies … noch einmal“.
 - C-02 `VersuchAnzeige` (#418) kennt keinen Vermutungsschritt und zeigt kein Ergebnis verdeckt; hier über doppelte
   Schritte („Strom ist aus. Rate.“) gelöst.
-- C-02 `VersuchAnzeige` (vorgaben 14f8988, neu übernommen: Probenname unter den Füßen) kennt weiter kein `ghs06`
-  (auch nicht `ghs04`, `ghs09`). Auf `ionen-bilden` fehlen deshalb bei Chlor Totenkopf (GHS06), Gasflasche (GHS04) und
-  Umwelt (GHS09). Die Seite nennt die Lebensgefahr beim Einatmen und das fehlende Totenkopf-Zeichen im Text. Sobald die
-  Komponente `ghs06` kennt: ergänzen, Satz streichen.
+- C-02 (Fachabnahme, lokal rückwärtskompatibel erweitert, am Ursprung nachziehen): Zeichen `ghs04`, `ghs06`, `ghs09`
+  (SVG-Pfade aus `vorgaben`, konzepte/daten/piktogramme, gemeinfrei, Nachweis dort), `Pfad` mit `stroke`/`strokeWidth`.
+- C-03 (ebenso lokal): Elektronegativität immer mit zwei Nachkommastellen. `elemente.yaml`: `art` von Se, Bi, Po, At
+  geändert (Begründung im Dateikopf).
 - `matching` kennt keine Rückmeldung je Ablenker; hier über `hint` und `explanation` gelöst.
 - Versuchsbilder in `VersuchAnzeige`, die sich beim Weiterklicken nicht sichtbar ändern (`ionen-bilden` Schritt 3,
   Stoff X Schritte 1–5).
@@ -51,7 +53,8 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
   am Gerät prüfen), Kupfer wird dunkel, Lampe bei 6 V, Hammer auf Salz, Kandis und Kupfer, Münztropfen, Ballons,
   Wasserstrahl am Hahn, Ballon zieht Alukügelchen an.
 - Gefahren: RiSU nicht geöffnet; SDB Natrium zuletzt nicht erreichbar.
-- Lizenz der Sicherheitszeichen außer GHS07 (Commons antwortete 429).
+- Lizenz der Sicherheitszeichen außer GHS07 (Commons antwortete 429). GHS04, 06, 09: Nachweis aus `vorgaben`, Commons-Seite
+  nicht selbst geöffnet.
 - „Chips unter Stickstoff“ (ohne Quelle).
 - Ob Seitentexte Sätze aus den CC-BY-SA-Quellen übernehmen, nicht systematisch verglichen.
 - DOI 10.1021/ed077p1520 nur über Abstract (OpenAlex) und Titel (Crossref) geprüft.
