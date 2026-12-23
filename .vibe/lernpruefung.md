@@ -221,3 +221,49 @@ Vorschlag: beim ersten Vorkommen „eine kleine **Teilladung** (Fachwort: Partia
 - Selbsteinschätzung: ein Lauf für Kapitel 3 bis zur Auswertung; die übrigen nur in `chapter.yaml` gelesen.
 - `wasserstoffperoxid-zeichnen`: Aufgabe und Abhakliste gelesen, den Ablauf mit Foto nicht bedient.
 - Drehen der Moleküle per Ziehen und Pfeiltasten nicht ausprobiert, nur „Freie Paare zeigen“.
+
+## Nachprüfung
+
+Stand: Branch `work`, Commit 3bb6b9d, 2026-12-23. Geprüft sind nur die sieben Funde „muss vor dem Merge“ gegen
+`.vibe/lernpruefung-behoben.md`. Dev-Server auf eigenem Port, Chromium über Playwright, 360 px, Deutsch und Englisch.
+Jede betroffene Aufgabe in beiden Sprachen einmal falsch und einmal richtig gelöst, Rückmeldungen mitgelesen; die
+Selbsteinschätzungen der Kapitel 1 und 3 in beiden Sprachen bis zur Auswertung durchlaufen. Keine Seitenfehler in der
+Konsole, kein waagrechtes Scrollen, `lernapps check`: 23 Regeln, keine Funde. Nichts am Code geändert.
+
+| Fund | Urteil | Beleg im Browser |
+|---|---|---|
+| 1 Wiederholung, Metall oder Nichtmetall | **behoben** | Zwei Absätze (Atom, Ion, Molekül; Metall oder Nichtmetall) und das Periodensystem stehen vor den Aufgaben, de und en. Tippen auf Sn, I, Si nennt „Metall“, „Nichtmetall“, „Halbmetall“. Alle später verlangten Elemente stehen in der Tafel oder im Text (Eisen, Kupfer, Zink). Option heißt „um ihn herum 10 Elektronen“. |
+| 2 Englisches „Merke“ | **behoben** | „Metall allein bildet ein Metallgitter. Nichtmetalle unter sich bilden meist Moleküle.“ / „A metal on its own forms a metal lattice. Non-metals among themselves mostly form molecules.“ |
+| 3 Schluss von Kapitel 1 | **behoben** | `rumpf-zahl` steht an zweiter Stelle. Neuer Schluss `zwei-unbekannte`: vier etwa gleich lange Erklärungen, jede falsche bekommt eine eigene Prüffrage, die Falle „beide leiten geschmolzen, also beide Ionen“ ist dabei. Die Selbsteinschätzung fragt sie statt `rumpf-zahl`. |
+| 4 Räumlicher Bau | **behoben** | „Bereich“ ist im Text erklärt, der Satz zur Pyramide und der Halbsatz zu Phosphor sind weg; `ammoniak-form` ist nicht mehr abzulesen. `form-zuordnen` geht von Formel und Außenelektronen aus (SiH₄, NF₃, SCl₂, CS₂) und übt „ableiten“; alle vier Lösungen nachgerechnet, sie stimmen. Die Selbsteinschätzung zeigt die Aufgabe vollständig. |
+| 5 Schwerer Schluss in Kapitel 4 | **teilweise** | `bau-profil` hat jetzt vier Bauweisen, vier Profile und zwei Fallen und verlangt mehrere Schritte. Aber ein Ablenker ist fachlich richtig, siehe neuer Fehler N1. |
+| 6 Rückmeldung der Zuordnungen | **behoben** (soweit die Vorlage es zulässt) | Alle sieben Zuordnungen zeigen bei einem Fehler eine eigene Prüffrage statt „Lies dazu noch einmal …“, de und en, und nach der Lösung eine Erklärung, die die Ablenker widerlegt. Weiter offen und Sache der Vorlage: Die Prüffrage ist für jeden Fehler dieselbe, eine Rückmeldung je Ablenker gibt es nicht. |
+| 7 „Partialladung“ | **behoben** | Text: „eine kleine Teilladung (Fachwort: Partialladung) δ−“; Eintrag „Partialladung“ auf der Seite und im Glossar. Englisch heißt es durchweg „partial charge“, Eintrag im Glossar vorhanden. |
+
+### Neue Fehler durch die Behebungen
+
+**N1 (muss vor dem Merge). `bau-profil`: Der Ablenker „schmilzt heiß, leitet fest“ stimmt für das Metall.**
+Datei: `src/eigenschaften/struktur-und-eigenschaften-verbinden.yaml`. Beleg: Wer zu „Atomrümpfe in einem Elektronengas“
+„schmilzt heiß, leitet fest“ / „melts hot, conducts solid“ wählt und die anderen drei richtig, liest „Leider nicht
+richtig … Richtig zugeordnet: 3 von 4.“ Die Aussage trifft auf Eisen oder Kupfer zu (die Seite davor nennt selbst
+1085 °C für Kupfer), und die Zuordnung ist in sich stimmig, weil das Profil „leitet fest, lässt sich walzen“ dann
+einfach übrig bleibt. Weder Prüffrage noch Erklärung sagen, warum das falsch sein soll. Die alte Fassung hatte hier
+„schmilzt sehr heiß, leitet fest, spröde“, das zu keinem Bau passte.
+Vorschlag: Ablenker wieder widersprüchlich machen, zum Beispiel „leitet fest, zerspringt“ / „conducts solid,
+shatters“; dazu passt der letzte Satz der Erklärung schon.
+
+**N2 (kann später). Die flache Pyramide wird nicht mehr gezeigt.** `raeumliche-struktur-von-molekuelen`: Text und
+Bilder zeigen nur Methan und Wasser. Die Form für drei Bindungen und ein freies Paar steht erstmals in den Optionen
+von `ammoniak-form` und in `form-zuordnen`. Als Ableitung vertretbar, weil die Option die Form beschreibt („Das P sitzt
+über den drei H-Atomen“). Besser wäre ein drehbares Ammoniak-Molekül nach der ersten Aufgabe.
+
+**N3 (für die Fachprüfung).** Das neue Periodensystem auf `gitter/brauchst-du` zeigt Bismut, Polonium, Astat und Selen
+als „Halbmetall“ (Feld `art` in `src/data/elemente.yaml`, bisher in keiner Sicht zu sehen). Bismut und Polonium gelten
+üblich als Metalle, Selen meist als Nichtmetall. Der Text sagt „Metalle stehen links und in der Mitte“; Al, Sn und Pb
+stehen in der Tafel rechts davon als Metalle. Kein Widerspruch in den Aufgaben, die nur eindeutige Elemente fragen.
+
+**N4 (Vorlage, klein).** Bei 360 px schneidet das geschlossene Auswahlfeld in `bau-profil` den längsten Eintrag ab
+(„flüssig, mischbar, leitet kaun“). Das trifft die älteren Zuordnungen mit langen Sätzen ebenso und ist nicht neu.
+
+Nicht nachgeprüft: die miterledigten Funde aus „kann später“ (8 bis 20), 1280 px, Lauf ohne JavaScript, die neu
+kopierte Komponente C-02 und die fachliche Richtigkeit von Magnesiumoxid „kaum löslich“ (Quelle nicht geöffnet).
