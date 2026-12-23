@@ -281,3 +281,46 @@ Bauweisen mit jedem der sechs Profile, die anderen drei richtig).
 - Keine neuen Fehler. Keine Seitenfehler, kein waagrechtes Scrollen, de und en gleich.
 - Zu N4 (Vorlage, klein): Das geschlossene Auswahlfeld zeigt vom längeren Profil bei 360 px nur „schmilzt heiß,
   spröde, kaum“; in der offenen Liste steht es ganz.
+
+### Nachprüfung der Abnahme (Commit 9edee96)
+
+Geprüft sind nur die Stellen aus `.vibe/pruefung/abnahme.md`. Browser, 360 px, Deutsch und Englisch. Jede neue oder
+geänderte Aufgabe in beiden Sprachen mit jeder falschen Auswahl (bei Mehrfachwahl: zu wenig, eine falsche dazu, alle)
+und einmal richtig gelöst; beide Versuche (Stoff X, Natrium und Chlor) Schritt für Schritt durchgeklickt; die offene
+Aufgabe bis zur Abhakliste bedient. Keine Seitenfehler, kein waagrechtes Scrollen, `lernapps check` ohne Funde.
+
+**Muss vor dem Merge: nichts.** Kein fachlicher Fehler, keine mehrdeutige Aufgabe, keine falsch gewertete Antwort.
+
+| Aufgabe | fachlich | eindeutig | verrät nichts | Stufe, Anmerkung |
+|---|---|---|---|---|
+| `ein-oder-viele` (K1) | ja | ja | **knapp** | leicht. Die richtige Option „Kochsalz schmilzt erst bei 801 °C.“ steht wörtlich im ersten Satz der Seite, samt Deutung („halten also sehr fest zusammen“). Siehe A1. |
+| `bruch-kette` (K1) | ja | ja | knapp | leicht bis mittel. Neu ist nur die Ebene; die Kette selbst steht im „Merke“. Als Aufgabe in der Mitte vertretbar. |
+| `blech-kette` (K1) | ja | ja | ja | mittel. Gedankenversuch, nicht abzulesen; jede falsche Wahl bekommt eine Prüffrage. In der Selbsteinschätzung ohne Seite lesbar. |
+| `zwei-unbekannte` (K1, Schluss) | ja | ja | ja | schwer, unverändert. |
+| `natrium-ion` (K2, jetzt Mg²⁺) | ja | ja | ja | mittel. 12 − 2 = 10 Elektronen, 12 Protonen, volle Schale darunter. |
+| `ameisensaeure-zeichnen` (K2, Schluss) | ja | ja | ja | schwer. 18 Außenelektronen, 9 Striche, H−C(=O)−O−H nachgerechnet. Die Doppelbindung nennt erst die Abhakliste nach der Antwort. |
+| `welche-dipole` (K3, CCl₄ statt CO₂) | ja | ja | ja | schwer. C–Cl ist polar (2,55 gegen 3,16), der Tetraeder hebt es auf; CO₂ bleibt das Beispiel im Text. |
+| `sieden-was-trennt` (K3) | ja | ja | ja | leicht bis mittel. Der Satz im Text ist weg, das „Merke“ trägt die Antwort nur mittelbar. |
+| `gleiche-formel` (K3, Schluss) | ja | ja | ja | schwer. 78 °C und −25 °C stimmen; alle drei Ablenker sind echte Fehlvorstellungen mit eigener Prüffrage. Die Schreibweise CH₃–CH₂–O–H ist nirgends eingeführt, aber lesbar. |
+| `schmelz-kette` (K4) | ja | ja | ja | mittel. Das neue „Merke“ nennt die Antwort nicht mehr. |
+| Stoff X, Versuch (K4) | ja | – | ja | Vermutung auf Papier, kein „Richtig“ vor dem Befund. Acht Schritte, Frage und Befund getrennt. |
+| `vorhersage-x` (K4, jetzt Stoff Y) | ja | ja | ja | mittel. „Geschmolzen leitet er“ zeigt der Versuch mit X nicht, das ist Übertragung. Falle „schmilzt in warmem Wasser“ (Lösen gegen Schmelzen) ist gut. |
+| `pulver-plan` (K4, Schluss) | ja | ja | ja | schwer. Nur Wasser und danach Lampe trennt alle drei; nachgeprüft gegen die Befunde der App. Siehe A2. |
+
+Schwerer Schluss je Kapitel: 1 `zwei-unbekannte`, 2 `ameisensaeure-zeichnen`, 3 `gleiche-formel`, 4 `pulver-plan`:
+erfüllt.
+
+Kann später:
+
+- **A1.** `ein-oder-viele`: eine Beobachtung nehmen, die nicht im Einstieg der Seite steht, zum Beispiel „Ein
+  Salzkristall lässt sich nicht mit den Fingern zerreiben“ oder die Schmelztemperatur eines anderen Salzes.
+- **A2.** `pulver-plan`: „stark erhitzen“ ist in der App eindeutig (Kaliumchlorid mit 773 °C bleibt im Versuch über dem
+  Brenner fest, also auch Kochsalz mit 801 °C). Ein kräftiger Brenner kann Kochsalz aber schmelzen, dann würden die
+  Pläne mit Erhitzen alle drei trennen. Sicherer: „über dem Brenner erhitzen“ / „heat each over the burner“.
+- **A3.** Die IDs `natrium-ion` und `vorhersage-x` passen nicht mehr zum Inhalt (Mg²⁺, Stoff Y). Für Lernende
+  unsichtbar.
+- **A4 (C-02).** Stoff X, Schritt 5: Der Text sagt „Jetzt heizt der Brenner“, die Anzeige darunter „Brenner aus“; erst
+  Schritt 6 zeigt „Brenner an“. Englisch ebenso.
+
+Nicht geprüft: Quellen zu den Stoffwerten (nicht geöffnet), 1280 px, der Weg „Auf Papier, dann Foto“ der offenen
+Aufgabe, die Selbsteinschätzungen (seit der letzten Nachprüfung nur `blech-kette` und `welche-dipole` inhaltlich neu).
