@@ -79,7 +79,6 @@ Components (props: see the pattern page and `.vibe/baukasten/README.md`, texts d
 |---|---|---|
 | `IonengitterAnzeige`, `MetallgitterAnzeige`, `MolekuelAnzeige` | model | number of `saetze` must fit the view; no check does it |
 | `VersuchAnzeige` | experiment | `sicherheit` as the real experiment needs it; only pass the `texte` in use |
-| `TeilchenAnzeige` | particles as balls (`kugel` only) | keep the number per kind in all scenes |
 | `PeriodensystemAnzeige` | periodic table, view `en` | copy `elemente.yaml` first, see PLAN.md |
 
 Do not edit `src/components/` in a chapter task and do not rebuild what is missing (C-01 `atom`, `ion`): leave the

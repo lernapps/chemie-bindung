@@ -36,7 +36,7 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
 - Laufzeit: Text nach dem letzten Abschnitt steht unter jedem Schritt; hier in den Abschnitt `uebung` gelegt.
 - Laufzeit: `recap` ohne `recapTitles` zeigt rohe IDs; hier überall gesetzt.
 - C-03: Der Bau meldet, dass `elemente.hauptgruppe` nicht im Prop-Typ steht und abgeschnitten wird.
-- C-01 `TeilchenAnzeige` ist auf keiner Seite genutzt (neu kopiert auf Auftrag); vor dem PR entfernen oder nutzen.
+- C-01 `TeilchenAnzeige` war auf keiner Seite genutzt und ist vor dem PR entfernt (nichts Ungenutztes).
 - Selbsteinschätzung: 22 Übungen in der ganzen App (2 je Seite), etwas über dem Richtwert 15–20 des Skills.
 
 ## Ungeprüft
@@ -115,9 +115,9 @@ Stand prüfen: `git fetch origin vorgaben; git show origin/vorgaben:konzepte/kom
 | Was | Von | Stand | Wo gebraucht |
 |---|---|---|---|
 | C-02 `VersuchAnzeige` | #418 | kopiert | `ionengitter` (genutzt), `metallbindung`, K3/K4 |
-| C-01 `TeilchenAnzeige`, Modell `kugel` | #418 | kopiert, ungenutzt | Stoff/Teilchen-Bilder, K4 |
+| C-01 `TeilchenAnzeige`, Modell `kugel` | #418 | nicht in der App (ungenutzt, entfernt) | — |
 | C-01 Modelle `atom`, `ion` | #420 | **offen** | `ionenbindung`, `ionen-bilden` (soweit nicht BB) |
-| C-03 `PeriodensystemAnzeige` (Sicht `en`) | #420 | kopiert, ungenutzt | `ionen-bilden`, `partialladungen-und-dipole` |
+| C-03 `PeriodensystemAnzeige` (Sicht `en`) | #420 | kopiert, genutzt | `partialladungen-und-dipole` |
 | C-02 Labor (Vorhersage prüfen) | andere Session | **offen** | `struktur-und-eigenschaften-verbinden` |
 | Atom-Lupe mit Schalen (falls nötig) | #420 | **offen** | K2 |
 
