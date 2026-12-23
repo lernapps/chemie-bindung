@@ -1,17 +1,14 @@
 # Bindungsbaukasten
 
-Eigene Komponente von lernapps/apps#422: drei Abteilungen, nur Anzeige (kein `answer`). Liegt hier, bis
-`lernapps create` erlaubt ist.
-
-**Zielpfad:** alle Dateien aus `components/` flach nach `src/components/` verschieben (ohne Unterordner, Importe bleiben).
-`pruefen/` bleibt außerhalb der App (oder entfällt). Danach `npx vp build`, `npx vp check --fix`, `lernapps check`.
+Eigene Komponente von lernapps/apps#422: drei Abteilungen, nur Anzeige (kein `answer`). Code und Tests liegen in
+`src/components/` (`npx vp test`).
 
 ## Schnittstelle
 
 Block: `type: vue-component`, `component`, `props`, `nojs` (je Sprache; fehlt noch, gehört auf jede Seite).
 Gemeinsame Props: `ansicht`, `marke` („Teilchen“ oder „Formel“), `bild` (Name für Screenreader), `saetze` (ein Satz je
 Stand, der erste für den Anfang), `knoepfe` (Knopf zum jeweils nächsten Stand, einer weniger als `saetze`), `zurueck`.
-Texte für alle Ansichten in beiden Sprachen: `pruefen/texte.mjs` (Vorlage für die Seiten, noch nicht fachlich gegengelesen).
+Texte für alle Ansichten in beiden Sprachen: `texte.mjs` in diesem Ordner (Vorlage für die Seiten, noch nicht fachlich gegengelesen).
 
 | Kapitel | Komponente | `ansicht` (Zahl der Stände) | weitere Props |
 |---|---|---|---|
@@ -37,14 +34,7 @@ Tastatur: alle Knöpfe; die drehbare Ansicht auch mit Pfeiltasten (und Ziehen). 
   EN-Werte und Atomfarben des Baukastens stehen als Kopie in `Baukasten.ts` (vorgaben 7e021a8).
 - Der abgelenkte Wasserstrahl ist eine eigene `figure` der Seite, nicht Teil des Baukastens.
 
-## Prüfen ohne die App
+## Ungeprüft
 
-```bash
-cd komponenten/bindungsbaukasten
-node --import ./pruefen/register.mjs --test components/*.test.ts
-PW_CHROMIUM=/opt/pw-browsers/chromium node pruefen/vorschau.mjs <Ordner für Bilder>
-```
-
-`vorschau.mjs` braucht `vite`, `@vitejs/plugin-vue`, `playwright` aus `node_modules`; es prüft de/en, 360 und 1100 px,
-hell und dunkel, Bedienung per Tastatur, Knöpfe ab 44 px und Bildränder. Ungeprüft: Typprüfung (`vue-tsc`), Lint,
-`lernapps check`, Screenreader, Fachprüfung.
+Screenreader, Fachprüfung, Bild in der App (noch keine Seite nutzt den Baukasten). Das frühere Vorschauskript
+(de/en, 360/1100 px, hell/dunkel, Tastatur) steht in der Git-Geschichte (Commit 1563e90, `pruefen/vorschau.mjs`).

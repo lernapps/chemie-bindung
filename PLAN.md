@@ -5,14 +5,28 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 
 ## Stand
 
-- [x] `lernapps init` und `update` (0.27.0), Skills, LICENSE, dieser Plan.
-- [ ] Recherche und Plan samt Inhaltsmethode liegen in `.vibe/plans/01-chemie-bindung.md` (Skizzen `.vibe/sketches/`) und warten
-      auf die Prüfung durch den Orchestrator (regeln.md Nachtrag 1); Haltepunkte nicht abgehakt.
-- [ ] **App noch nicht erzeugt.** `lernapps create` verweigert: „the plan … is in the phase explore: the creator
-      must confirm the plan first“. Nicht umgehen (keine Antworten erfinden, App nicht von Hand schreiben). Der Mensch
-      oder Orchestrator klärt das. Bis dahin läuft `lernapps check` nicht durch (`spawnSync vp ENOENT`).
-- [ ] Danach: `create`, `src/app.yaml` mit `format: 2`, `strand: chemie/stoffe-und-teilchen`, `languages: [de, en]`.
-- [ ] Musterseite, Baukasten, Kapitel 1–4, Prüfungen, PR `work` → `main`.
+- [x] `lernapps init`/`update` (0.27.0), Recherche und Plan, genehmigt vom Orchestrator im Auftrag des Menschen.
+- [x] `lernapps create --archetype explainer` (app-templates 0.45.5), Plan in Phase `code`.
+- [x] Baukasten in `src/components/`; `vp check`, `vp test`, `lernapps check` grün (noch ohne Seite, die ihn nutzt).
+- [ ] Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen (nächste Planaufgabe, vor jedem Inhalt).
+- [ ] `src/app.yaml`: noch Platzhalter. Mit der Musterseite: `format: 2`, `strand: chemie/stoffe-und-teilchen`,
+      `languages: [de, en]`, Titel, `intro`; Platzhalterkapitel `src/thema/` löschen.
+- [ ] Musterseite, Kapitel 1–4, zwei Schlussprüfungen, PR `work` → `main`.
+
+## Auflagen des Orchestrators
+
+1. Ende ist der PR `work` → `main`. Kein Veröffentlichen, kein Listing, kein Push auf `main`; die Commit-Aufgaben dazu
+   mit `plan skip` überspringen. Genehmiger ist der Orchestrator (im Auftrag des Menschen), nicht ein „Creator“.
+2. Vor dem PR zwei Prüfungen, je ein neuer Agent ohne Vorwissen: (a) als Kind der Zielstufe, Deutsch und Englisch;
+   (b) Chemie, Sicherheit, Bildrechte.
+3. Baukasten beim ersten Einsatz: kleine Geschichte, dann „Das siehst du, das bedienst du“.
+4. Kapitel 2 und 4 (wie 1 und 3) beginnen mit Versuch oder Beobachtung. K2: Natrium und Chlor werden zu Kochsalz (nur
+   zeigen, ohne Mengen und Anleitung). K4: drei Stoffe schlagen, erhitzen, in Wasser geben.
+5. Kapitel 4: Löslichkeit ergänzen. Die Vorhersage zum unbekannten Stoff im Labor prüfen lassen: C-02 einer anderen
+   Session, folgt in `vorgaben`. Nicht nachbauen; fehlt sie, Stelle offen lassen.
+6. Vor dem PR belegen oder im PR „ungeprüft“ nennen: Zweitquellen für `bindungstypen-vergleichen` und
+   `struktur-und-eigenschaften-verbinden`, GESTIS, Stoffwerte, Bindungswinkel, Wasserstrahl. „Kovalente Bindung“
+   (Wikipedia) ist CC BY-SA.
 
 ## Seiten
 
@@ -34,7 +48,7 @@ Reihenfolge = Tabelle. BB = Bindungsbaukasten.
 | | `partialladungen-und-dipole` | gleich | BB Molekül: EN-Farben, δ+/δ−; abgelenkter Wasserstrahl |
 | | `wechselwirkungen-zwischen-teilchen` | gleich | BB Molekül: zwei Wasser-Moleküle, Wasserstoffbrücke |
 | 4 Vom Bau zur Eigenschaft (`eigenschaften`) | `brauchst-du` | recap: `chemie/stoffeigenschaften-beschreiben` | |
-| | `bindungstypen-vergleichen` | gleich | BB alle drei; Vergleichstabelle |
+| | `bindungstypen-vergleichen` | gleich | BB alle drei; Vergleichstabelle mit Löslichkeit |
 | | `struktur-und-eigenschaften-verbinden` | gleich | Steckbrief, unbekannter Stoff |
 
 Recap-Text nennt jeden Baustein mit Namen; recap-Seite ohne neuen Stoff, höchstens zwei Übungen.
@@ -66,6 +80,7 @@ Stand prüfen: `git fetch origin vorgaben; git show origin/vorgaben:konzepte/kom
 | C-01 `TeilchenAnzeige`, Modell `kugel` | #418 | Stoff/Teilchen-Bilder, K4 |
 | C-01 Modelle `atom`, `ion` | #420 | `ionenbindung`, `ionengitter`, `ionen-bilden` (soweit nicht BB) |
 | C-02 `VersuchAnzeige` | #418 | `metallbindung`, `ionengitter` (Salz/Schmelze leitet), K3/K4 |
+| C-02 Labor (Vorhersage prüfen) | andere Session | `struktur-und-eigenschaften-verbinden` |
 | C-03 `PeriodensystemAnzeige` (Sicht `en`) | #420 | `ionen-bilden`, `partialladungen-und-dipole` |
 | Atom-Lupe mit Schalen (falls nötig) | #420 | K2 |
 
@@ -80,14 +95,30 @@ frischem Agenten als Lernender und fachlich prüfen lassen, erst dann die übrig
 ## So baut man hier
 
 ```bash
-cd <repo> && npm install
-npx --no -- lernapps create --archetype explainer   # erst nach Freigabe, siehe Stand
+npm install                        # App ist erzeugt; create nie erneut
 npx vp build                       # nach jeder Seite: file:line: Problem
+npx vp test                        # Komponententests
 npx vp check --fix                 # vor jedem Commit
 npx --no -- lernapps check | tail -30
 npx --no -- lernapps screenshots --desktop
 npm run dev
 ```
+
+Inhalt: `src/app.yaml` (`chapters`), `src/<kapitel>/chapter.yaml` (`pages`), `src/<kapitel>/<seite>.yaml`,
+`src/data/<name>.yaml`. In `src/components/` nur `.vue`, `.ts`, `.test.ts`. Jede Datei und jeder Ordner muss gelistet sein.
+Baukasten-Schnittstelle und Stände: `.vibe/baukasten/README.md`; Textvorlage de/en: `.vibe/baukasten/texte.mjs`.
+
+### Kapitel parallel bauen, ohne Dateikonflikte
+
+1. Erst allein: Inhaltsleitfaden, Musterseite (mit `app.yaml`-Kopf), committen, prüfen lassen.
+2. Je Kapitel ein Agent in eigenem Worktree: `git worktree add ../bindung-<kapitel> -b <kapitel> work`, dort
+   `npm ci` (ein Verweis auf `node_modules` ist ungeprüft).
+3. Der Agent ändert nur `src/<kapitel>/`, eigene Daten `src/data/<kapitel>-<name>.yaml`, Bilder mit Präfix
+   `<kapitel>-`, und in `src/app.yaml` genau seinen Eintrag in `chapters`.
+4. Nicht ändern: `src/components/`, `PLAN.md`, `.vibe/plans/`, Leitfaden, fremde Kapitel. Wunsch an den Koordinator.
+5. Glossar: ein Begriff wird nur in dem Kapitel definiert, das ihn nach der Seitentabelle zuerst braucht.
+6. Koordinator holt die Commits mit `git cherry-pick` nach `work` (Konflikt nur in `chapters`; Reihenfolge `gitter`,
+   `elektronen`, `molekuele`, `eigenschaften`), dann `lernapps check`, Plan abhaken, Worktree entfernen.
 
 Prozess: `AGENTS.md`, `.vibe/plans/01-chemie-bindung.md` (nur über `npx --no -- lernapps plan next|done`).
 
@@ -100,7 +131,7 @@ Prozess: `AGENTS.md`, `.vibe/plans/01-chemie-bindung.md` (nur über `npx --no --
 | Übungsmuster Chemie | `lernapps-exercise-patterns/references/chemistry.md` |
 | Prüfungen (Seite, App, Fach) | `lernapps-learner-check/references/{page,whole-app,subject}.md` |
 | Checks, Code-Regeln | `lernapps-cli/SKILL.md` |
-| Inhaltsleitfaden (nach `create` füllen) | `app-content/SKILL.md` |
+| Inhaltsleitfaden (vor Inhalt füllen) | `app-content/SKILL.md` |
 
 Beispiel-App: `node_modules/@lernapps/app-templates/explainer/src/`. Karte: <https://lernapps.net/apps/map/chemie.json>.
 Vorgaben: `git show origin/vorgaben:konzepte/…` mit `epic/regeln.md` (gilt vor dem Issue), `epic/issues/422.md`,
