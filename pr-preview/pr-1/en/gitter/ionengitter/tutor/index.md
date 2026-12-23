@@ -41,8 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Why salt shatters and when it conducts electricity.
 
-By the end you can explain why salt is brittle and when it conducts electricity. You need **ions**, which are
-charged particles. Table salt (sodium chloride) is made of sodium ions Na⁺ and chloride ions Cl⁻.
+In the chemistry lab you study substances with Alex. Today there is table salt in front of you. How is
+it built inside?
+
+By the end you can explain why salt shatters and when it conducts electricity. You
+need **ions**. These are charged particles.
 
 ### What you observe
 
@@ -59,7 +62,9 @@ with flat faces. A substance like this is called **brittle**.
 
 - **Ionic lattice**: A regular arrangement of very many positive and negative ions that attract each other.
 
-Alex imagines being so small that each ion lies there like a marble. The bonding kit helps with that.
+Table salt (sodium chloride) is made of sodium ions Na⁺ and chloride ions Cl⁻.
+Alex imagines being so small that each ion lies there like a marble. The bonding kit helps with
+that.
 
 **What you see:** balls marked Na⁺ and Cl⁻. **What you use:** *Order them* puts the ions in their places,
 *Think in 3D* adds what lies in front of and behind the picture. Check: which neighbours does an Na⁺ have?

@@ -41,9 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie Nichtmetall-Atome Elektronenpaare teilen und Moleküle bilden.
 
-Am Ende kannst du erklären, warum **Nichtmetall-Atome** Elektronenpaare teilen. Du weißt schon: Atome wollen
-eine Schale wie ein **Edelgas** (acht Außenelektronen, bei Wasserstoff zwei). Beim Salz wandern dafür
-Elektronen.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht Zucker auf dem Tisch. Er sieht aus wie
+Salz. Hält er auch so zusammen?
+
+Am Ende kannst du erklären, warum **Nichtmetall-Atome** Elektronenpaare teilen.
 
 ### Das beobachtest du
 
@@ -53,8 +54,10 @@ Interaktiv: Versuch: In Zuckerwasser bleibt die Lampe aus. In Salzwasser leuchte
 
 ### So erklärst du es
 
-Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen Teilchen
-aus mehreren Atomen. Was hält die Atome darin zusammen?
+Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen
+Teilchen aus mehreren Atomen. Du weißt schon: Atome wollen eine Schale wie ein **Edelgas**. Das
+sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
+Atome darin zusammen?
 
 - **Elektronenpaarbindung**: Zwei Atome teilen ein oder mehrere Elektronenpaare. Jedes geteilte Paar zählt bei beiden Atomen mit und hält sie zusammen.
 

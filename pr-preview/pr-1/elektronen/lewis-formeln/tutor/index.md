@@ -41,8 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Elektronenpaare als Striche zeichnen und lesen.
 
-Am Ende kannst du **Lewis-Formeln** einfacher Moleküle zeichnen und lesen. Du brauchst **Außenelektronen** und
-die **Elektronenpaarbindung**: Zwei Atome teilen ein Elektronenpaar.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute zeichnet ihr ihre kleinsten Teilchen. Wie zeigt
+man, was die Atome verbindet?
+
+**Moleküle** sind Teilchen aus fest verbundenen Atomen. Am Ende kannst du ihre **Lewis-Formeln**
+zeichnen und lesen.
 
 ### Das beobachtest du
 
@@ -51,7 +54,9 @@ denn Stickstoff reagiert kaum. In Luft, also mit Sauerstoff, verderben sie mit d
 
 ### So erklärst du es
 
-In einer Zeichnung eines Moleküls heißen Paare zwischen zwei Atomen **bindend**, Paare nur an einem Atom **frei**.
+Du brauchst **Außenelektronen** und die **Elektronenpaarbindung**: Zwei Atome teilen ein
+Elektronenpaar. In einer Zeichnung eines Moleküls heißen Paare zwischen zwei Atomen **bindend**,
+Paare nur an einem Atom **frei**.
 
 **Das siehst du:** das Wasser-Molekül mit Punkten. **Das bedienst du:** *Wer zählt was?* kreist ein, was bei
 jedem Atom mitzählt.

@@ -41,8 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How atoms turn into ions when electrons change owners.
 
-By the end you can explain how atoms become **ions** (charged particles). You need **outer electrons**: the
-electrons in the outermost shell of an atom.
+In the chemistry lab you study substances with Alex. Today the topic is table salt. It is made of
+charged particles. Where does their charge come from?
+
+By the end you can explain how atoms become **ions**. Ions are charged particles.
 
 ### What you observe
 
@@ -54,8 +56,9 @@ Interactive: Experiment: heated sodium, a soft metal, burns in yellow-green chlo
 
 ### How to explain it
 
-Salt is made of ions, but the starting substances are made of particles without charge. Where does the
-charge come from? Look at the outer electrons.
+Salt is made of ions, but the starting substances are made of particles without charge. Where does
+the charge come from? Look at the outer electrons. These are the electrons in the outermost shell
+of an atom.
 
 - **Noble gas rule**: Atoms give away, take in or share electrons until their outermost shell is as full as a noble gas has it, mostly with eight electrons.
 

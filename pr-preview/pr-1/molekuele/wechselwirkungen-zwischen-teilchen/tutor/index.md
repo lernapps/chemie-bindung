@@ -41,8 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wasserstoffbrücken und andere Kräfte zwischen Molekülen, und warum Wasser flüssig ist.
 
-Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist. Du brauchst **Dipole**: Moleküle mit
-einer Plus- und einer Minusseite.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht ein Glas Wasser vor euch. Wasser besteht
+aus sehr vielen **Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie
+beieinander?
+
+Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist.
 
 ### Das beobachtest du
 
@@ -61,7 +64,8 @@ Stoff: Drei Stoffe mit fast gleich schweren Molekülen.:
 
 - **Wasserstoffbrücke**: Anziehung zwischen einem δ+-H-Atom, das an O, N oder F gebunden ist, und einem freien Elektronenpaar an O, N oder F eines anderen Moleküls.
 
-Moleküle ziehen sich gegenseitig an. **Das siehst du:** zwei Wasser-Moleküle mit Teilladungen. **Das
+Du brauchst **Dipole**. Das sind Moleküle mit einer Plusseite und einer Minusseite. Moleküle
+ziehen sich gegenseitig an. **Das siehst du:** zwei Wasser-Moleküle mit Teilladungen. **Das
 bedienst du:** *Annähern* rückt sie zusammen.
 
 Interaktiv: Bild: Zwei Wasser-Moleküle. Ein δ+-H-Atom zieht ein freies Elektronenpaar des anderen O an (Wasserstoffbrücke, gestrichelt).
@@ -162,7 +166,7 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 
 ### Aufgabe kraefte-ohne-bruecke
 
-- Aufgabe: Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan (unpolar) siedet bei −42 °C, das gleich schwere Ethanal (Dipol, alle H am C) bei 20 °C. Was stimmt?
+- Aufgabe: Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan CH₃–CH₂–CH₃ siedet bei −42 °C, das gleich schwere Ethanal CH₃–CH=O bei 20 °C. Was stimmt?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Br₂ ist größer: stärkere Van-der-Waals-Kräfte. – Große Elektronenhüllen verschieben sich leichter.

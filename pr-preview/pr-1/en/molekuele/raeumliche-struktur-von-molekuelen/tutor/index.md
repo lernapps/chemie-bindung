@@ -41,9 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 What shape small molecules such as water and methane have, and why.
 
-By the end you can say what shape a small **molecule** has (a particle of atoms firmly joined together). You
-need the **Lewis structure**: each line is a pair of electrons. A pair that does not join atoms is a **lone
-pair**.
+In the chemistry lab you study substances with Alex. You draw their particles on flat paper. What
+shape do they really have?
+
+A **molecule** is made of firmly joined atoms. By the end you can say what shape a small molecule has.
 
 ### What you observe
 
@@ -58,9 +59,10 @@ Picture: Balloons tied together. Two lie in a line, three form a triangle, four 
 - **Electron pair repulsion**: Electron pairs around an atom repel each other and stay as far apart as possible.
 
 The balloons need room, so they avoid each other. Electron pairs do the same because they are all
-negatively charged. Everything at the middle atom that needs room like this is called a **region**: a bond
-(double or triple bonds too) or a lone pair. Four regions point to the corners of a **tetrahedron** (a solid
-with four corners and four triangular faces).
+negatively charged. You know this from the **Lewis structure**: each line is a pair of electrons.
+A pair that does not join atoms is a **lone pair**. Everything at the middle atom that needs room
+like this is called a **region**: a bond (double or triple bonds too) or a lone pair. Four regions
+point to the corners of a **tetrahedron** (a solid with four corners and four triangular faces).
 
 **What you see:** a methane molecule CH₄. **What you use:** the arrows ← → ↑ ↓ turn it (also arrow keys or
 dragging), *Reset* restores the start.

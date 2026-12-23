@@ -41,9 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Welche Form kleine Moleküle wie Wasser und Methan haben und warum.
 
-Am Ende kannst du sagen, welche Form ein kleines **Molekül** hat (ein Teilchen aus Atomen, die fest
-verbunden sind). Du brauchst die **Lewis-Formel**: Jeder Strich ist ein Elektronenpaar. Ein Paar, das nicht
-verbindet, heißt **freies Elektronenpaar**.
+Im Chemielabor untersuchst du mit Alex Stoffe. Ihr zeichnet ihre Teilchen auf flaches Papier. Welche
+Form haben sie wirklich?
+
+Ein **Molekül** besteht aus fest verbundenen Atomen. Am Ende kannst du sagen, welche Form ein kleines
+Molekül hat.
 
 ### Das beobachtest du
 
@@ -57,10 +59,12 @@ Bild: Zusammengeknotete Ballons. Zwei liegen in einer Linie, drei bilden ein Dre
 
 - **Elektronenpaar-Abstoßung**: Elektronenpaare um ein Atom stoßen sich ab und halten möglichst großen Abstand.
 
-Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie alle
-negativ geladen sind. Alles, was am mittleren Atom so Platz braucht, heißt hier **Bereich**: eine Bindung
-(auch eine doppelte oder dreifache) oder ein freies Paar. Vier Bereiche zeigen in die Ecken eines
-**Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen).
+Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie
+alle negativ geladen sind. Du kennst das aus der **Lewis-Formel**: Jeder Strich ist ein
+Elektronenpaar. Ein Paar, das nicht verbindet, heißt **freies Elektronenpaar**. Alles, was am
+mittleren Atom so Platz braucht, heißt hier **Bereich**: eine Bindung (auch eine doppelte oder
+dreifache) oder ein freies Paar. Vier Bereiche zeigen in die Ecken eines **Tetraeders** (ein
+Körper mit vier Ecken und vier dreieckigen Flächen).
 
 **Das siehst du:** ein Methan-Molekül CH₄. **Das bedienst du:** Die Pfeile ← → ↑ ↓ drehen es (auch mit den
 Pfeiltasten oder durch Ziehen), *Zurücksetzen* stellt den Anfang her.

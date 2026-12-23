@@ -41,7 +41,12 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 What holds ions together and which substances are bonded like this.
 
-By the end you can say what holds ions together, which substances are bonded like this and how their formula comes about. An **ion** is a charged particle. You already know **metals** and **non-metals**.
+Chemistry often happens in a lab. There people study substances. Imagine you do research there with
+Alex. Table salt is on your bench. You both want to know: what holds a grain of salt together?
+
+An **ion** is a charged particle. By the end you can say what holds ions together. You also know which
+substances are bonded like this. And you can work out their formula. You already know **metals** and
+**non-metals**.
 
 ### What you observe
 

@@ -41,8 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Warum Salz zerspringt und wann es Strom leitet.
 
-Am Ende kannst du erklären, warum Salz spröde ist und wann es Strom leitet. Dafür brauchst du **Ionen**, also
-geladene Teilchen. Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegt Kochsalz vor euch. Wie ist es innen gebaut?
+
+Am Ende kannst du erklären, warum Salz zerspringt und wann es Strom leitet. Dafür
+brauchst du **Ionen**. Das sind geladene Teilchen.
 
 ### Das beobachtest du
 
@@ -59,8 +61,9 @@ zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spr�
 
 - **Ionengitter**: Eine regelmäßige Anordnung sehr vieler positiver und negativer Ionen, die sich gegenseitig anziehen.
 
-Alex stellt sich vor, so klein zu werden, dass jedes Ion wie eine Murmel vor der Nase liegt. Dabei hilft
-der Bindungsbaukasten.
+Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Alex
+stellt sich vor, so klein zu werden, dass jedes Ion wie eine Murmel vor der Nase liegt. Dabei
+hilft der Bindungsbaukasten.
 
 **Das siehst du:** Kugeln mit Na⁺ und Cl⁻. **Das bedienst du:** *Ordnen* bringt die Ionen an ihre Plätze,
 *Weiterdenken in 3D* ergänzt, was vor und hinter dem Bild liegt. Prüfe: Welche Nachbarn hat ein Na⁺?

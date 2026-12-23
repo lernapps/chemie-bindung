@@ -41,8 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Drawing and reading electron pairs as lines.
 
-By the end you can draw and read **Lewis structures** of simple molecules. You need **outer electrons** and the
-**covalent bond**: two atoms share a pair of electrons.
+In the chemistry lab you study substances with Alex. Today you draw their tiniest particles. How do
+you show what joins the atoms?
+
+**Molecules** are particles of firmly joined atoms. By the end you can draw and read their **Lewis
+structures**.
 
 ### What you observe
 
@@ -51,7 +54,9 @@ for a long time, because nitrogen hardly reacts. In air, that is with oxygen, th
 
 ### How to explain it
 
-In a drawing of a molecule, pairs between two atoms are called **bonding pairs**, pairs at only one atom **lone pairs**.
+You need **outer electrons** and the **covalent bond**: two atoms share a pair of electrons. In a
+drawing of a molecule, pairs between two atoms are called **bonding pairs**, pairs at only one
+atom **lone pairs**.
 
 **What you see:** the water molecule with dots. **What you use:** *Who counts what?* circles what counts for
 each atom.

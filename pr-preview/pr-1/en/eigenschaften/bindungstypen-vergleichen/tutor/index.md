@@ -41,9 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Table salt, copper and sugar compared by melting temperature, conductivity and solubility.
 
-By the end you can sort substances by how their particles hold together: **ionic bonding** (positive and
-negative ions attract each other), **metallic bonding** (a sea of electrons holds atomic cores together) or a
-**covalent bond** (atoms share electron pairs and form **molecules**).
+In the chemistry lab you study substances with Alex. Today table salt, copper and sugar lie side by
+side. How do they differ inside?
+
+A **bond** holds particles together. By the end you can sort substances by their bonding.
 
 ### What you observe
 
@@ -62,8 +63,10 @@ Interactive: Experiment: salt dissolves and the lamp lights up. Copper does not 
 
 - **Solubility**: The largest amount of a substance that can be dissolved in a given amount of water (or another liquid).
 
-Alex brings out all three parts of the bonding kit. Press the button under each picture and compare: what
-holds the particles together? *Reset* starts again.
+You know three kinds. **Ionic bonding:** positive and negative ions attract. **Metallic bonding:**
+a sea of electrons holds atomic cores together. **Covalent bond:** atoms share pairs and form
+**molecules**. Alex brings out all three parts of the bonding kit. Press the button under each
+picture and compare: what holds the particles together? *Reset* starts again.
 
 First the salt, with *Order them* and *Think in 3D*.
 

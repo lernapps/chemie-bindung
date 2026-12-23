@@ -41,9 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Kochsalz, Kupfer und Zucker im Vergleich, mit Schmelztemperatur, Leitfähigkeit und Löslichkeit.
 
-Am Ende kannst du Stoffe danach ordnen, wie ihre Teilchen zusammenhalten: **Ionenbindung** (Plus- und
-Minus-Ionen ziehen sich an), **Metallbindung** (Elektronengas hält Atomrümpfe zusammen) oder
-**Elektronenpaarbindung** (Atome teilen Elektronenpaare und bilden **Moleküle**).
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegen Kochsalz, Kupfer und Zucker nebeneinander.
+Worin unterscheiden sie sich innen?
+
+Eine **Bindung** hält Teilchen zusammen. Am Ende kannst du Stoffe nach ihrer Bindung ordnen.
 
 ### Das beobachtest du
 
@@ -62,8 +63,10 @@ Interaktiv: Versuch: Salz löst sich, die Lampe leuchtet. Kupfer löst sich nich
 
 - **Löslichkeit**: Wie viel von einem Stoff sich höchstens in einer bestimmten Menge Wasser (oder einer anderen Flüssigkeit) lösen lässt.
 
-Alex holt den Bindungsbaukasten aus allen drei Abteilungen. Tippe in jedem Bild auf den Knopf darunter und
-vergleiche: Was hält die Teilchen zusammen? *Zurücksetzen* beginnt neu.
+Drei Arten kennst du. **Ionenbindung:** Plus- und Minus-Ionen ziehen sich an. **Metallbindung:**
+Elektronengas hält Atomrümpfe zusammen. **Elektronenpaarbindung:** Atome teilen Paare und bilden
+**Moleküle**. Alex holt den Bindungsbaukasten aus allen drei Abteilungen. Tippe in jedem Bild auf
+den Knopf darunter und vergleiche: Was hält die Teilchen zusammen? *Zurücksetzen* beginnt neu.
 
 Zuerst das Salz mit *Ordnen* und *Weiterdenken in 3D*.
 

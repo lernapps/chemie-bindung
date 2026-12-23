@@ -41,7 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was Metalle zusammenhält und was sie von Salz unterscheidet.
 
-Am Ende kannst du erklären, wie sich Metalle bei Strom und Hammerschlag verhalten und warum. Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen in der äußersten Schale eines Atoms.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegen Metalle wie Kupfer vor euch. Was hält ein
+Metall zusammen?
+
+Am Ende kannst du erklären, wie Metalle sich bei Strom und Hammerschlag verhalten. Du erklärst auch,
+warum.
 
 ### Das beobachtest du
 
@@ -55,7 +59,10 @@ Interaktiv: Versuch: Mit festem Salz bleibt die Lampe aus. Mit festem Kupfer leu
 
 - **Metallbindung**: Der Zusammenhalt zwischen positiven Atomrümpfen und dem Elektronengas, den frei beweglichen Außenelektronen.
 
-Im Metall geben die Atome ihre Außenelektronen ab. Zurück bleiben positive **Atomrümpfe** (Atome ohne Außenelektronen). Die Elektronen gehören dann zu keinem Atom mehr. Sie bewegen sich zwischen allen Rümpfen: das **Elektronengas**.
+Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen
+in der äußersten Schale. Im Metall geben die Atome ihre Außenelektronen ab. Zurück bleiben
+positive **Atomrümpfe** (Atome ohne Außenelektronen). Die Elektronen gehören dann zu keinem Atom
+mehr. Sie bewegen sich zwischen allen Rümpfen: das **Elektronengas**.
 
 Magnesium gibt je Atom zwei Elektronen ab, Aluminium drei. Das Bild zeigt ein Metall mit einem Außenelektron je Atom.
 

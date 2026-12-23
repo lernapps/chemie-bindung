@@ -41,8 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie aus Atomen Ionen werden, wenn Elektronen den Besitzer wechseln.
 
-Am Ende kannst du erklären, wie aus Atomen **Ionen** (geladene Teilchen) entstehen. Dafür brauchst du
-**Außenelektronen**: die Elektronen in der äußersten Schale eines Atoms.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute geht es um Kochsalz. Es besteht aus geladenen
+Teilchen. Woher haben sie ihre Ladung?
+
+Am Ende kannst du erklären, wie aus Atomen **Ionen** entstehen. Ionen sind geladene Teilchen.
 
 ### Das beobachtest du
 
@@ -54,8 +56,8 @@ Interaktiv: Versuch: Erhitztes Natrium, ein weiches Metall, verbrennt in gelbgr�
 
 ### So erklärst du es
 
-Salz besteht aus Ionen, die Ausgangsstoffe aber aus ungeladenen Teilchen. Woher kommt die Ladung? Schau auf
-die Außenelektronen.
+Salz besteht aus Ionen, die Ausgangsstoffe aber aus ungeladenen Teilchen. Woher kommt die Ladung?
+Schau auf die Außenelektronen. Das sind die Elektronen in der äußersten Schale eines Atoms.
 
 - **Edelgasregel**: Atome geben Elektronen ab, nehmen welche auf oder teilen sie, bis ihre äußerste Schale so voll ist wie bei einem Edelgas, meist mit acht Elektronen.
 

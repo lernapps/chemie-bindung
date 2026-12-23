@@ -41,8 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie Teilladungen in Molekülen entstehen und wann ein Molekül ein Dipol ist.
 
-Am Ende kannst du erkennen, ob ein Molekül eine Plus- und eine Minusseite hat. Du brauchst den Bau der
-Moleküle: Wasser ist gewinkelt, Kohlenstoffdioxid gerade.
+Im Chemielabor untersuchst du mit Alex Stoffe. Viele Stoffe bestehen aus **Molekülen**. Das sind
+Teilchen aus fest verbundenen Atomen. Wie sind die Elektronen darin verteilt?
+
+Am Ende erkennst du, ob ein Molekül eine Plusseite und eine Minusseite hat.
 
 ### Das beobachtest du
 
@@ -74,7 +76,7 @@ Die 0,4 sind nur eine Faustregel, und der Übergang zu Ionen ist fließend: Ist 
 bei Natrium und Chlor (2,23), geht das Elektron fast ganz hinüber. Dann entstehen Ionen, wie im Kochsalz.
 
 Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
-Kohlenstoffdioxid.
+Kohlenstoffdioxid. Wasser ist gewinkelt, Kohlenstoffdioxid gerade.
 
 Interaktiv: Bild: Wasser mit O (3,44) δ− und zwei H (2,20) δ+.
 

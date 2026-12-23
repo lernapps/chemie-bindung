@@ -41,7 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 What holds metals together and how they differ from salt.
 
-By the end you can explain how metals behave with electricity and under a hammer, and why. A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the outermost shell of an atom.
+In the chemistry lab you study substances with Alex. Today there are metals such as copper in front of
+you. What holds a metal together?
+
+By the end you can explain how metals behave with electricity and under a hammer. You can also explain
+why.
 
 ### What you observe
 
@@ -55,7 +59,10 @@ Interactive: Experiment: with solid salt the lamp stays off. With solid copper i
 
 - **Metallic bonding**: Holding together between positive atomic cores and the sea of electrons, the outer electrons that move freely.
 
-In a metal the atoms give up their outer electrons. What remains are positive **atomic cores** (atoms without outer electrons). The electrons then belong to no single atom. They move between all the cores: the **sea of electrons**.
+A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the
+outermost shell. In a metal the atoms give up their outer electrons. What remains are positive
+**atomic cores** (atoms without outer electrons). The electrons then belong to no single atom.
+They move between all the cores: the **sea of electrons**.
 
 Magnesium gives two electrons per atom, aluminium three. The picture shows a metal with one outer electron per atom.
 

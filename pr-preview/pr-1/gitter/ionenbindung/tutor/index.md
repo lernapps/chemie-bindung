@@ -41,7 +41,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was Ionen zusammenhält und welche Stoffe so gebunden sind.
 
-Am Ende kannst du sagen, was Ionen zusammenhält, welche Stoffe so gebunden sind und wie ihre Formel entsteht. Ein **Ion** ist ein geladenes Teilchen. **Metalle** und **Nichtmetalle** kennst du schon.
+Chemie findet oft in einem Labor statt. Dort untersucht man Stoffe. Stell dir vor, du forschst dort
+mit Alex. Auf eurem Tisch steht Kochsalz. Ihr wollt wissen: Was hält so ein Salzkorn zusammen?
+
+Ein **Ion** ist ein geladenes Teilchen. Am Ende kannst du sagen, was Ionen zusammenhält. Du weißt
+auch, welche Stoffe so gebunden sind. Und du kannst ihre Formel bilden. **Metalle** und
+**Nichtmetalle** kennst du schon.
 
 ### Das beobachtest du
 

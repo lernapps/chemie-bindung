@@ -41,9 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How non-metal atoms share pairs of electrons and form molecules.
 
-By the end you can explain why **non-metal atoms** share pairs of electrons. You know already: atoms tend
-towards a shell like a **noble gas** (eight outer electrons, two for hydrogen). In salt, electrons move across
-for that.
+In the chemistry lab you study substances with Alex. Today there is sugar on the bench. It looks like
+salt. Does it hold together in the same way?
+
+By the end you can explain why **non-metal atoms** share pairs of electrons.
 
 ### What you observe
 
@@ -53,8 +54,10 @@ Interactive: Experiment: in sugar water the lamp stays off. In salt water it lig
 
 ### How to explain it
 
-Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without charge,
-made of several atoms. What holds the atoms in them together?
+Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without
+charge, made of several atoms. You know already: atoms tend towards a shell like a **noble gas**.
+That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
+holds the atoms in them together?
 
 - **Covalent bond**: Two atoms share one or more pairs of electrons. Each shared pair counts for both atoms and holds them together.
 

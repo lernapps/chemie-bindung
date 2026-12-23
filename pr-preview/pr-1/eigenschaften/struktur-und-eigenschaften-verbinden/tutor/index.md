@@ -41,8 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus dem Bau eines Stoffs seine Eigenschaften vorhersagen und im Labor prüfen.
 
-Am Ende kannst du vom Bau der **Teilchen** und ihrer Bindung auf Eigenschaften eines Stoffs schließen, und
-deine Vorhersage prüfen. Die drei Bindungsarten kennst du von der letzten Seite.
+Im Chemielabor untersuchst du mit Alex Stoffe. Heute lest ihr Steckbriefe. Das sind kurze Listen mit
+Eigenschaften eines Stoffs. Kann man solche Eigenschaften vorhersagen?
+
+Am Ende sagst du Eigenschaften aus Teilchen und Bindung voraus. Du prüfst deine Vorhersage auch.
 
 ### Das beobachtest du
 
@@ -61,7 +63,8 @@ Zucker wird beim Schmelzen braun, weil dabei auch einige Moleküle zerfallen. Al
 
 ### So erklärst du es
 
-Frag der Reihe nach: **Welche Teilchen** sind es? **Wie stark** halten sie zusammen? Davon hängt die
+Du brauchst die drei Bindungsarten: Ionen-, Metall- und Elektronenpaarbindung. Frag der Reihe
+nach: **Welche Teilchen** sind es? **Wie stark** halten sie zusammen? Davon hängt die
 Schmelztemperatur ab. **Können geladene Teilchen wandern?** Davon hängt die Leitfähigkeit ab.
 
 Und die Löslichkeit? Wasser-Moleküle haben zwei verschieden geladene Seiten. Tippe im Bild auf

@@ -41,8 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Hydrogen bonds and other forces between molecules, and why water is a liquid.
 
-By the end you can explain why water is a liquid at room temperature. You need **dipoles**: molecules with a
-plus side and a minus side.
+In the chemistry lab you study substances with Alex. Today there is a glass of water in front of you.
+Water is made of very many **molecules**. These are particles of firmly joined atoms. What keeps them
+together?
+
+By the end you can explain why water is a liquid at room temperature.
 
 ### What you observe
 
@@ -61,8 +64,9 @@ Substance: three substances with molecules of almost the same mass.:
 
 - **Hydrogen bond**: Attraction between a δ+ H atom bonded to O, N or F and a lone pair on O, N or F of another molecule.
 
-Molecules attract each other. **What you see:** two water molecules with partial charges. **What you use:**
-*Bring closer* moves them together.
+You need **dipoles**. These are molecules with a plus side and a minus side. Molecules attract
+each other. **What you see:** two water molecules with partial charges. **What you use:** *Bring
+closer* moves them together.
 
 Interactive: Picture: two water molecules. A δ+ H atom attracts a lone pair of the other O (hydrogen bond, dashed).
 
@@ -162,7 +166,7 @@ the molecules. The molecules stay close and slide past one another.
 
 ### Exercise kraefte-ohne-bruecke
 
-- Task: Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane (non-polar) boils at −42 °C, ethanal of the same mass (dipole, all H on C) at 20 °C. What is correct?
+- Task: Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane CH₃–CH₂–CH₃ boils at −42 °C, ethanal CH₃–CH=O, of the same mass, at 20 °C. What is correct?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Br₂ is larger: stronger Van der Waals forces. – Large electron clouds shift more easily.

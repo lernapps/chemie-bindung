@@ -41,8 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Predict a substance's properties from its structure and test them in the lab.
 
-By the end you can work out properties of a substance from the structure of its **particles** and their
-bonding, and test your prediction. You know the three types of bonding from the last page.
+In the chemistry lab you study substances with Alex. Today you read fact files. These are short lists
+of the properties of a substance. Can such properties be predicted?
+
+By the end you can predict properties from particles and bonding. You also test your prediction.
 
 ### What you observe
 
@@ -61,8 +63,9 @@ Sugar turns brown when it melts because some molecules break up as well. As a so
 
 ### How to explain it
 
-Ask in this order: **which particles** are there? **How strongly** do they hold together? The melting
-temperature depends on that. **Can charged particles move?** Conductivity depends on that.
+You need the three types of bonding: ionic, metallic and covalent. Ask in this order: **which
+particles** are there? **How strongly** do they hold together? The melting temperature depends on
+that. **Can charged particles move?** Conductivity depends on that.
 
 And solubility? Water molecules have two differently charged sides. In the picture, press
 *Electronegativity* and *Partial charges*.

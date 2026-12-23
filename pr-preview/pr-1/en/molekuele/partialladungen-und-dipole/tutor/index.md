@@ -41,8 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How partial charges arise in molecules and when a molecule is a dipole.
 
-By the end you can tell whether a molecule has a plus side and a minus side. You need the shape of molecules:
-water is bent, carbon dioxide is straight.
+In the chemistry lab you study substances with Alex. Many substances are made of **molecules**. These
+are particles of firmly joined atoms. How are the electrons spread inside them?
+
+By the end you can tell whether a molecule has a plus side and a minus side.
 
 ### What you observe
 
@@ -73,7 +75,8 @@ an ion. Between C and H (0.35) the bond counts as non-polar.
 The 0.4 is only a rule of thumb, and the change to ions is gradual: if the difference is very large, as with
 sodium and chlorine (2.23), the electron moves over almost completely. Then ions form, as in table salt.
 
-In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon dioxide.
+In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon
+dioxide. Water is bent, carbon dioxide is straight.
 
 Interactive: Picture: water with O (3.44) δ− and two H (2.20) δ+.
 
