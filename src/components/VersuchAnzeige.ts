@@ -1,4 +1,4 @@
-// Kopie: lernapps/chemie-stoffe d15effe mit lernapps/chemie-reaktionen 0e418e6, src/components/VersuchAnzeige.ts (über lernapps/chemie-bindung vorgaben d63e769). Änderungen zuerst dort.
+// Kopie: lernapps/chemie-stoffe cb910ae mit lernapps/chemie-reaktionen 0e418e6, src/components/VersuchAnzeige.ts (über lernapps/chemie-bindung vorgaben 14f8988). Änderungen zuerst dort.
 // The types and the pure logic of VersuchAnzeige (C-02): what the step shows, what a screen reader reads of the devices
 // and the scale of the thermometer. A new device: a name in Geraet, its field in Stand, its texts in Texte, a line in
 // ablesungen and a layer in the .vue file.
@@ -138,6 +138,17 @@ export function skalenstriche(skala: Skala = STANDARD_SKALA): { wert: number; za
     striche.push(wert % grob === 0 ? { wert, zahl: zahl(wert) } : { wert });
   }
   return striche;
+}
+
+/** The lower edge of the feet of tripod, clamp, burner and balance (with their stroke). */
+export const FUSS_UNTEN = 248;
+
+/**
+ * The height of the drawing and the baseline of the label of the sample. With a label the drawing is taller, so that the
+ * 13 px text stands below the feet; in every step the same, so that nothing jumps.
+ */
+export function bildMasse(schritte: readonly Schritt[]): { hoehe: number; nameY: number } {
+  return schritte.some((s) => s.inhalt.name) ? { hoehe: 272, nameY: 266 } : { hoehe: 260, nameY: 257 };
 }
 
 /** The index within 0 … anzahl - 1. */

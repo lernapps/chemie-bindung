@@ -1,4 +1,4 @@
-<!-- Kopie: lernapps/chemie-stoffe d15effe mit lernapps/chemie-reaktionen 0e418e6, src/components/VersuchAnzeige.vue (über lernapps/chemie-bindung vorgaben d63e769). Änderungen zuerst dort. -->
+<!-- Kopie: lernapps/chemie-stoffe cb910ae mit lernapps/chemie-reaktionen 0e418e6, src/components/VersuchAnzeige.vue (über lernapps/chemie-bindung vorgaben 14f8988). Änderungen zuerst dort. -->
 <script setup lang="ts">
 // C-02 "Versuch": an experiment in steps. It only shows: no answer. Its types and logic are in VersuchAnzeige.ts, the
 // safety signs in VersuchZeichen.ts. Every text comes from the props. The sentence says only what can be seen.
@@ -6,6 +6,7 @@ import { computed, ref } from "vue";
 import {
   ablesungen,
   begrenzt,
+  bildMasse,
   masse,
   lampenText,
   schrittText,
@@ -102,6 +103,7 @@ const lampenKlasse = computed(() => ({
 }));
 const gelesen = computed(() => ablesungen(props.geraete, schritt.value, props.texte, props.gefaess));
 const skala = computed(() => props.skala ?? STANDARD_SKALA);
+const bild = computed(() => bildMasse(props.schritte));
 
 // buttons stay focusable at the ends (aria-disabled), else the keyboard focus would be lost
 function gehe(d: number): void {
@@ -217,7 +219,7 @@ const eiswuerfel = computed(() => {
       </li>
     </ul>
 
-    <svg class="versuch-bild" viewBox="0 0 340 260" role="img" :aria-label="texte.bild">
+    <svg class="versuch-bild" :viewBox="`0 0 340 ${bild.hoehe}`" role="img" :aria-label="texte.bild">
       <!-- stand: a balance, else a tripod (beaker, flask) or a clamp (test tube) -->
       <g v-if="hat('waage')">
         <path class="v-strich" d="M104 184H216M160 185V196" />
@@ -353,7 +355,7 @@ const eiswuerfel = computed(() => {
       </g>
 
       <!-- label of the sample, below the stand: long names fit here -->
-      <text v-if="inhalt.name" x="160" y="257" text-anchor="middle">{{ inhalt.name }}</text>
+      <text v-if="inhalt.name" x="160" :y="bild.nameY" text-anchor="middle">{{ inhalt.name }}</text>
 
       <!-- glowing splint -->
       <g

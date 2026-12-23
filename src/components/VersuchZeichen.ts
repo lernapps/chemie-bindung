@@ -1,4 +1,4 @@
-// Kopie: lernapps/chemie-stoffe d15effe mit lernapps/chemie-reaktionen 0e418e6, src/components/VersuchZeichen.ts (über lernapps/chemie-bindung vorgaben d63e769). Änderungen zuerst dort.
+// Kopie: lernapps/chemie-stoffe cb910ae mit lernapps/chemie-reaktionen 0e418e6, src/components/VersuchZeichen.ts (über lernapps/chemie-bindung vorgaben 14f8988). Änderungen zuerst dort.
 // Safety signs of VersuchAnzeige as SVG paths: a component may not load image files. Taken unchanged from the
 // public-domain files of Wikimedia Commons (ISO 7010 M004, M009; GHS02, 03, 05, 07, 08), retrieved 2026-12-23.
 // Another sign: add its paths here and its name to Zeichen.

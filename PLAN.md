@@ -31,7 +31,7 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
 - `ordering` und `matching` sagen bei Fehlern nur „Lies … noch einmal“.
 - C-02 `VersuchAnzeige` (#418) kennt keinen Vermutungsschritt und zeigt kein Ergebnis verdeckt; hier über doppelte
   Schritte („Strom ist aus. Rate.“) gelöst.
-- C-02 `VersuchAnzeige` (vorgaben d63e769, neu übernommen: Zeichengröße, `ghs08`, Waage) kennt weiter kein `ghs06`
+- C-02 `VersuchAnzeige` (vorgaben 14f8988, neu übernommen: Probenname unter den Füßen) kennt weiter kein `ghs06`
   (auch nicht `ghs04`, `ghs09`). Auf `ionen-bilden` fehlen deshalb bei Chlor Totenkopf (GHS06), Gasflasche (GHS04) und
   Umwelt (GHS09). Die Seite nennt die Lebensgefahr beim Einatmen und das fehlende Totenkopf-Zeichen im Text. Sobald die
   Komponente `ghs06` kennt: ergänzen, Satz streichen.
