@@ -6,7 +6,15 @@ import { computed, ref } from "vue";
 import { an, ELEMENTE } from "./Baukasten.ts";
 import BaukastenRahmen from "./BaukastenRahmen.vue";
 import {
-  anzahlSchritte, bruecke, elektronen, enText, flach, MOLEKUELE, raumbild, striche, teilladungen,
+  anzahlSchritte,
+  bruecke,
+  elektronen,
+  enText,
+  flach,
+  MOLEKUELE,
+  raumbild,
+  striche,
+  teilladungen,
 } from "./MolekuelAnzeige.ts";
 
 const props = defineProps<{
@@ -135,10 +143,26 @@ const formel = computed(() => props.ansicht === "punkte" || props.ansicht === "s
       @pointerup="zuletzt = undefined"
     >
       <template v-for="s in szene" :key="s.id">
-        <line v-if="s.art === 'bindung'" :x1="s.a.x" :y1="s.a.y" :x2="s.b.x" :y2="s.b.y" stroke="currentColor" stroke-width="7" />
+        <line
+          v-if="s.art === 'bindung'"
+          :x1="s.a.x"
+          :y1="s.a.y"
+          :x2="s.b.x"
+          :y2="s.b.y"
+          stroke="currentColor"
+          stroke-width="7"
+        />
         <g v-else-if="s.art === 'wolke'">
           <line :x1="s.b.x" :y1="s.b.y" :x2="s.a.x" :y2="s.a.y" stroke="currentColor" stroke-dasharray="3 3" />
-          <circle :cx="s.a.x" :cy="s.a.y" r="17" fill="#60a5fa" fill-opacity="0.35" stroke="currentColor" stroke-dasharray="4 3" />
+          <circle
+            :cx="s.a.x"
+            :cy="s.a.y"
+            r="17"
+            fill="#60a5fa"
+            fill-opacity="0.35"
+            stroke="currentColor"
+            stroke-dasharray="4 3"
+          />
           <circle :cx="s.a.x - 5" :cy="s.a.y" r="3.5" fill="currentColor" />
           <circle :cx="s.a.x + 5" :cy="s.a.y" r="3.5" fill="currentColor" />
         </g>
@@ -159,7 +183,9 @@ const formel = computed(() => props.ansicht === "punkte" || props.ansicht === "s
             dominant-baseline="central"
             font-size="16"
             font-weight="700"
-          >{{ raum.atome[+s.id.slice(1)]!.symbol }}</text>
+          >
+            {{ raum.atome[+s.id.slice(1)]!.symbol }}
+          </text>
         </g>
       </template>
     </svg>
@@ -177,14 +203,32 @@ const formel = computed(() => props.ansicht === "punkte" || props.ansicht === "s
       />
       <g v-for="a in wasser.atome" :key="a.id" :style="an(a)">
         <circle :r="ELEMENTE[a.symbol].r" :fill="ELEMENTE[a.symbol].farbe" stroke="currentColor" stroke-width="1.5" />
-        <text :fill="ELEMENTE[a.symbol].schrift" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="700">{{ a.symbol }}</text>
+        <text
+          :fill="ELEMENTE[a.symbol].schrift"
+          text-anchor="middle"
+          dominant-baseline="central"
+          font-size="14"
+          font-weight="700"
+        >
+          {{ a.symbol }}
+        </text>
         <text fill="currentColor" text-anchor="middle" :y="a.y > 120 ? 32 : -23" font-size="15">{{ a.ladung }}</text>
       </g>
       <circle v-for="(p, i) in wasser.frei" :key="i" :cx="p.x" :cy="p.y" r="3.5" fill="currentColor" />
       <g v-if="schritt > 0">
-        <line :x1="wasser.von.x" :y1="wasser.von.y" :x2="wasser.bis.x" :y2="wasser.bis.y" stroke="currentColor" stroke-width="4" stroke-dasharray="4 5" />
+        <line
+          :x1="wasser.von.x"
+          :y1="wasser.von.y"
+          :x2="wasser.bis.x"
+          :y2="wasser.bis.y"
+          stroke="currentColor"
+          stroke-width="4"
+          stroke-dasharray="4 5"
+        />
         <path :d="`M${(wasser.von.x + wasser.bis.x) / 2} 112V185`" stroke="currentColor" fill="none" />
-        <text :x="(wasser.von.x + wasser.bis.x) / 2" y="205" fill="currentColor" text-anchor="middle" font-size="15">{{ brueckenName }}</text>
+        <text :x="(wasser.von.x + wasser.bis.x) / 2" y="205" fill="currentColor" text-anchor="middle" font-size="15">
+          {{ brueckenName }}
+        </text>
       </g>
     </svg>
 
@@ -204,7 +248,13 @@ const formel = computed(() => props.ansicht === "punkte" || props.ansicht === "s
         </template>
       </template>
       <g v-for="(a, i) in atome" :key="i" :style="an(a)">
-        <circle v-if="ansicht === 'ladung' && schritt > 0" :r="ELEMENTE[a.symbol].r + 11" fill="#f59e0b" :fill-opacity="hof(a.symbol)" stroke="#b45309" />
+        <circle
+          v-if="ansicht === 'ladung' && schritt > 0"
+          :r="ELEMENTE[a.symbol].r + 11"
+          fill="#f59e0b"
+          :fill-opacity="hof(a.symbol)"
+          stroke="#b45309"
+        />
         <!-- punkte: what counts to this atom (its free and shared pairs) -->
         <circle
           v-if="ansicht === 'punkte' && schritt > 0"
@@ -214,12 +264,21 @@ const formel = computed(() => props.ansicht === "punkte" || props.ansicht === "s
           stroke-dasharray="5 4"
         />
         <circle :r="ELEMENTE[a.symbol].r" :fill="ELEMENTE[a.symbol].farbe" stroke="currentColor" stroke-width="1.5" />
-        <text :fill="ELEMENTE[a.symbol].schrift" text-anchor="middle" dominant-baseline="central" font-size="15" font-weight="700">{{ a.symbol }}</text>
+        <text
+          :fill="ELEMENTE[a.symbol].schrift"
+          text-anchor="middle"
+          dominant-baseline="central"
+          font-size="15"
+          font-weight="700"
+        >
+          {{ a.symbol }}
+        </text>
       </g>
       <template v-if="ansicht === 'ladung'">
         <g v-for="(a, i) in atome" :key="`t${i}`" :style="an(beschriftung(i))">
           <text v-if="schritt > 0" fill="currentColor" text-anchor="middle" dominant-baseline="central" font-size="16">
-            {{ enText(a.symbol, dezimal ?? ".") }}<tspan v-if="schritt > 1 && ladungen[i]" x="0" dy="1.2em" font-weight="700">{{ ladungen[i] }}</tspan>
+            {{ enText(a.symbol, dezimal ?? ".") }}
+            <tspan v-if="schritt > 1 && ladungen[i]" x="0" dy="1.2em" font-weight="700">{{ ladungen[i] }}</tspan>
           </text>
         </g>
       </template>
@@ -229,7 +288,16 @@ const formel = computed(() => props.ansicht === "punkte" || props.ansicht === "s
         </g>
       </template>
       <template v-else>
-        <line v-for="s in linien" :key="s.id" :x1="s.a.x" :y1="s.a.y" :x2="s.b.x" :y2="s.b.y" stroke="currentColor" stroke-width="3" />
+        <line
+          v-for="s in linien"
+          :key="s.id"
+          :x1="s.a.x"
+          :y1="s.a.y"
+          :x2="s.b.x"
+          :y2="s.b.y"
+          stroke="currentColor"
+          stroke-width="3"
+        />
       </template>
     </svg>
 

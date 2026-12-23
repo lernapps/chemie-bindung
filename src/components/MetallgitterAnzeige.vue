@@ -46,7 +46,16 @@ const geladen = computed(() => props.ansicht === "schlag" || schritt.value > 0);
       </g>
       <g v-for="a in atome" :key="a.id" :style="an(a)">
         <circle r="17" fill="#d08850" stroke="currentColor" stroke-width="1.5" />
-        <text v-if="geladen" fill="#111111" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700">+</text>
+        <text
+          v-if="geladen"
+          fill="#111111"
+          text-anchor="middle"
+          dominant-baseline="central"
+          font-size="20"
+          font-weight="700"
+        >
+          +
+        </text>
       </g>
       <g v-for="e in elektronen" :key="e.id" :style="an(e)">
         <circle r="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5" />

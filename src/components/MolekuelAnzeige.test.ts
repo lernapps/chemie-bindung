@@ -1,7 +1,15 @@
 import { expect, test } from "vite-plus/test";
 import { ELEMENTE } from "./Baukasten.ts";
 import {
-  anzahlSchritte, bruecke, elektronen, enText, MOLEKUELE, raumbild, striche, teilladungen, type Name,
+  anzahlSchritte,
+  bruecke,
+  elektronen,
+  enText,
+  MOLEKUELE,
+  raumbild,
+  striche,
+  teilladungen,
+  type Name,
 } from "./MolekuelAnzeige.ts";
 
 const namen = Object.keys(MOLEKUELE) as Name[];
@@ -30,7 +38,11 @@ const winkel = (name: Name, dreh: number, kipp: number) => {
 };
 
 test("bond angles stay right however the molecule is turned", () => {
-  for (const [dreh, kipp] of [[0, 0], [30, -60], [150, 90]] as const) {
+  for (const [dreh, kipp] of [
+    [0, 0],
+    [30, -60],
+    [150, 90],
+  ] as const) {
     expect(Math.abs(winkel("h2o", dreh, kipp) - 104.5) < 1).toBe(true);
     expect(Math.abs(winkel("nh3", dreh, kipp) - 107) < 1).toBe(true);
     expect(Math.abs(winkel("ch4", dreh, kipp) - 109.5) < 1).toBe(true);

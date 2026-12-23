@@ -2,9 +2,9 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: chemie-bindung, first version
@@ -34,11 +34,27 @@ begründen aus diesem Bau Eigenschaften von Stoffen (Leitidee aus Issue #422).
 - Musterseite `gitter/ionengitter` (PLAN.md): einzige Seite, die Beobachtung, Komponente und Deutung am stärksten fordert.
 - Räumlicher Bau mit Elektronenpaar-Abstoßung, Moleküle bis 4 Bindungspartner (guess).
 - Zwischenmolekulare Kräfte: Van-der-Waals, Dipol-Dipol, Wasserstoffbrücken (guess).
-- Keine Geschichte mit Figuren; jedes Kapitel trägt ein Versuch und eine Frage zur Stoffebene (guess).
+- Jedes Kapitel beginnt mit Versuch oder Beobachtung (regeln.md §3) und endet mit einer Frage zur Stoffebene.
+- Der Bindungsbaukasten bekommt beim ersten Einsatz eine kleine Geschichte, dann „Das siehst du, das bedienst du“
+  (regeln.md §4); sonst keine durchgehende Figurengeschichte (guess).
+- Genehmiger ist der Orchestrator im Auftrag des Menschen (regeln.md Nachtrag 1), nicht ein „Creator“.
+- Ende ist der PR `work` → `main`. Veröffentlichen, Listing und jeder Push auf `main` sind gestrichen (regeln.md §6);
+  Merge und Katalogeintrag machen Mensch und Orchestrator. Die betreffenden Commit-Aufgaben werden übersprungen.
 
 ## Notes
 
 Stand 2026-12-23. Grundlagen: Issue #422 und `epic/regeln.md` mit Nachtrag 1 (Branch `origin/vorgaben`).
+
+**Auflagen des Orchestrators zur Genehmigung (2026-12-23)**
+1. Commit-Phase: Veröffentlichen, Listing, Push auf `main` gestrichen; Ende ist der PR.
+2. Zwei Schlussprüfungen vor dem PR, je ein neuer Agent ohne Vorwissen: (a) als Kind der Zielstufe, Deutsch und
+   Englisch; (b) fachlich: Chemie, Sicherheit, Bildrechte.
+3. Baukasten: beim ersten Einsatz kleine Geschichte, dann „Das siehst du, das bedienst du“.
+4. Kapitel 2 und 4 beginnen mit Versuch oder Beobachtung.
+5. Kapitel 4: Löslichkeit ergänzen; die Vorhersage zum unbekannten Stoff im Labor prüfen lassen (Komponente C-02 einer
+   anderen Session, folgt in `vorgaben`; nicht nachbauen).
+6. Vor dem PR belegen oder im PR als ungeprüft nennen: Zweitquellen der zwei Kapitel-4-Bausteine, GESTIS, Stoffwerte,
+   Bindungswinkel, Wasserstrahl. Lizenz „Kovalente Bindung“: CC BY-SA.
 
 **Karte** <https://lernapps.net/apps/map/chemie.json> (gelesen; `status: draft`, `explainerFocus: strand`). Alle 11
 Bausteine liegen im Strang `stoffe-und-teilchen`; laut `practisedBy` übt noch keine App einen davon.
@@ -79,7 +95,7 @@ Stoffebene (Salz spröde, Metall verformbar, Wasser flüssig).
 | Partialladungen | EN vergleichen, dann Form prüfen | polare Bindung heißt immer Dipol; δ ist eine Ionenladung |
 | Wechselwirkungen | Kräfte zwischen Molekülen vergleichen, Siedetemperatur begründen | beim Sieden brechen die Bindungen im Molekül |
 | Bindungstypen | aus Metall/Nichtmetall die Art, dann Belege | jeder Feststoff mit hoher Schmelztemperatur ist ein Salz |
-| Struktur und Eigenschaften | unbekannten Stoff aus Hinweisen einordnen | Teilchen haben die Eigenschaft des Stoffs |
+| Struktur und Eigenschaften | unbekannten Stoff aus Hinweisen (auch Löslichkeit) einordnen, Vorhersage im Labor prüfen | Teilchen haben die Eigenschaft des Stoffs |
 
 **Umfang.** Drin: Na⁺, Mg²⁺, Al³⁺, F⁻, Cl⁻, O²⁻ und ihre Salze; Moleküle H₂, Cl₂, O₂, N₂, HCl, H₂O, NH₃, CH₄, CO₂;
 Hauptgruppen; Deutsch und Englisch. Nicht drin: Atombau selbst (#420), organische Stoffklassen (#423), Lösevorgang
@@ -96,7 +112,7 @@ werden gelesen, gezählt und ausgewählt; das Zeichnen geschieht auf Papier.
 | ionenbindung, ionen-bilden | serlo „Ionenbindung“ <https://de.serlo.org/chemie/157270/ionenbindung> | CC BY-SA 4.0 |
 | ionengitter | serlo „Salze“ <https://de.serlo.org/chemie/77125/salze>; Wikipedia „Ionengitter“ | CC BY-SA 4.0 |
 | metallbindung | serlo „Metalle“ (Kurs) <https://de.serlo.org/chemie/151914/metallbindung> | CC BY-SA 4.0 |
-| elektronenpaarbindung | Wikipedia „Kovalente Bindung“ <https://de.wikipedia.org/wiki/Kovalente_Bindung> | CC BY-SA 4.0 (nicht auf der Seite nachgesehen) |
+| elektronenpaarbindung | Wikipedia „Kovalente Bindung“ <https://de.wikipedia.org/wiki/Kovalente_Bindung> | CC BY-SA 4.0 |
 | lewis-formeln | Studyflix „Lewis Formel“ <https://studyflix.de/chemie/lewis-formel-1875> | keine freie Lizenz: nur Fakten |
 | räumliche Struktur | Wikipedia „VSEPR-Modell“ <https://de.wikipedia.org/wiki/VSEPR-Modell> | wie oben |
 | Partialladungen und Dipole | serlo „Intermolekulare Kräfte“ <https://de.serlo.org/chemie/128636/intermolekulare-kraefte> | CC BY-SA 4.0 |
@@ -108,7 +124,8 @@ Lehrpläne KMK, Hessen, Bayern, NRW; diese habe ich nicht selbst geöffnet).
 **Ungeprüft / offen**
 - Für `bindungstypen-vergleichen` und `struktur-und-eigenschaften-verbinden` noch keine eigene Zweitquelle (Wikipedia
   antwortete mit HTTP 429; nicht erneut versucht). Vor Kapitel 4 nachholen.
-- Ablenkung des Wasserstrahls, Versuchsbeschreibungen, Gefahren (GESTIS) und Stoffwerte aus `daten/stoffe.yaml`: ungeprüft.
+- Ablenkung des Wasserstrahls, Bindungswinkel, Versuchsbeschreibungen, Gefahren (GESTIS) und Stoffwerte aus
+  `daten/stoffe.yaml`: ungeprüft. Vor dem PR belegen oder dort als ungeprüft nennen (Auflage 6).
 - Kein Video ausgewählt.
 - `naiv(task)` und 67 Seeds (regeln.md §4) für `generated`-Blöcke in YAML: Weg noch ungeklärt; sonst Test in `src/components/`.
 
@@ -146,9 +163,10 @@ Lehrpläne KMK, Hessen, Bayern, NRW; diese habe ich nicht selbst geöffnet).
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Genehmigt vom Orchestrator im Auftrag des Menschen (epic/regeln.md Nachtrag 1), mit sechs Auflagen, siehe Notes.
 
 ### Answers
 
@@ -185,20 +203,21 @@ Kein Interview: Antworten stehen wörtlich aus Issue #422 und regeln.md, sonst a
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Plan und Inhaltsmethode genehmigt vom Orchestrator im Auftrag des Menschen (epic/regeln.md Nachtrag 1), mit sechs Auflagen, siehe Notes.
 
 ### Content method
 
@@ -231,8 +250,19 @@ drei Viertel Auswahlfragen; Übungsfolge je Seite verschieden. Jedes Bild mit Ma
 | räumliche Struktur | Bild deuten, Zuordnen, Ursachenkette, Elektronenbilanz | Ist Wasser gerade? | drehen; Form vorhersagen |
 | Partialladungen | Zuordnen, Bild deuten, Aussagen, Ursachenkette | Stab lenkt Wasserstrahl ab: warum? | EN-Farben; Dipol erkennen |
 | Wechselwirkungen | Ursachenkette, Zuordnen, Aussagen, Bild deuten | Warum ist Wasser flüssig, Methan Gas? | Brücke ansehen; Siedetemperatur begründen |
-| Bindungstypen | Zuordnen, Unbekannter Stoff, Aussagen, Elektronenbilanz | Drei Stoffe sortieren | Tabelle; Stoffe nach Bindung ordnen |
-| Struktur und Eigenschaften | Unbekannter Stoff, Ursachenkette, Zuordnen, Aussagen | Steckbrief ohne Namen | vorhersagen, prüfen; Rückblick über alle Kapitel |
+| Bindungstypen | Zuordnen, Unbekannter Stoff, Aussagen, Elektronenbilanz | Beobachtung: drei Stoffe schlagen, erhitzen, in Wasser geben | Tabelle mit Löslichkeit; Stoffe nach Bindung ordnen |
+| Struktur und Eigenschaften | Unbekannter Stoff, Ursachenkette, Zuordnen, Aussagen | Steckbrief ohne Namen | vorhersagen (auch Löslichkeit), im Labor (C-02) prüfen; Rückblick über alle Kapitel |
+
+**Kapitelanfang** (Auflage 4, regeln.md §3; die erste Seite nach der Wiederholung öffnet damit): K1 Salzkristall
+unter dem Hammer und Kupferdraht; K2 Natrium reagiert mit Chlor zu Kochsalz (nur gezeigt, ohne Mengen und Anleitung;
+vor `ionen-bilden`); K3 abgelenkter Wasserstrahl oder Siedevergleich; K4 Beobachtung an drei Stoffen (schlagen,
+erhitzen, in Wasser geben).
+
+**Baukasten, erster Einsatz** (`ionenbindung`; die Musterseite `ionengitter` trägt Geschichte und Anleitung, bis
+`ionenbindung` steht): kleine Geschichte, dann „Das siehst du, das bedienst du“.
+
+**Schlussprüfungen** (Auflage 2): je ein neuer Agent ohne Vorwissen, (a) Kind der Zielstufe in Deutsch und Englisch,
+(b) Chemie, Sicherheit, Bildrechte. Funde, Änderungen und Ungeprüftes stehen im PR.
 
 **Komponenten** (nur Anzeige; prüfen nichts, erkennen keine Zeichnung). Schnittstelle: PLAN.md „Bindungsbaukasten“.
 - `IonengitterAnzeige`: Die Lernenden schalten von Anziehung zum Gitter und lösen den Schlag aus. Sie sehen, dass dann
@@ -265,7 +295,7 @@ ergänzen, `npx vp build`, `lernapps check`, Inhaltsleitfaden nachziehen.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
@@ -285,7 +315,8 @@ ergänzen, `npx vp build`, `lernapps check`, Inhaltsleitfaden nachziehen.
 - [ ] Kapitel 3: Wiederholung, Ansichten raum, ladung, bruecke, figure Wasserstrahl, Seiten räumlicher Bau, Partialladungen und Dipole, Wechselwirkungen.
 - [ ] Kapitel 4: fehlende Zweitquellen nachholen, Wiederholung, Seiten bindungstypen-vergleichen und struktur-und-eigenschaften-verbinden mit Vergleichstabelle und Steckbrief.
 - [ ] Offene Stellen für C-01 bis C-03 prüfen, vorhandene Komponenten mit Herkunft kopieren, übrige Lücken in PLAN.md und im PR nennen.
-<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
+- [ ] Zwei Schlussprüfungen vor dem PR, je ein neuer Agent ohne Vorwissen: als Kind der Zielstufe (Deutsch und Englisch) und für Chemie, Sicherheit, Bildrechte; Funde beheben oder im PR nennen, Unbelegtes als ungeprüft.
+<!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

@@ -18,7 +18,10 @@ const T = 1 / Math.sqrt(3);
 const zwei = (a: Kuerzel, b: Kuerzel, ordnung: number, fa: number[], fb: number[]): Molekuel => ({
   atome: [atom(a, -35, 0, fa), atom(b, 35, 0, fb)],
   bindungen: [[0, 1, ordnung]],
-  raum: [[-0.6, 0, 0], [0.6, 0, 0]],
+  raum: [
+    [-0.6, 0, 0],
+    [0.6, 0, 0],
+  ],
   wolken: [],
 });
 
@@ -30,26 +33,58 @@ export const MOLEKUELE: Record<Name, Molekuel> = {
   n2: zwei("N", "N", 3, [180], [0]),
   h2o: {
     atome: [atom("O", 0, 0, [225, 315]), atom("H", ...xy(38)), atom("H", ...xy(142))],
-    bindungen: [[0, 1, 1], [0, 2, 1]],
-    raum: [[0, 0, 0], [sinus(52.25), kosinus(52.25), 0], [-sinus(52.25), kosinus(52.25), 0]],
-    wolken: [[0, -kosinus(54.7), sinus(54.7)], [0, -kosinus(54.7), -sinus(54.7)]],
+    bindungen: [
+      [0, 1, 1],
+      [0, 2, 1],
+    ],
+    raum: [
+      [0, 0, 0],
+      [sinus(52.25), kosinus(52.25), 0],
+      [-sinus(52.25), kosinus(52.25), 0],
+    ],
+    wolken: [
+      [0, -kosinus(54.7), sinus(54.7)],
+      [0, -kosinus(54.7), -sinus(54.7)],
+    ],
   },
   nh3: {
     atome: [atom("N", 0, 0, [270]), atom("H", ...xy(0)), atom("H", ...xy(90)), atom("H", ...xy(180))],
-    bindungen: [[0, 1, 1], [0, 2, 1], [0, 3, 1]],
+    bindungen: [
+      [0, 1, 1],
+      [0, 2, 1],
+      [0, 3, 1],
+    ],
     raum: [[0, 0, 0], nh(90), nh(210), nh(330)],
     wolken: [[0, -1, 0]],
   },
   ch4: {
     atome: [atom("C", 0, 0), atom("H", ...xy(0)), atom("H", ...xy(90)), atom("H", ...xy(180)), atom("H", ...xy(270))],
-    bindungen: [[0, 1, 1], [0, 2, 1], [0, 3, 1], [0, 4, 1]],
-    raum: [[0, 0, 0], [T, T, T], [-T, -T, T], [-T, T, -T], [T, -T, -T]],
+    bindungen: [
+      [0, 1, 1],
+      [0, 2, 1],
+      [0, 3, 1],
+      [0, 4, 1],
+    ],
+    raum: [
+      [0, 0, 0],
+      [T, T, T],
+      [-T, -T, T],
+      [-T, T, -T],
+      [T, -T, -T],
+    ],
     wolken: [],
   },
   co2: {
     atome: [atom("C", 0, 0), atom("O", -70, 0, [135, 225]), atom("O", 70, 0, [45, 315])],
-    bindungen: [[0, 1, 2], [0, 2, 2]],
-    raum: [[0, 0, 0], [-1, 0, 0], [1, 0, 0]],
+    bindungen: [
+      [0, 1, 2],
+      [0, 2, 2],
+    ],
+    raum: [
+      [0, 0, 0],
+      [-1, 0, 0],
+      [1, 0, 0],
+    ],
     wolken: [],
   },
 };
@@ -186,7 +221,8 @@ export function teilladungen(name: Name): ("δ+" | "δ−" | "")[] {
 }
 
 /** An electronegativity with one decimal and the sign of the language. */
-export const enText = (symbol: Kuerzel, dezimal: string): string => ELEMENTE[symbol].en.toFixed(1).replace(".", dezimal);
+export const enText = (symbol: Kuerzel, dezimal: string): string =>
+  ELEMENTE[symbol].en.toFixed(1).replace(".", dezimal);
 
 /** Two water molecules; together: a hydrogen of the left one points to a free pair of the oxygen of the right one. */
 export function bruecke(nah: boolean) {
@@ -202,7 +238,12 @@ export function bruecke(nah: boolean) {
       { id: "h3", symbol: "H" as const, ladung: "δ+", ...h(o2, -52.25) },
       { id: "h4", symbol: "H" as const, ladung: "δ+", ...h(o2, 52.25) },
     ],
-    bindungen: [[0, 1], [0, 2], [3, 4], [3, 5]] as [number, number][],
+    bindungen: [
+      [0, 1],
+      [0, 2],
+      [3, 4],
+      [3, 5],
+    ] as [number, number][],
     frei: paar(polar(o2, 180, 25), 180, 10),
     von: { x: h(o1, 0).x + 15, y: 105 },
     bis: { x: o2.x - 30, y: 105 },

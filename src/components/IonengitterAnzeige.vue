@@ -39,7 +39,10 @@ const zeichen = (ladung: number): string => (ladung > 0 ? "+" : ladung < 0 ? "âˆ
   >
     <svg :viewBox="`0 0 340 ${HOEHE[ansicht]}`" role="img" :aria-label="bild">
       <!-- the hammer: above the upper layers, at the step of the blow beside them -->
-      <g v-if="ansicht === 'schlag'" :style="an(schritt === 0 ? { x: 30, y: 20 } : { x: 63, y: schritt === 1 ? 107 : 82 })">
+      <g
+        v-if="ansicht === 'schlag'"
+        :style="an(schritt === 0 ? { x: 30, y: 20 } : { x: 63, y: schritt === 1 ? 107 : 82 })"
+      >
         <g :transform="schritt === 0 ? 'rotate(-35)' : 'rotate(90)'">
           <rect x="-24" y="-16" width="30" height="32" rx="4" fill="#8a8f98" stroke="currentColor" />
           <rect x="-13" y="16" width="8" height="42" fill="#a9713f" stroke="currentColor" />
@@ -47,8 +50,15 @@ const zeichen = (ladung: number): string => (ladung > 0 ? "+" : ladung < 0 ? "âˆ
       </g>
       <g v-for="t in ionen" :key="t.id" :style="an(t)">
         <circle :r="ELEMENTE[t.symbol].r" :fill="ELEMENTE[t.symbol].farbe" stroke="currentColor" stroke-width="1.5" />
-        <text :fill="ELEMENTE[t.symbol].schrift" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="700">
-          {{ t.symbol }}<tspan v-if="t.ladung" dy="-5" font-size="16">{{ zeichen(t.ladung) }}</tspan>
+        <text
+          :fill="ELEMENTE[t.symbol].schrift"
+          text-anchor="middle"
+          dominant-baseline="central"
+          font-size="14"
+          font-weight="700"
+        >
+          {{ t.symbol }}
+          <tspan v-if="t.ladung" dy="-5" font-size="16">{{ zeichen(t.ladung) }}</tspan>
         </text>
       </g>
       <g v-for="e in punkte" :key="e.id" :style="an(e)">
