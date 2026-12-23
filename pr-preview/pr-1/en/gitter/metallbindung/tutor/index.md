@@ -120,7 +120,7 @@ Back to the substance: salt is brittle and metal can be shaped because their par
 
 ### Exercise blech-kette
 
-- Task: Thought experiment: in the model Alex takes all free electrons out of a piece of copper. What do you expect?
+- Task: Thought experiment: in the model, take all free electrons out of a piece of copper. What do you expect?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The piece stays solid because the atomic cores still attract each other. – What charge do all the cores have? What do equal charges do?

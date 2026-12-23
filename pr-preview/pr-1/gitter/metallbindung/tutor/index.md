@@ -120,7 +120,7 @@ Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen 
 
 ### Aufgabe blech-kette
 
-- Aufgabe: Gedankenversuch: Alex nimmt im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?
+- Aufgabe: Gedankenversuch: Nimm im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Stück bleibt fest, weil sich die Atomrümpfe weiter anziehen. – Welche Ladung haben alle Rümpfe? Was tun gleiche Ladungen?

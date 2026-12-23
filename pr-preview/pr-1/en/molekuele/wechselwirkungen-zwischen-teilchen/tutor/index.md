@@ -48,7 +48,7 @@ By the end you can explain why water is a liquid at room temperature.
 
 ### What you observe
 
-**Substance:** Alex drips water onto a coin. The drops form a high dome before anything runs off. Water holds
+**Substance:** Alex is part of your lab team. Alex drips water onto a coin. The drops form a high dome before anything runs off. Water holds
 together.
 
 And when does it boil? These three substances have molecules of almost the same mass:

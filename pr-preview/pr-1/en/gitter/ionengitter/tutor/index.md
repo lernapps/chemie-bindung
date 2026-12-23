@@ -54,7 +54,7 @@ each filling, guess first, then press **Next step**.
 
 Interactive: Experiment: in dry salt and in pure water the lamp stays off. In salt water it lights up.
 
-**Substance:** Then Alex, wearing safety goggles, hits a large salt crystal with a hammer. It does not bend. It shatters into pieces
+**Substance:** Then a hammer hits a large salt crystal. Safety goggles protect the eyes. It does not bend. It shatters into pieces
 with flat faces. A substance like this is called **brittle**.
 
 ### How to explain it
@@ -62,7 +62,7 @@ with flat faces. A substance like this is called **brittle**.
 - **Ionic lattice**: A regular arrangement of very many positive and negative ions that attract each other.
 
 Table salt (sodium chloride) is made of sodium ions Na⁺ and chloride ions Cl⁻.
-Alex imagines being so small that each ion lies there like a marble. The bonding kit helps with
+Imagine being so small that each ion lies there like a marble. The bonding kit helps with
 that.
 
 **What you see:** balls marked Na⁺ and Cl⁻. **What you use:** *Order them* puts the ions in their places,

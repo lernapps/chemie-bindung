@@ -47,7 +47,7 @@ Eine **Bindung** hält Teilchen zusammen. Am Ende kannst du Stoffe nach ihrer Bi
 
 ### Das beobachtest du
 
-**Stoff:** Alex nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt, mit Schutzbrille, darauf. Salz und Zucker
+**Stoff:** Im Chemielabor arbeitest du mit Alex. Alex nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt, mit Schutzbrille, darauf. Salz und Zucker
 zerspringen, das Kupfer wird nur flacher. Zwei Stäbe an einer 6-V-Stromquelle zeigen: Durch das trockene
 Kupfer leuchtet die Lampe, durch trockenes Salz oder Zucker nicht. Jetzt wird erhitzt. Rate vor jedem
 Ergebnis, dann tippe auf **Nächster Schritt**.

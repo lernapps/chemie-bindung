@@ -51,7 +51,7 @@ bis du ihn nicht mehr siehst.
 
 ### Aufgabe stoff-oder-teilchen
 
-- Aufgabe: Alex beschreibt Kupfer. Welcher Satz nennt eine Eigenschaft des Stoffs, die man messen oder sehen kann?
+- Aufgabe: Jemand beschreibt Kupfer. Welcher Satz nennt eine Eigenschaft des Stoffs, die man messen oder sehen kann?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Jedes Kupfer-Atom ist rötlich. – Ein einzelnes Atom hat keine Farbe wie ein Stück Metall. Beschreibe, was in der Hand liegt.

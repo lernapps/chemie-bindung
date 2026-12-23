@@ -51,7 +51,7 @@ you cannot see it any more.
 
 ### Exercise stoff-oder-teilchen
 
-- Task: Alex describes copper. Which sentence names a property of the substance that you can see or measure?
+- Task: Someone describes copper. Which sentence names a property of the substance that you can see or measure?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Every copper atom is reddish. – A single atom has no colour like a piece of metal. Describe what you hold in your hand.

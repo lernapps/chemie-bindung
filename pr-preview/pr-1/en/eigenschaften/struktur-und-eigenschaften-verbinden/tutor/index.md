@@ -48,7 +48,7 @@ You also test your prediction.
 
 ### What you observe
 
-**Substance:** Alex puts fact files side by side. Two white substances look almost the same: table salt and
+**Substance:** Alex sits across the lab bench from you. Alex puts fact files side by side. Two white substances look almost the same: table salt and
 **stearic acid**, which can be found in candles. When warmed or put into water, they behave quite
 differently.
 

@@ -48,7 +48,7 @@ By the end you can tell whether a molecule has a plus side and a minus side.
 
 ### What you observe
 
-Alex rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
+Today you are experimenting with Alex. Alex rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
 happen? Try it yourself at the tap. The result is
 shown with the explanation.
 

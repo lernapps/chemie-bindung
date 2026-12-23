@@ -49,7 +49,7 @@ voraus. Du prüfst deine Vorhersage auch.
 
 ### Das beobachtest du
 
-**Stoff:** Alex legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
+**Stoff:** Am Labortisch gegenüber sitzt Alex. Alex legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
 **Stearinsäure**, die in Kerzen stecken kann. Beim Erwärmen und im Wasser verhalten sie sich ganz
 verschieden.
 

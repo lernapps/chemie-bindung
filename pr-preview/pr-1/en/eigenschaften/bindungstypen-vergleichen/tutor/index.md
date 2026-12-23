@@ -47,7 +47,7 @@ A **bond** holds particles together. By the end you can sort substances by their
 
 ### What you observe
 
-**Substance:** Alex takes table salt, a piece of copper and rock sugar and, wearing safety goggles, hits them. Salt and sugar
+**Substance:** In the chemistry lab you work with Alex. Alex takes table salt, a piece of copper and rock sugar and, wearing safety goggles, hits them. Salt and sugar
 shatter, the copper only gets flatter. Two rods on a 6 V power supply show: through dry copper the lamp
 lights up, through dry salt or sugar it does not. Now they are heated. Guess before each result, then press
 **Next step**.

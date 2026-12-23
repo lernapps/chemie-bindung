@@ -55,15 +55,15 @@ zuerst, dann tippe auf **Nächster Schritt**.
 
 Interaktiv: Versuch: In trockenem Salz und in reinem Wasser bleibt die Lampe aus. In Salzwasser leuchtet sie.
 
-**Stoff:** Dann schlägt Alex, mit Schutzbrille, mit einem Hammer auf einen großen Salzkristall. Er verbiegt sich nicht. Er
+**Stoff:** Dann schlägt ein Hammer auf einen großen Salzkristall. Eine Schutzbrille schützt dabei die Augen. Er verbiegt sich nicht. Er
 zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spröde**.
 
 ### So erklärst du es
 
 - **Ionengitter**: Eine regelmäßige Anordnung sehr vieler positiver und negativer Ionen, die sich gegenseitig anziehen.
 
-Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Alex
-stellt sich vor, so klein zu werden, dass jedes Ion wie eine Murmel vor der Nase liegt. Dabei
+Kochsalz (Natriumchlorid) besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Stell
+dir vor, du wirst so klein, dass jedes Ion wie eine Murmel vor dir liegt. Dabei
 hilft der Bindungsbaukasten.
 
 **Das siehst du:** Kugeln mit Na⁺ und Cl⁻. **Das bedienst du:** *Ordnen* bringt die Ionen an ihre Plätze,
