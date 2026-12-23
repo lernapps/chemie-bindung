@@ -4,7 +4,7 @@
 archetype: explainer
 phase: explore
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: chemie-bindung, first version
