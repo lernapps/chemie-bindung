@@ -12,11 +12,15 @@ blocks:
   - type: text
     text:
       de: |
-        Am Ende kannst du erklären, wie aus Atomen **Ionen** (geladene Teilchen) entstehen. Dafür brauchst du
-        **Außenelektronen**: die Elektronen in der äußersten Schale eines Atoms.
+        Im Chemielabor untersuchst du mit Alex Stoffe. Heute geht es um Kochsalz. Es besteht aus geladenen
+        Teilchen. Woher haben sie ihre Ladung?
+
+        Am Ende kannst du erklären, wie aus Atomen **Ionen** entstehen. Ionen sind geladene Teilchen.
       en: |
-        By the end you can explain how atoms become **ions** (charged particles). You need **outer electrons**: the
-        electrons in the outermost shell of an atom.
+        In the chemistry lab you study substances with Alex. Today the topic is table salt. It is made of
+        charged particles. Where does their charge come from?
+
+        By the end you can explain how atoms become **ions**. Ions are charged particles.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -96,11 +100,12 @@ blocks:
       - type: text
         text:
           de: |
-            Salz besteht aus Ionen, die Ausgangsstoffe aber aus ungeladenen Teilchen. Woher kommt die Ladung? Schau auf
-            die Außenelektronen.
+            Salz besteht aus Ionen, die Ausgangsstoffe aber aus ungeladenen Teilchen. Woher kommt die Ladung?
+            Schau auf die Außenelektronen. Das sind die Elektronen in der äußersten Schale eines Atoms.
           en: |
-            Salt is made of ions, but the starting substances are made of particles without charge. Where does the
-            charge come from? Look at the outer electrons.
+            Salt is made of ions, but the starting substances are made of particles without charge. Where does
+            the charge come from? Look at the outer electrons. These are the electrons in the outermost shell
+            of an atom.
       - type: definition
         term: { de: Edelgasregel, en: Noble gas rule }
         explanation:

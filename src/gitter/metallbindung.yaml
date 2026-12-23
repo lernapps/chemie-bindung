@@ -6,10 +6,20 @@ description:
   en: "What holds metals together and how they differ from salt."
 competencies: ["metallbindung"]
 blocks:
-  - type: "text"
+  - type: text
     text:
-      de: "Am Ende kannst du erklären, wie sich Metalle bei Strom und Hammerschlag verhalten und warum. Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen in der äußersten Schale eines Atoms."
-      en: "By the end you can explain how metals behave with electricity and under a hammer, and why. A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the outermost shell of an atom."
+      de: |
+        Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegen Metalle wie Kupfer vor euch. Was hält ein
+        Metall zusammen?
+
+        Am Ende kannst du erklären, wie Metalle sich bei Strom und Hammerschlag verhalten. Du erklärst auch,
+        warum.
+      en: |
+        In the chemistry lab you study substances with Alex. Today there are metals such as copper in front of
+        you. What holds a metal together?
+
+        By the end you can explain how metals behave with electricity and under a hammer. You can also explain
+        why.
   - type: "section"
     id: "beobachten"
     title:
@@ -104,13 +114,19 @@ blocks:
       - type: "text"
         text:
           de: |
-            Im Metall geben die Atome ihre Außenelektronen ab. Zurück bleiben positive **Atomrümpfe** (Atome ohne Außenelektronen). Die Elektronen gehören dann zu keinem Atom mehr. Sie bewegen sich zwischen allen Rümpfen: das **Elektronengas**.
+            Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen
+            in der äußersten Schale. Im Metall geben die Atome ihre Außenelektronen ab. Zurück bleiben
+            positive **Atomrümpfe** (Atome ohne Außenelektronen). Die Elektronen gehören dann zu keinem Atom
+            mehr. Sie bewegen sich zwischen allen Rümpfen: das **Elektronengas**.
 
             Magnesium gibt je Atom zwei Elektronen ab, Aluminium drei. Das Bild zeigt ein Metall mit einem Außenelektron je Atom.
 
             **Das siehst du:** große Kugeln und kleine Elektronen (−). **Das bedienst du:** *Elektronen lösen*, dann *Zurücksetzen*.
           en: |
-            In a metal the atoms give up their outer electrons. What remains are positive **atomic cores** (atoms without outer electrons). The electrons then belong to no single atom. They move between all the cores: the **sea of electrons**.
+            A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the
+            outermost shell. In a metal the atoms give up their outer electrons. What remains are positive
+            **atomic cores** (atoms without outer electrons). The electrons then belong to no single atom.
+            They move between all the cores: the **sea of electrons**.
 
             Magnesium gives two electrons per atom, aluminium three. The picture shows a metal with one outer electron per atom.
 

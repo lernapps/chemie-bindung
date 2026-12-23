@@ -7,13 +7,15 @@ blocks:
   - type: text
     text:
       de: |
-        Am Ende kannst du erklären, warum **Nichtmetall-Atome** Elektronenpaare teilen. Du weißt schon: Atome wollen
-        eine Schale wie ein **Edelgas** (acht Außenelektronen, bei Wasserstoff zwei). Beim Salz wandern dafür
-        Elektronen.
+        Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht Zucker auf dem Tisch. Er sieht aus wie
+        Salz. Hält er auch so zusammen?
+
+        Am Ende kannst du erklären, warum **Nichtmetall-Atome** Elektronenpaare teilen.
       en: |
-        By the end you can explain why **non-metal atoms** share pairs of electrons. You know already: atoms tend
-        towards a shell like a **noble gas** (eight outer electrons, two for hydrogen). In salt, electrons move across
-        for that.
+        In the chemistry lab you study substances with Alex. Today there is sugar on the bench. It looks like
+        salt. Does it hold together in the same way?
+
+        By the end you can explain why **non-metal atoms** share pairs of electrons.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -67,11 +69,15 @@ blocks:
       - type: text
         text:
           de: |
-            Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen Teilchen
-            aus mehreren Atomen. Was hält die Atome darin zusammen?
+            Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen
+            Teilchen aus mehreren Atomen. Du weißt schon: Atome wollen eine Schale wie ein **Edelgas**. Das
+            sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
+            Atome darin zusammen?
           en: |
-            Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without charge,
-            made of several atoms. What holds the atoms in them together?
+            Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without
+            charge, made of several atoms. You know already: atoms tend towards a shell like a **noble gas**.
+            That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
+            holds the atoms in them together?
       - type: definition
         term: { de: Elektronenpaarbindung, en: Covalent bond }
         explanation:

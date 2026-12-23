@@ -57,8 +57,25 @@ Misconception each page must catch (as distractor and feedback):
 
 ## Content structure
 
+Openings (regeln.md Nachtrag 4; applies to every learning page, de and en): pick the learner up before the topic,
+written for someone who opens this page by chance and knows nothing. Known → new in small steps: **world** (where are
+we), **role** (who am I, what do I do), **thing** (what the new object or word is for), **question** (what I want to
+find out). New words are introduced before they are used.
+- First learning page (`ionenbindung`): all four steps, 3–5 short sentences ("Stell dir vor …").
+- Other learning pages: 1–2 sentences that keep the same world and role and stand alone: „Im Chemielabor untersuchst du
+  mit Alex Stoffe.“, then what is new today and the question.
+- `recap` pages: no world, no role.
+- The learning goal („Am Ende kannst du …“) comes after the world. Hazard notes stay with the experiment.
+- The opening never gives away a result the learner is asked to guess.
+- Sentences: one thought each, at most about 15 words. A new word is explained in its own sentence, never as an
+  insertion (no commas or brackets around it). Introduce only what the opening needs, at most two new words.
+- „Stell dir vor“ / "Imagine" appears once, on the first learning page. Other pages just name the place.
+- An explanation cut from an opening moves to where it is needed further down.
+- Check: read only the first paragraph; ask "which one?" for every noun; delete what is not missed.
+
 Order on a page:
-1. `text`: what the learner can do at the end, plus terms needed from before (explain each, do not assume).
+1. `text`: the opening (above), then what the learner can do at the end, plus terms needed from before (explain each,
+   do not assume).
 2. Section `beobachten` („Das beobachtest du“ / "What you observe"): first an experiment (`VersuchAnzeige`, C-02) or
    an observation in words, **before any model**. The experiment's sentences say only what is seen.
 3. Section `erklaeren` („So erklärst du es“ / "How to explain it"): `definition`, then model (Bindungsbaukasten), then
@@ -69,7 +86,8 @@ Order on a page:
 
 Limits: 350 words to read, 350 in tasks and feedback per page; at most 4 text blocks in a row.
 
-Story: Alex (no pronoun, no age) is curious and tries things. One or two sentences per page. The first time a
+Story: the learner works in a chemistry lab together with Alex (no pronoun, no age), who is curious and tries things.
+One or two sentences per page (first learning page: see Openings). The first time a
 component appears, tell a small story, then **„Das siehst du:“** and **„Das bedienst du:“** naming every button and
 what to watch. The pattern page does this for the Baukasten; `ionenbindung` then needs only the buttons.
 

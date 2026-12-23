@@ -7,11 +7,17 @@ blocks:
   - type: text
     text:
       de: |
-        Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist. Du brauchst **Dipole**: Moleküle mit
-        einer Plus- und einer Minusseite.
+        Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht ein Glas Wasser vor euch. Wasser besteht
+        aus sehr vielen **Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie
+        beieinander?
+
+        Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist.
       en: |
-        By the end you can explain why water is a liquid at room temperature. You need **dipoles**: molecules with a
-        plus side and a minus side.
+        In the chemistry lab you study substances with Alex. Today there is a glass of water in front of you.
+        Water is made of very many **molecules**. These are particles of firmly joined atoms. What keeps them
+        together?
+
+        By the end you can explain why water is a liquid at room temperature.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -53,11 +59,13 @@ blocks:
       - type: text
         text:
           de: |
-            Moleküle ziehen sich gegenseitig an. **Das siehst du:** zwei Wasser-Moleküle mit Teilladungen. **Das
+            Du brauchst **Dipole**. Das sind Moleküle mit einer Plusseite und einer Minusseite. Moleküle
+            ziehen sich gegenseitig an. **Das siehst du:** zwei Wasser-Moleküle mit Teilladungen. **Das
             bedienst du:** *Annähern* rückt sie zusammen.
           en: |
-            Molecules attract each other. **What you see:** two water molecules with partial charges. **What you use:**
-            *Bring closer* moves them together.
+            You need **dipoles**. These are molecules with a plus side and a minus side. Molecules attract
+            each other. **What you see:** two water molecules with partial charges. **What you use:** *Bring
+            closer* moves them together.
       - type: vue-component
         component: MolekuelAnzeige
         props:
@@ -354,8 +362,8 @@ blocks:
       - type: multiple-choice
         id: kraefte-ohne-bruecke
         text:
-          de: "Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan (unpolar) siedet bei −42 °C, das gleich schwere Ethanal (Dipol, alle H am C) bei 20 °C. Was stimmt?"
-          en: "Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane (non-polar) boils at −42 °C, ethanal of the same mass (dipole, all H on C) at 20 °C. What is correct?"
+          de: "Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan CH₃–CH₂–CH₃ siedet bei −42 °C, das gleich schwere Ethanal CH₃–CH=O bei 20 °C. Was stimmt?"
+          en: "Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane CH₃–CH₂–CH₃ boils at −42 °C, ethanal CH₃–CH=O, of the same mass, at 20 °C. What is correct?"
         options:
           - text:
               {

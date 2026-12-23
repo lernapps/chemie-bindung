@@ -7,11 +7,15 @@ blocks:
   - type: text
     text:
       de: |
-        Am Ende kannst du erkennen, ob ein Molekül eine Plus- und eine Minusseite hat. Du brauchst den Bau der
-        Moleküle: Wasser ist gewinkelt, Kohlenstoffdioxid gerade.
+        Im Chemielabor untersuchst du mit Alex Stoffe. Viele Stoffe bestehen aus **Molekülen**. Das sind
+        Teilchen aus fest verbundenen Atomen. Wie sind die Elektronen darin verteilt?
+
+        Am Ende erkennst du, ob ein Molekül eine Plusseite und eine Minusseite hat.
       en: |
-        By the end you can tell whether a molecule has a plus side and a minus side. You need the shape of molecules:
-        water is bent, carbon dioxide is straight.
+        In the chemistry lab you study substances with Alex. Many substances are made of **molecules**. These
+        are particles of firmly joined atoms. How are the electrons spread inside them?
+
+        By the end you can tell whether a molecule has a plus side and a minus side.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -103,7 +107,7 @@ blocks:
             bei Natrium und Chlor (2,23), geht das Elektron fast ganz hinüber. Dann entstehen Ionen, wie im Kochsalz.
 
             Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
-            Kohlenstoffdioxid.
+            Kohlenstoffdioxid. Wasser ist gewinkelt, Kohlenstoffdioxid gerade.
           en: |
             If the difference is larger than about 0.4, one atom draws the electrons closer: the bond is **polar**. That
             atom carries a small **partial charge** δ− (delta minus), the other δ+. This is much less than the charge of
@@ -112,7 +116,8 @@ blocks:
             The 0.4 is only a rule of thumb, and the change to ions is gradual: if the difference is very large, as with
             sodium and chlorine (2.23), the electron moves over almost completely. Then ions form, as in table salt.
 
-            In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon dioxide.
+            In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon
+            dioxide. Water is bent, carbon dioxide is straight.
       - type: vue-component
         component: MolekuelAnzeige
         props:

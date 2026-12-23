@@ -7,13 +7,16 @@ blocks:
   - type: text
     text:
       de: |
-        Am Ende kannst du sagen, welche Form ein kleines **Molekül** hat (ein Teilchen aus Atomen, die fest
-        verbunden sind). Du brauchst die **Lewis-Formel**: Jeder Strich ist ein Elektronenpaar. Ein Paar, das nicht
-        verbindet, heißt **freies Elektronenpaar**.
+        Im Chemielabor untersuchst du mit Alex Stoffe. Ihr zeichnet ihre Teilchen auf flaches Papier. Welche
+        Form haben sie wirklich?
+
+        Ein **Molekül** besteht aus fest verbundenen Atomen. Am Ende kannst du sagen, welche Form ein kleines
+        Molekül hat.
       en: |
-        By the end you can say what shape a small **molecule** has (a particle of atoms firmly joined together). You
-        need the **Lewis structure**: each line is a pair of electrons. A pair that does not join atoms is a **lone
-        pair**.
+        In the chemistry lab you study substances with Alex. You draw their particles on flat paper. What
+        shape do they really have?
+
+        A **molecule** is made of firmly joined atoms. By the end you can say what shape a small molecule has.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -50,18 +53,21 @@ blocks:
       - type: text
         text:
           de: |
-            Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie alle
-            negativ geladen sind. Alles, was am mittleren Atom so Platz braucht, heißt hier **Bereich**: eine Bindung
-            (auch eine doppelte oder dreifache) oder ein freies Paar. Vier Bereiche zeigen in die Ecken eines
-            **Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen).
+            Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie
+            alle negativ geladen sind. Du kennst das aus der **Lewis-Formel**: Jeder Strich ist ein
+            Elektronenpaar. Ein Paar, das nicht verbindet, heißt **freies Elektronenpaar**. Alles, was am
+            mittleren Atom so Platz braucht, heißt hier **Bereich**: eine Bindung (auch eine doppelte oder
+            dreifache) oder ein freies Paar. Vier Bereiche zeigen in die Ecken eines **Tetraeders** (ein
+            Körper mit vier Ecken und vier dreieckigen Flächen).
 
             **Das siehst du:** ein Methan-Molekül CH₄. **Das bedienst du:** Die Pfeile ← → ↑ ↓ drehen es (auch mit den
             Pfeiltasten oder durch Ziehen), *Zurücksetzen* stellt den Anfang her.
           en: |
             The balloons need room, so they avoid each other. Electron pairs do the same because they are all
-            negatively charged. Everything at the middle atom that needs room like this is called a **region**: a bond
-            (double or triple bonds too) or a lone pair. Four regions point to the corners of a **tetrahedron** (a solid
-            with four corners and four triangular faces).
+            negatively charged. You know this from the **Lewis structure**: each line is a pair of electrons.
+            A pair that does not join atoms is a **lone pair**. Everything at the middle atom that needs room
+            like this is called a **region**: a bond (double or triple bonds too) or a lone pair. Four regions
+            point to the corners of a **tetrahedron** (a solid with four corners and four triangular faces).
 
             **What you see:** a methane molecule CH₄. **What you use:** the arrows ← → ↑ ↓ turn it (also arrow keys or
             dragging), *Reset* restores the start.

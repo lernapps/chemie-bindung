@@ -6,10 +6,22 @@ description:
   en: "What holds ions together and which substances are bonded like this."
 competencies: ["ionenbindung"]
 blocks:
-  - type: "text"
+  - type: text
     text:
-      de: "Am Ende kannst du sagen, was Ionen zusammenhält, welche Stoffe so gebunden sind und wie ihre Formel entsteht. Ein **Ion** ist ein geladenes Teilchen. **Metalle** und **Nichtmetalle** kennst du schon."
-      en: "By the end you can say what holds ions together, which substances are bonded like this and how their formula comes about. An **ion** is a charged particle. You already know **metals** and **non-metals**."
+      de: |
+        Chemie findet oft in einem Labor statt. Dort untersucht man Stoffe. Stell dir vor, du forschst dort
+        mit Alex. Auf eurem Tisch steht Kochsalz. Ihr wollt wissen: Was hält so ein Salzkorn zusammen?
+
+        Ein **Ion** ist ein geladenes Teilchen. Am Ende kannst du sagen, was Ionen zusammenhält. Du weißt
+        auch, welche Stoffe so gebunden sind. Und du kannst ihre Formel bilden. **Metalle** und
+        **Nichtmetalle** kennst du schon.
+      en: |
+        Chemistry often happens in a lab. There people study substances. Imagine you do research there with
+        Alex. Table salt is on your bench. You both want to know: what holds a grain of salt together?
+
+        An **ion** is a charged particle. By the end you can say what holds ions together. You also know which
+        substances are bonded like this. And you can work out their formula. You already know **metals** and
+        **non-metals**.
   - type: "section"
     id: "beobachten"
     title:

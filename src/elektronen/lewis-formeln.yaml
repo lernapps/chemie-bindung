@@ -7,11 +7,17 @@ blocks:
   - type: text
     text:
       de: |
-        Am Ende kannst du **Lewis-Formeln** einfacher Moleküle zeichnen und lesen. Du brauchst **Außenelektronen** und
-        die **Elektronenpaarbindung**: Zwei Atome teilen ein Elektronenpaar.
+        Im Chemielabor untersuchst du mit Alex Stoffe. Heute zeichnet ihr ihre kleinsten Teilchen. Wie zeigt
+        man, was die Atome verbindet?
+
+        **Moleküle** sind Teilchen aus fest verbundenen Atomen. Am Ende kannst du ihre **Lewis-Formeln**
+        zeichnen und lesen.
       en: |
-        By the end you can draw and read **Lewis structures** of simple molecules. You need **outer electrons** and the
-        **covalent bond**: two atoms share a pair of electrons.
+        In the chemistry lab you study substances with Alex. Today you draw their tiniest particles. How do
+        you show what joins the atoms?
+
+        **Molecules** are particles of firmly joined atoms. By the end you can draw and read their **Lewis
+        structures**.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -31,12 +37,16 @@ blocks:
       - type: text
         text:
           de: |
-            In einer Zeichnung eines Moleküls heißen Paare zwischen zwei Atomen **bindend**, Paare nur an einem Atom **frei**.
+            Du brauchst **Außenelektronen** und die **Elektronenpaarbindung**: Zwei Atome teilen ein
+            Elektronenpaar. In einer Zeichnung eines Moleküls heißen Paare zwischen zwei Atomen **bindend**,
+            Paare nur an einem Atom **frei**.
 
             **Das siehst du:** das Wasser-Molekül mit Punkten. **Das bedienst du:** *Wer zählt was?* kreist ein, was bei
             jedem Atom mitzählt.
           en: |
-            In a drawing of a molecule, pairs between two atoms are called **bonding pairs**, pairs at only one atom **lone pairs**.
+            You need **outer electrons** and the **covalent bond**: two atoms share a pair of electrons. In a
+            drawing of a molecule, pairs between two atoms are called **bonding pairs**, pairs at only one
+            atom **lone pairs**.
 
             **What you see:** the water molecule with dots. **What you use:** *Who counts what?* circles what counts for
             each atom.
