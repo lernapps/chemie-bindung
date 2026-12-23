@@ -7,15 +7,16 @@ blocks:
   - type: text
     text:
       de: |
-        Im Chemielabor untersuchst du mit Alex Stoffe. Heute lest ihr Steckbriefe. Das sind kurze Listen mit
-        Eigenschaften eines Stoffs. Kann man solche Eigenschaften vorhersagen?
+        Ein Steckbrief ist eine kurze Liste. Er nennt Eigenschaften eines Stoffs. Kann man solche
+        Eigenschaften vorhersagen?
 
-        Am Ende sagst du Eigenschaften aus Teilchen und Bindung voraus. Du prüfst deine Vorhersage auch.
+        Eine **Bindung** hält Teilchen zusammen. Am Ende sagst du Eigenschaften aus Teilchen und Bindung
+        voraus. Du prüfst deine Vorhersage auch.
       en: |
-        In the chemistry lab you study substances with Alex. Today you read fact files. These are short lists
-        of the properties of a substance. Can such properties be predicted?
+        A fact file is a short list. It names the properties of a substance. Can such properties be predicted?
 
-        By the end you can predict properties from particles and bonding. You also test your prediction.
+        A **bond** holds particles together. By the end you can predict properties from particles and bonding.
+        You also test your prediction.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }

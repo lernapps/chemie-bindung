@@ -12,15 +12,13 @@ blocks:
   - type: text
     text:
       de: |
-        Im Chemielabor untersuchst du mit Alex Stoffe. Heute geht es um Kochsalz. Es besteht aus geladenen
-        Teilchen. Woher haben sie ihre Ladung?
+        Das Kochsalz aus der Küche besteht aus geladenen Teilchen. Woher haben sie ihre Ladung?
 
-        Am Ende kannst du erklären, wie aus Atomen **Ionen** entstehen. Ionen sind geladene Teilchen.
+        Am Ende kannst du erklären, wie solche Teilchen aus Atomen entstehen. Sie heißen **Ionen**.
       en: |
-        In the chemistry lab you study substances with Alex. Today the topic is table salt. It is made of
-        charged particles. Where does their charge come from?
+        The table salt in your kitchen is made of charged particles. Where does their charge come from?
 
-        By the end you can explain how atoms become **ions**. Ions are charged particles.
+        By the end you can explain how such particles form from atoms. They are called **ions**.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
@@ -28,11 +26,11 @@ blocks:
       - type: text
         text:
           de: |
-            Alex darf zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
+            Du darfst mit Alex im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
             lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
             macht nur eine Fachkraft, nie du selbst.
           en: |
-            Alex may watch: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
+            You and Alex may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
             can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
             trained person does this, never you.
       - type: vue-component

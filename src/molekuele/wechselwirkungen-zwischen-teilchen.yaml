@@ -7,15 +7,13 @@ blocks:
   - type: text
     text:
       de: |
-        Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht ein Glas Wasser vor euch. Wasser besteht
-        aus sehr vielen **Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie
-        beieinander?
+        Ein Glas Wasser steht auf dem Tisch. Das Wasser darin ist flüssig. Es besteht aus sehr vielen
+        **Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie beieinander?
 
         Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist.
       en: |
-        In the chemistry lab you study substances with Alex. Today there is a glass of water in front of you.
-        Water is made of very many **molecules**. These are particles of firmly joined atoms. What keeps them
-        together?
+        A glass of water stands on the table. The water in it is liquid. It is made of very many
+        **molecules**. These are particles of firmly joined atoms. What keeps them together?
 
         By the end you can explain why water is a liquid at room temperature.
   - type: section

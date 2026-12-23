@@ -62,8 +62,10 @@ written for someone who opens this page by chance and knows nothing. Known → n
 we), **role** (who am I, what do I do), **thing** (what the new object or word is for), **question** (what I want to
 find out). New words are introduced before they are used.
 - First learning page (`ionenbindung`): all four steps, 3–5 short sentences ("Stell dir vor …").
-- Other learning pages: 1–2 sentences that keep the same world and role and stand alone: „Im Chemielabor untersuchst du
-  mit Alex Stoffe.“, then what is new today and the question.
+- Other learning pages: a few short sentences that stand alone. No refrain: each page starts with its own concrete
+  thing or process (a copper wire, a spoonful of sugar, a glass of water), no two alike. Everyday things need no lab.
+  Then what is new and the question. Where Alex appears, say in passing that Alex works with you.
+- App intro (`src/app.yaml`): 2–3 short sentences that also say what one does in the app.
 - `recap` pages: no world, no role.
 - The learning goal („Am Ende kannst du …“) comes after the world. Hazard notes stay with the experiment.
 - The opening never gives away a result the learner is asked to guess.

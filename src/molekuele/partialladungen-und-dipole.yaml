@@ -7,13 +7,13 @@ blocks:
   - type: text
     text:
       de: |
-        Im Chemielabor untersuchst du mit Alex Stoffe. Viele Stoffe bestehen aus **Molekülen**. Das sind
-        Teilchen aus fest verbundenen Atomen. Wie sind die Elektronen darin verteilt?
+        Du atmest Sauerstoff, du trinkst Wasser. Beide bestehen aus **Molekülen**. Das sind Teilchen aus fest
+        verbundenen Atomen. In den Atomen stecken Elektronen. Wie sind sie im Molekül verteilt?
 
         Am Ende erkennst du, ob ein Molekül eine Plusseite und eine Minusseite hat.
       en: |
-        In the chemistry lab you study substances with Alex. Many substances are made of **molecules**. These
-        are particles of firmly joined atoms. How are the electrons spread inside them?
+        You breathe oxygen and you drink water. Both are made of **molecules**. These are particles of firmly
+        joined atoms. Atoms contain electrons. How are they spread in a molecule?
 
         By the end you can tell whether a molecule has a plus side and a minus side.
   - type: section

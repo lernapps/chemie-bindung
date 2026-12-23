@@ -7,11 +7,11 @@ title:
   en: Chemical bonding
 intro:
   de: |
-    Salz zerspringt, Kupfer lässt sich biegen, Wasser ist flüssig. Warum? Hier beobachtest du zuerst und schaust dann
-    mit dem Bindungsbaukasten, wie die Teilchen zusammenhalten.
+    Warum zerspringt Salz, und warum lässt sich Kupfer biegen? Du siehst dir Versuche an und rätst, was
+    passiert. Dann erkundest du mit Modellen, was die Teilchen zusammenhält.
   en: |
-    Salt shatters, copper bends, water is a liquid. Why? First you observe, then you use the bonding kit to see how the
-    particles hold together.
+    Why does salt shatter, and why does copper bend? You watch experiments and guess what happens. Then you
+    use models to explore what holds the particles together.
 chapters: [gitter, elektronen, molekuele, eigenschaften]
 sources:
   - title: { de: "Salze (Serlo, CC BY-SA 4.0)", en: "Salts (Serlo, German, CC BY-SA 4.0)" }

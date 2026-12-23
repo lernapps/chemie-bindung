@@ -7,16 +7,15 @@ blocks:
   - type: text
     text:
       de: |
-        Im Chemielabor untersuchst du mit Alex Stoffe. Ihr zeichnet ihre Teilchen auf flaches Papier. Welche
-        Form haben sie wirklich?
+        Auf Papier zeichnet man Teilchen flach. In Wirklichkeit haben sie Platz nach allen Seiten. Welche Form
+        haben **Moleküle** wirklich? Das sind Teilchen aus fest verbundenen Atomen.
 
-        Ein **Molekül** besteht aus fest verbundenen Atomen. Am Ende kannst du sagen, welche Form ein kleines
-        Molekül hat.
+        Am Ende kannst du sagen, welche Form ein kleines Molekül hat.
       en: |
-        In the chemistry lab you study substances with Alex. You draw their particles on flat paper. What
-        shape do they really have?
+        On paper, particles are drawn flat. In reality they have room in every direction. What shape do
+        **molecules** really have? These are particles of firmly joined atoms.
 
-        A **molecule** is made of firmly joined atoms. By the end you can say what shape a small molecule has.
+        By the end you can say what shape a small molecule has.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }

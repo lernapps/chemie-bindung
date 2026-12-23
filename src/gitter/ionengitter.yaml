@@ -7,16 +7,16 @@ blocks:
   - type: text
     text:
       de: |
-        Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegt Kochsalz vor euch. Wie ist es innen gebaut?
+        Schlägst du auf ein Salzkorn, zerspringt es. Biegen lässt es sich nicht. Wie ist Salz innen
+        gebaut?
 
-        Am Ende kannst du erklären, warum Salz zerspringt und wann es Strom leitet. Dafür
-        brauchst du **Ionen**. Das sind geladene Teilchen.
+        Am Ende kannst du erklären, warum Salz zerspringt und wann es Strom leitet. Dafür brauchst du
+        **Ionen**. Das sind geladene Teilchen.
       en: |
-        In the chemistry lab you study substances with Alex. Today there is table salt in front of you. How is
-        it built inside?
+        Hit a grain of salt and it breaks into pieces. You cannot bend it. How is salt built inside?
 
-        By the end you can explain why salt shatters and when it conducts electricity. You
-        need **ions**. These are charged particles.
+        By the end you can explain why salt shatters and when it conducts electricity. You need **ions**.
+        These are charged particles.
   - type: section
     id: beobachten
     title: { de: Das beobachtest du, en: What you observe }
