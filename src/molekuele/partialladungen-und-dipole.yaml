@@ -23,7 +23,7 @@ blocks:
             Passiert etwas? Probiere es selbst am Wasserhahn. Das
             Ergebnis steht bei der Erklärung.
           en: |
-            Alex rubs a balloon on their hair and holds it next to a thin stream of water. Guess first: does anything
+            Alex rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
             happen? Try it yourself at the tap. The result is
             shown with the explanation.
   - type: section
@@ -96,7 +96,7 @@ blocks:
         text:
           de: |
             Ist der Unterschied größer als etwa 0,4, zieht ein Atom die Elektronen näher zu sich: Die Bindung ist
-            **polar**. Dieses Atom trägt eine kleine **Teilladung** δ− (delta minus), das andere δ+. Das ist viel
+            **polar**. Dieses Atom trägt eine kleine **Teilladung** (Fachwort: **Partialladung**) δ− (delta minus), das andere δ+. Das ist viel
             weniger als die Ladung eines Ions. Zwischen C und H (0,35) gilt die Bindung als unpolar.
 
             Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
@@ -153,6 +153,11 @@ blocks:
         nojs:
           de: "Bild: CO₂ ist gerade. Beide O sind δ−, C ist δ+. Die Ladungen gleichen sich aus."
           en: "Picture: CO₂ is straight. Both O are δ−, C is δ+. The charges balance out."
+      - type: definition
+        term: { de: Partialladung, en: Partial charge }
+        explanation:
+          de: Eine Teilladung. Die kleine Ladung δ+ oder δ− an einem Atom, dessen Bindung polar ist.
+          en: The small charge δ+ or δ− on an atom whose bond is polar.
       - type: definition
         term: { de: Dipol, en: Dipole }
         explanation:
@@ -280,7 +285,11 @@ blocks:
           de: Alex hält den geriebenen Ballon neben ein Kügelchen aus Alufolie an einem Faden. Es wird angezogen. Alex sagt, damit sei bewiesen, dass Aluminium aus Dipol-Molekülen besteht. Was antwortest du?
           en: Alex holds the rubbed balloon next to a small ball of aluminium foil on a thread. It is attracted. Alex says this proves that aluminium is made of dipole molecules. What do you reply?
         options:
-          - text: { de: "Stimmt: Nur Dipole können angezogen werden.", en: "True: only dipoles can be attracted." }
+          - text:
+              {
+                de: "Das folgt: Angezogen wird nur, was aus Dipolen besteht, und das Kügelchen wird angezogen.",
+                en: "That follows: only things made of dipoles are attracted, and the ball is attracted.",
+              }
             correct: false
             info:
               de: Überlege, was sich in einem Metall alles bewegen kann.
@@ -296,8 +305,17 @@ blocks:
               en: Attraction alone does not tell which particles a substance is made of.
           - text:
               {
-                de: "Stimmt: Der Ballon macht aus den Atomen Dipol-Moleküle.",
-                en: "True: the balloon turns the atoms into dipole molecules.",
+                de: "Das folgt nicht: Der Ballon zieht nur an, weil Aluminium magnetisch ist, nicht wegen Molekülen.",
+                en: "That does not follow: the balloon attracts it only because aluminium is magnetic, not because of molecules.",
+              }
+            correct: false
+            info:
+              de: Aluminium haftet an keinem Magneten. Was kann sich in einem Metall bewegen?
+              en: Aluminium does not stick to a magnet. What can move inside a metal?
+          - text:
+              {
+                de: "Das folgt: Der geladene Ballon macht aus den Atomen Dipol-Moleküle und zieht sie dann an.",
+                en: "That follows: the charged balloon turns the atoms into dipole molecules and then attracts them.",
               }
             correct: false
             info:

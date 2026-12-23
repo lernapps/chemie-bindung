@@ -282,13 +282,13 @@ blocks:
           - type: text
             text:
               de: |
-                Ordne nach den Teilchen: Metall mit Nichtmetall bildet Ionen. Nur Metall bildet ein Metallgitter. Nur
-                Nichtmetalle bilden meist Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene Bindungsarten sie
-                teilen: Auch Kupfer schmilzt erst bei 1085 °C.
+                Ordne nach den Teilchen: Metall mit Nichtmetall bildet Ionen. Metall allein bildet ein Metallgitter.
+                Nichtmetalle unter sich bilden meist Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene
+                Bindungsarten sie teilen: Auch Kupfer schmilzt erst bei 1085 °C.
               en: |
-                Sort by the particles: a metal with a non-metal forms ions. Metals only form a metal lattice. Non-metals
-                only usually form molecules. One property alone is not enough, because different types of bonding share it: copper
-                too melts only at 1085 °C.
+                Sort by the particles: a metal with a non-metal forms ions. A metal on its own forms a metal lattice.
+                Non-metals among themselves mostly form molecules. One property alone is not enough, because different
+                types of bonding share it: copper too melts only at 1085 °C.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -463,6 +463,9 @@ blocks:
         links:
           - title: { de: "Löslichkeit (Wikipedia, CC BY-SA 4.0)", en: "Solubility (German Wikipedia, CC BY-SA 4.0)" }
             url: https://de.wikipedia.org/wiki/L%C3%B6slichkeit
+          - title:
+              { de: "Magnesiumoxid (Wikipedia, CC BY-SA 4.0)", en: "Magnesium oxide (German Wikipedia, CC BY-SA 4.0)" }
+            url: https://de.wikipedia.org/wiki/Magnesiumoxid
       - type: matching
         id: beobachtung-grund
         text:
@@ -488,9 +491,12 @@ blocks:
             }
           - { de: Elektronenpaare wandern zu den Stäben., en: Electron pairs travel to the rods. }
           - { de: Kupfer besteht aus Plus- und Minus-Ionen., en: Copper is made of positive and negative ions. }
+        hint:
+          de: "Prüfe: Was löst sich beim Schmelzen von Zucker voneinander? Verlassen Elektronenpaare ihre Moleküle? Gibt es in einem Metall Minus-Ionen?"
+          en: "Check: what comes apart when sugar melts? Do electron pairs leave their molecules? Are there negative ions in a metal?"
         explanation:
-          de: Strom braucht geladene Teilchen, die wandern können. Beim Schmelzen von Zucker müssen vor allem Moleküle voneinander los.
-          en: A current needs charged particles that can move. Melting sugar mainly means that molecules come apart from each other.
+          de: "Beim Schmelzen von Zucker müssen vor allem Moleküle voneinander los, die Atome darin halten fest. Elektronenpaare wandern nicht zu den Stäben. Kupfer hat keine Minus-Ionen, sondern Atomrümpfe und Elektronengas."
+          en: "Melting sugar mainly means that molecules come apart; the atoms inside hold tightly. Electron pairs do not travel to the rods. Copper has no negative ions, but atomic cores and a sea of electrons."
         links:
           - title: { de: "Ionen und Salze (Wikibooks)", en: "Ions and salts (German Wikibooks)" }
             url: https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Ionen,_Salze,_F%C3%A4llungsreaktionen_und_Ionenbindung

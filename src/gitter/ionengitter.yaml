@@ -24,7 +24,7 @@ blocks:
             zuerst, dann tippe auf **Nächster Schritt**.
           en: |
             Does electricity flow through salt? Two metal rods stand in a beaker and are joined to
-            a safe power supply (6 V ~: 6 volts alternating current). If the contents conduct, the lamp lights up. For
+            a safe power supply (6 V ~: 6 volts alternating voltage). If the contents conduct, the lamp lights up. For
             each filling, guess first, then press **Next step**.
       - type: vue-component
         component: VersuchAnzeige
@@ -175,7 +175,7 @@ blocks:
             Wasser enthält fast keine Ionen. Auch geschmolzenes Salz, die **Schmelze**, leitet: Auch dort sind die Ionen
             beweglich.
           en: |
-            And the experiment? A current flows only if charged particles can move. In solid salt the ions stay in
+            A current flows only if charged particles can move. In solid salt the ions stay in
             their places. In water the lattice breaks up and the ions can move freely. Pure water
             contains hardly any ions. Molten salt, the **melt**, conducts too: there the ions can also move.
       - type: note
@@ -249,26 +249,26 @@ blocks:
         mistakes:
           - answer: 8
             message:
-              de: Schau an die Enden der Reihen. Hat nach dem Rutschen noch jedes Ion ein Gegenüber?
-              en: Look at the ends of the rows. Does every ion still have a partner after the slide?
+              de: Hat an den Enden noch jedes Ion ein Gegenüber?
+              en: Does every ion at the ends still have a partner?
           - answer: 6
             message:
-              de: Zähle noch einmal. An jedem Ende der Doppelreihe steht nur ein einziges Ion ohne Gegenüber.
-              en: Count again. At each end of the double row only one single ion has no partner.
+              de: An jedem Ende steht nur ein Ion allein.
+              en: At each end only one ion is alone.
           - answer: 14
             message:
-              de: Du zählst Ionen. Gefragt sind Paare, also je zwei Ionen übereinander.
-              en: You are counting ions. The question asks for pairs, that is two ions on top of each other.
+              de: Gefragt sind Paare, nicht Ionen.
+              en: The question asks for pairs, not ions.
           - answer: 0
             message:
-              de: Zeichne die ersten drei Ionen je Reihe auf und verschiebe die obere Reihe. Welche Ladungen treffen sich?
-              en: Draw the first three ions of each row and shift the upper one. Which charges meet?
+              de: Zeichne drei Ionen je Reihe und verschiebe. Was trifft sich?
+              en: Draw three ions per row and shift. What meets?
         hint:
           de: Zeichne beide Reihen mit + und − auf Papier.
           en: Draw both rows with + and − on paper.
         explanation:
-          de: Nach einem Platz treffen sich überall dort gleiche Ladungen, wo sich die Reihen noch überlappen. An jedem Ende ragt ein Ion über.
-          en: After one place, equal charges meet wherever the rows still overlap. One ion sticks out at each end.
+          de: Wo sich die Reihen überlappen, treffen gleiche Ladungen. An den Enden ragt je ein Ion über.
+          en: Where the rows overlap, equal charges meet. One ion sticks out at each end.
       - type: single-choice
         id: bruch-kette
         text:
@@ -382,9 +382,12 @@ blocks:
           - { de: Die Ionen entstehen erst durch das Wasser., en: The ions only form because of the water. }
           - { de: Der Schlag zerbricht NaCl-Moleküle., en: The blow breaks NaCl molecules. }
           - { de: Die Ionen verlieren ihre Ladung., en: The ions lose their charge. }
+        hint:
+          de: "Waren die Ionen vor dem Lösen da? Nimmt ein Schlag Ladung weg? Gibt es Moleküle?"
+          en: "Were the ions there before dissolving? Does a blow remove charge? Are there molecules?"
         explanation:
-          de: Was du am Stoff siehst, erklärst du mit Anordnung und Beweglichkeit der Teilchen.
-          en: You explain what you see in the substance with how its particles are arranged and whether they can move.
+          de: "Wasser macht die Ionen nur beweglich. Moleküle gibt es nicht. Ein Schlag verschiebt Plätze, die Ladung bleibt."
+          en: "Water only lets the ions move. There are no molecules. A blow moves places; the charge stays."
       - type: text
         text:
           de: Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmäßig aufgebaut. Was ist bei ihnen anders? Das klärt die Metallbindung.

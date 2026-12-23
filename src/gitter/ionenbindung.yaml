@@ -217,6 +217,48 @@ blocks:
         explanation:
           de: "Sieh dir die Elemente an: Metall und Nichtmetall zusammen geben meist ein Salz."
           en: "Look at the elements: a metal together with a non-metal usually gives a salt."
+      - type: "single-choice"
+        id: "ein-oder-viele"
+        text:
+          de: "In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?"
+          en: "In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?"
+        options:
+          - text:
+              de: "Zum linken: Es entstand zusammen mit ihm."
+              en: "To the left one: it was formed together with it."
+            correct: false
+            info:
+              de: "Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?"
+              en: "An ion does not remember whom it was formed with. What counts for attraction?"
+          - text:
+              de: "Zu keinem allein: Beide ziehen es gleich stark an."
+              en: "To neither alone: both attract it equally."
+            correct: true
+            info:
+              de: "Gleiche Ladung, gleicher Abstand, gleiche Anziehung."
+              en: "Same charge, same distance, same attraction."
+          - text:
+              de: "Zu dem, mit dem es ein NaCl-Molekül bildet."
+              en: "To the one with which it forms an NaCl molecule."
+            correct: false
+            info:
+              de: "NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht."
+              en: "NaCl only gives a ratio. There are no molecules in salt."
+          - text:
+              de: "Es pendelt: erst zum einen, dann zum anderen."
+              en: "It swings: first to one, then to the other."
+            correct: false
+            info:
+              de: "Die Anziehung wirkt von beiden Seiten zur selben Zeit."
+              en: "The attraction acts from both sides at the same time."
+        explanation:
+          de: "Die Anziehung wirkt nach allen Seiten."
+          en: "The attraction acts in all directions."
+        links:
+          - title:
+              de: "Ionenbindung (Serlo)"
+              en: "Ionic bonding (Serlo, German)"
+            url: "https://de.serlo.org/chemie/157270/ionenbindung"
       - type: "multiple-choice"
         id: "formel-ausgleich"
         text:
@@ -269,6 +311,28 @@ blocks:
           de: "Anzahl mal Ladung muss für beide Ionensorten gleich sein."
           en: "Number times charge must be the same for both kinds of ions."
       - type: "number"
+        id: "calciumfluorid-zahl"
+        text:
+          de: "Calciumfluorid besteht aus Ca²⁺ und F⁻. Eine Probe enthält 50 F⁻. Wie viele Ca²⁺ enthält sie?"
+          en: "Calcium fluoride is made of Ca²⁺ and F⁻. A sample contains 50 F⁻. How many Ca²⁺ does it contain?"
+        answer: 25
+        tolerance: 0
+        mistakes:
+          - answer: 50
+            message:
+              de: "Ein Ca²⁺ trägt zwei Plus, ein F⁻ nur ein Minus. Wie viele F⁻ gleicht eines aus?"
+              en: "One Ca²⁺ carries two plus charges, one F⁻ only one minus. How many F⁻ does one balance?"
+          - answer: 100
+            message:
+              de: "Du hast verdoppelt. Von welchem Ion braucht man weniger?"
+              en: "You doubled. Which ion is needed less often?"
+        hint:
+          de: "Wie viele F⁻ braucht ein einziges Ca²⁺?"
+          en: "How many F⁻ does a single Ca²⁺ need?"
+        explanation:
+          de: "Die Ladungen müssen sich aufheben."
+          en: "The charges have to cancel."
+      - type: "number"
         id: "aluminiumoxid-zahl"
         text:
           de: "Ein Kristall aus Aluminiumoxid (Al³⁺ und O²⁻) enthält 30 Al³⁺. Wie viele O²⁻ enthält er?"
@@ -298,70 +362,6 @@ blocks:
         explanation:
           de: "Die Summe aller Plus muss so groß sein wie die Summe aller Minus."
           en: "All the plus charges together must equal all the minus charges together."
-      - type: "single-choice"
-        id: "ein-oder-viele"
-        text:
-          de: "In einem Kochsalz-Kristall liegt ein Na⁺ genau in der Mitte zwischen zwei Cl⁻. Zu welchem gehört es?"
-          en: "In a salt crystal an Na⁺ lies exactly halfway between two Cl⁻. To which one does it belong?"
-        options:
-          - text:
-              de: "Zum linken: Es entstand zusammen mit ihm."
-              en: "To the left one: it was formed together with it."
-            correct: false
-            info:
-              de: "Ein Ion merkt sich nicht, mit wem es entstanden ist. Was zählt für die Anziehung?"
-              en: "An ion does not remember whom it was formed with. What counts for attraction?"
-          - text:
-              de: "Zu keinem allein: Beide ziehen es gleich stark an."
-              en: "To neither alone: both attract it equally."
-            correct: true
-            info:
-              de: "Gleiche Ladung, gleicher Abstand, gleiche Anziehung."
-              en: "Same charge, same distance, same attraction."
-          - text:
-              de: "Zu dem, mit dem es ein NaCl-Molekül bildet."
-              en: "To the one with which it forms an NaCl molecule."
-            correct: false
-            info:
-              de: "NaCl nennt nur ein Verhältnis. Moleküle gibt es im Salz nicht."
-              en: "NaCl only gives a ratio. There are no molecules in salt."
-          - text:
-              de: "Es pendelt: erst zum einen, dann zum anderen."
-              en: "It swings: first to one, then to the other."
-            correct: false
-            info:
-              de: "Die Anziehung wirkt von beiden Seiten zur selben Zeit."
-              en: "The attraction acts from both sides at the same time."
-        explanation:
-          de: "Die Anziehung wirkt nach allen Seiten."
-          en: "The attraction acts in all directions."
-        links:
-          - title:
-              de: "Ionenbindung (Serlo)"
-              en: "Ionic bonding (Serlo, German)"
-            url: "https://de.serlo.org/chemie/157270/ionenbindung"
-      - type: "number"
-        id: "calciumfluorid-zahl"
-        text:
-          de: "Calciumfluorid besteht aus Ca²⁺ und F⁻. Eine Probe enthält 50 F⁻. Wie viele Ca²⁺ enthält sie?"
-          en: "Calcium fluoride is made of Ca²⁺ and F⁻. A sample contains 50 F⁻. How many Ca²⁺ does it contain?"
-        answer: 25
-        tolerance: 0
-        mistakes:
-          - answer: 50
-            message:
-              de: "Ein Ca²⁺ trägt zwei Plus, ein F⁻ nur ein Minus. Wie viele F⁻ gleicht eines aus?"
-              en: "One Ca²⁺ carries two plus charges, one F⁻ only one minus. How many F⁻ does one balance?"
-          - answer: 100
-            message:
-              de: "Du hast verdoppelt. Von welchem Ion braucht man weniger?"
-              en: "You doubled. Which ion is needed less often?"
-        hint:
-          de: "Wie viele F⁻ braucht ein einziges Ca²⁺?"
-          en: "How many F⁻ does a single Ca²⁺ need?"
-        explanation:
-          de: "Die Ladungen müssen sich aufheben."
-          en: "The charges have to cancel."
       - type: "text"
         text:
           de: "Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Schlag zerspringt, zeigt das Ionengitter."

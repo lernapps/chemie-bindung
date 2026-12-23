@@ -86,6 +86,8 @@ blocks:
             2. **Dipol-Dipol-Kräfte:** zusätzlich bei Dipolen.
             3. **Wasserstoffbrücken:** ein besonders starker Fall davon.
 
+            Ein Wasser-Molekül kann bis zu vier Wasserstoffbrücken bilden, weil es zwei H-Atome und zwei freie Paare hat.
+
             Alle sind viel schwächer als die Bindung **im** Molekül. Beim Sieden trennen sich Moleküle voneinander. Die
             Bindungen im Molekül bleiben: Der Dampf besteht aus Wasser-Molekülen.
           en: |
@@ -95,6 +97,8 @@ blocks:
             1. **Van der Waals forces:** in all molecules, because their electrons can be unevenly spread for a moment.
             2. **Dipole-dipole forces:** in addition, between dipoles.
             3. **Hydrogen bonds:** an especially strong case of these.
+
+            A water molecule can form up to four hydrogen bonds, because it has two H atoms and two lone pairs.
 
             All are much weaker than the bond **inside** a molecule. When water boils, molecules part from each other.
             The bonds inside stay: steam consists of water molecules.
@@ -198,11 +202,58 @@ blocks:
         links:
           - title: { de: "Intermolekulare Kräfte (Serlo)", en: "Intermolecular forces (Serlo, German)" }
             url: https://de.serlo.org/chemie/128636/intermolekulare-kraefte
+      - type: matching
+        id: kraft-zuordnen
+        text:
+          de: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
+          en: Substance and particles. Which explanation fits which observation?
+        pairs:
+          - left: { de: "Methan ist schon bei −162 °C gasförmig.", en: "Methane is already a gas at −162 °C." }
+            right:
+              {
+                de: "Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.",
+                en: "Only very weak forces act between the non-polar particles.",
+              }
+          - left: { de: "Wasser ist flüssig.", en: "Water is a liquid." }
+            right:
+              {
+                de: "Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.",
+                en: "Each particle can form several bridges to its neighbours.",
+              }
+          - left: { de: "Wasserdampf kondensiert zu Wasser.", en: "Steam condenses to water." }
+            right:
+              {
+                de: "Teilchen, die ganz geblieben sind, finden wieder zueinander.",
+                en: "Particles that stayed whole come together again.",
+              }
+          - left: { de: "Ammoniak siedet viel höher als Methan.", en: "Ammonia boils much higher than methane." }
+            right:
+              {
+                de: "Am N sitzt ein freies Paar: Auch hier entstehen Wasserstoffbrücken.",
+                en: "The N has a lone pair: hydrogen bonds form here too.",
+              }
+        distractors:
+          - {
+              de: "Die Atome im Teilchen ziehen sich stärker an.",
+              en: "The atoms inside the particle attract more strongly.",
+            }
+          - { de: "Die Teilchen selbst werden flüssig.", en: "The particles themselves become liquid." }
+        hint:
+          de: "Frage: Ändert sich beim Sieden oder Kondensieren etwas in den Molekülen oder nur zwischen ihnen?"
+          en: "Ask: when something boils or condenses, does anything change inside the molecules, or only between them?"
+        explanation:
+          de: "Die Bindungen im Molekül bleiben beim Sieden ganz, sie erklären den Unterschied nicht. Ein einzelnes Molekül ist nie flüssig, erst der Stoff aus sehr vielen."
+          en: "The bonds inside the molecule stay whole on boiling, so they do not explain the difference. A single molecule is never liquid; only the substance made of very many is."
+        links:
+          - title: { de: "Methan (Wikipedia)", en: "Methane (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Methan
+          - title: { de: "Ammoniak (Wikipedia)", en: "Ammonia (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Ammoniak
       - type: single-choice
         id: schwefelwasserstoff-kette
         text:
-          de: Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C. Welche Kette erklärt das?
-          en: Hydrogen sulfide H₂S is bent like water but boils at −60 °C. Which chain explains this?
+          de: "Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,2). Welche Kette erklärt das?"
+          en: "Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.2). Which chain explains this?"
         options:
           - text:
               {
@@ -246,44 +297,6 @@ blocks:
         links:
           - title: { de: "Schwefelwasserstoff (Wikipedia)", en: "Hydrogen sulfide (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Schwefelwasserstoff
-      - type: matching
-        id: kraft-zuordnen
-        text:
-          de: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
-          en: Substance and particles. Which explanation fits which observation?
-        pairs:
-          - left: { de: "Methan ist schon bei −162 °C gasförmig.", en: "Methane is already a gas at −162 °C." }
-            right:
-              {
-                de: "Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.",
-                en: "Only very weak forces act between the non-polar particles.",
-              }
-          - left: { de: "Wasser ist flüssig.", en: "Water is a liquid." }
-            right:
-              {
-                de: "Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.",
-                en: "Each particle can form several bridges to its neighbours.",
-              }
-          - left: { de: "Wasserdampf kondensiert zu Wasser.", en: "Steam condenses to water." }
-            right:
-              {
-                de: "Teilchen, die ganz geblieben sind, finden wieder zueinander.",
-                en: "Particles that stayed whole come together again.",
-              }
-        distractors:
-          - {
-              de: "Die Atome im Teilchen ziehen sich stärker an.",
-              en: "The atoms inside the particle attract more strongly.",
-            }
-          - { de: "Die Teilchen selbst werden flüssig.", en: "The particles themselves become liquid." }
-        explanation:
-          de: Der Zustand des Stoffs kommt von der Anziehung zwischen den Teilchen.
-          en: The state of the substance comes from the attraction between particles.
-        links:
-          - title: { de: "Methan (Wikipedia)", en: "Methane (Wikipedia, German)" }
-            url: https://de.wikipedia.org/wiki/Methan
-          - title: { de: "Ammoniak (Wikipedia)", en: "Ammonia (Wikipedia, German)" }
-            url: https://de.wikipedia.org/wiki/Ammoniak
       - type: text
         text:
           de: |

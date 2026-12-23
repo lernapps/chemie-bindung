@@ -141,8 +141,8 @@ blocks:
           en: "Picture: atomic cores (+) in a regular pattern, with freely moving electrons (−) between them."
       - type: "text"
         text:
-          de: "Legt man eine Spannung an, wandern die freien Elektronen durch das Stück: Strom fließt. Jetzt der Hammer. Tippe auf *Zuschlagen* und achte auf die oberen Schichten. Vergleiche mit dem Salz: Was liegt nach dem Verschieben nebeneinander?"
-          en: "If you apply a voltage, the free electrons move through the piece: a current flows. Now the hammer. Press *Strike* and watch the upper layers. Compare with salt: what lies next to what after the shift?"
+          de: "Legt man eine Spannung an, wandern die freien Elektronen durch das Stück: Strom fließt. Auch im geschmolzenen Metall bleiben die Elektronen frei. Jetzt der Hammer. Tippe auf *Zuschlagen* und achte auf die oberen Schichten. Vergleiche mit dem Salz: Was liegt nach dem Verschieben nebeneinander?"
+          en: "If you apply a voltage, the free electrons move through the piece: a current flows. In molten metal the electrons stay free too. Now the hammer. Press *Strike* and watch the upper layers. Compare with salt: what lies next to what after the shift?"
       - type: "vue-component"
         component: "MetallgitterAnzeige"
         props:
@@ -226,6 +226,28 @@ blocks:
         explanation:
           de: "Für Strom müssen geladene Teilchen wandern können. Im Metall sind das Elektronen."
           en: "For a current, charged particles must be able to move. In a metal these are electrons."
+      - type: "number"
+        id: "rumpf-zahl"
+        text:
+          de: "In einem Stück Aluminium besteht das Elektronengas aus 1200 Elektronen. Jedes Atom hat drei abgegeben. Wie viele Atomrümpfe sind es?"
+          en: "In a piece of aluminium the sea of electrons consists of 1200 electrons. Each atom has given up three. How many atomic cores are there?"
+        answer: 400
+        tolerance: 0
+        mistakes:
+          - answer: 3600
+            message:
+              de: "Du hast malgenommen. Ein Rumpf steht für mehrere Elektronen."
+              en: "You multiplied. One core stands for several electrons."
+          - answer: 1200
+            message:
+              de: "Das sind die Elektronen. Jeder Rumpf hat mehr als eines abgegeben."
+              en: "These are the electrons. Each core gave up more than one."
+        hint:
+          de: "Wie viele Elektronen gehören zu jedem Rumpf?"
+          en: "How many electrons come from each core?"
+        explanation:
+          de: "Ein Rumpf je Atom, drei Elektronen je Rumpf."
+          en: "One core per atom, three electrons per core."
       - type: "single-choice"
         id: "blech-kette"
         text:
@@ -305,31 +327,49 @@ blocks:
             en: "Each electron stays fixed with its atom."
           - de: "Die Atomrümpfe wandern durch das Stück."
             en: "The atomic cores travel through the piece."
-        explanation:
-          de: "Was du am Stoff siehst, erklärst du mit Rümpfen, Elektronen und Ionen."
-          en: "You explain what you see in the substance with cores, electrons and ions."
-      - type: "number"
-        id: "rumpf-zahl"
-        text:
-          de: "In einem Stück Aluminium besteht das Elektronengas aus 1200 Elektronen. Jedes Atom hat drei abgegeben. Wie viele Atomrümpfe sind es?"
-          en: "In a piece of aluminium the sea of electrons consists of 1200 electrons. Each atom has given up three. How many atomic cores are there?"
-        answer: 400
-        tolerance: 0
-        mistakes:
-          - answer: 3600
-            message:
-              de: "Du hast malgenommen. Ein Rumpf steht für mehrere Elektronen."
-              en: "You multiplied. One core stands for several electrons."
-          - answer: 1200
-            message:
-              de: "Das sind die Elektronen. Jeder Rumpf hat mehr als eines abgegeben."
-              en: "These are the electrons. Each core gave up more than one."
         hint:
-          de: "Wie viele Elektronen gehören zu jedem Rumpf?"
-          en: "How many electrons come from each core?"
+          de: "Prüfe: Ist der Stoff weich oder das Atom? Gehört ein Außenelektron noch zu einem Atom? Welche Teilchen wandern bei Strom?"
+          en: "Check: is it the substance that is soft, or the atom? Does an outer electron still belong to one atom? Which particles move in a current?"
         explanation:
-          de: "Ein Rumpf je Atom, drei Elektronen je Rumpf."
-          en: "One core per atom, three electrons per core."
+          de: "Verformbar ist der Stoff, nicht das Atom. Die Außenelektronen gehören keinem Atom mehr. Bei Strom wandern sie, die Atomrümpfe bleiben an ihren Plätzen."
+          en: "It is the substance that can be shaped, not the atom. Outer electrons belong to no single atom. In a current they move; the atomic cores stay in place."
+      - type: "single-choice"
+        id: "zwei-unbekannte"
+        text:
+          de: "Zwei unbekannte feste Stoffe. A leitet fest und geschmolzen und wird unter dem Hammer flacher. B leitet fest nicht, aber geschmolzen, und zerspringt. Welche Erklärung passt zu beiden?"
+          en: "Two unknown solids. A conducts when solid and when molten, and gets flatter under the hammer. B does not conduct when solid, but does when molten, and shatters. Which explanation fits both?"
+        options:
+          - text:
+              de: "Beide leiten geschmolzen, also sind beide aus Ionen. In A halten die Ionen fester, darum zerspringt A nicht."
+              en: "Both conduct when molten, so both are made of ions. In A the ions hold more tightly, so A does not shatter."
+            correct: false
+            info:
+              de: "A leitet schon fest. Können Ionen in einem festen Gitter wandern?"
+              en: "A already conducts as a solid. Can ions move in a solid lattice?"
+          - text:
+              de: "In A sind Elektronen frei und halten auch nach dem Verschieben zusammen. In B wandern Ionen erst in der Schmelze, verschoben stoßen sie sich ab."
+              en: "In A electrons are free and still hold it together after a shift. In B ions can move only in the melt; when shifted they repel."
+            correct: true
+            info:
+              de: "Jeder Befund hat so seinen Grund."
+              en: "This gives a reason for every finding."
+          - text:
+              de: "In A und in B sind Elektronen frei. In B verlassen sie beim Schlag ihre Plätze, darum zerspringt nur B."
+              en: "Electrons are free in A and in B. In B they leave their places when hit, so only B shatters."
+            correct: false
+            info:
+              de: "Wären in B Elektronen frei, was müsste die Lampe beim festen Stoff zeigen?"
+              en: "If electrons were free in B, what would the lamp show for the solid?"
+          - text:
+              de: "In A wandern beim Strom die Atomrümpfe, darum wird A flach. In B werden erst beim Schmelzen Elektronen frei."
+              en: "In A the atomic cores travel when a current flows, so A gets flat. In B electrons come free only on melting."
+            correct: false
+            info:
+              de: "Prüfe, welche Teilchen im Metall wandern und welche in einer Salzschmelze."
+              en: "Check which particles move in a metal and which in a molten salt."
+        explanation:
+          de: "Frage bei jedem Befund: Welche geladenen Teilchen können wandern, und was liegt nach dem Verschieben nebeneinander?"
+          en: "Ask for every finding: which charged particles can move, and what lies next to what after the shift?"
       - type: "text"
         text:
           de: "Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen beim Verschieben verschieden verhalten. Wie entstehen Ionen überhaupt, und was tun Atome, die keine Ionen bilden? Das klärt das nächste Kapitel."

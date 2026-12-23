@@ -51,17 +51,17 @@ blocks:
         text:
           de: |
             Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie alle
-            negativ geladen sind. Ein Doppel- oder Dreifachstrich zählt dabei wie ein Bereich. Vier Bereiche zeigen in
-            die Ecken eines **Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen). Bei 3 Bindungen und
-            1 freien Paar bilden die Atome eine **flache Pyramide** mit dreieckigem Boden.
+            negativ geladen sind. Alles, was am mittleren Atom so Platz braucht, heißt hier **Bereich**: eine Bindung
+            (auch eine doppelte oder dreifache) oder ein freies Paar. Vier Bereiche zeigen in die Ecken eines
+            **Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen).
 
             **Das siehst du:** ein Methan-Molekül CH₄. **Das bedienst du:** Die Pfeile ← → ↑ ↓ drehen es (auch mit den
             Pfeiltasten oder durch Ziehen), *Zurücksetzen* stellt den Anfang her.
           en: |
             The balloons need room, so they avoid each other. Electron pairs do the same because they are all
-            negatively charged. A double or triple line counts as one region. Four regions point to the corners of a
-            **tetrahedron** (a solid with four corners and four triangular faces). With 3 bonds and 1 lone pair the atoms
-            form a **shallow pyramid** with a triangular base.
+            negatively charged. Everything at the middle atom that needs room like this is called a **region**: a bond
+            (double or triple bonds too) or a lone pair. Four regions point to the corners of a **tetrahedron** (a solid
+            with four corners and four triangular faces).
 
             **What you see:** a methane molecule CH₄. **What you use:** the arrows ← → ↑ ↓ turn it (also arrow keys or
             dragging), *Reset* restores the start.
@@ -134,8 +134,8 @@ blocks:
       - type: single-choice
         id: ammoniak-form
         text:
-          de: Phosphor steht unter Stickstoff. In PH₃ trägt das P-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
-          en: Phosphorus stands below nitrogen. In PH₃ the P atom has three bonds and one lone pair. What shape is the molecule?
+          de: In PH₃ trägt das P-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
+          en: In PH₃ the P atom has three bonds and one lone pair. What shape is the molecule?
         options:
           - text: { de: "Ein flaches Dreieck, das P sitzt in der Mitte.", en: "A flat triangle with P in the middle." }
             correct: false
@@ -237,23 +237,26 @@ blocks:
       - type: matching
         id: form-zuordnen
         text:
-          de: Alex beschreibt Teilchen nach ihrem mittleren Atom. Welche Form gehört dazu?
-          en: Alex describes particles by their middle atom. Which shape belongs to each?
+          de: Vier neue Moleküle, du kennst nur Formel und Außenelektronen. Welche Form hat jedes?
+          en: Four new molecules; you know only the formula and the outer electrons. What shape is each?
         pairs:
-          - left: { de: "4 Bindungen, 0 freie Paare", en: "4 bonds, 0 lone pairs" }
+          - left: { de: "SiH₄ (Si: 4 Außenelektronen)", en: "SiH₄ (Si: 4 outer electrons)" }
             right: { de: Tetraeder, en: Tetrahedron }
-          - left: { de: "3 Bindungen, 1 freies Paar", en: "3 bonds, 1 lone pair" }
+          - left: { de: "NF₃ (N: 5, F: 7)", en: "NF₃ (N: 5, F: 7)" }
             right: { de: Flache Pyramide, en: Shallow pyramid }
-          - left: { de: "2 Bindungen, 2 freie Paare", en: "2 bonds, 2 lone pairs" }
+          - left: { de: "SCl₂ (S: 6, Cl: 7)", en: "SCl₂ (S: 6, Cl: 7)" }
             right: { de: Gewinkelt, en: Bent }
-          - left: { de: "2 Doppelbindungen, 0 freie Paare", en: "2 double bonds, 0 lone pairs" }
+          - left: { de: "CS₂ (C: 4, S: 6)", en: "CS₂ (C: 4, S: 6)" }
             right: { de: Gerade Linie, en: Straight line }
         distractors:
           - { de: Flaches Kreuz, en: Flat cross }
           - { de: Flaches Dreieck, en: Flat triangle }
+        hint:
+          de: "Das erstgenannte Atom sitzt in der Mitte. Wie viele Bindungen braucht jedes äußere Atom? Wie viele freie Paare bleiben dem mittleren?"
+          en: "The atom named first sits in the middle. How many bonds does each outer atom need? How many lone pairs stay on the middle one?"
         explanation:
-          de: Erst die Bereiche, dann die Atome.
-          en: First the regions, then the atoms.
+          de: "Erst die Bereiche, dann die Atome. Ein flaches Kreuz entsteht nicht, weil vier Bereiche im Raum mehr Abstand finden. Ein flaches Dreieck braucht drei Bereiche; NF₃ hat mit dem freien Paar vier."
+          en: "First the regions, then the atoms. No flat cross forms, because in space four regions get farther apart. A flat triangle needs three regions; NF₃ has four with its lone pair."
       - type: text
         text:
           de: Jetzt kennst du die Form. Zieht jedes Atom die Elektronen gleich stark an? Davon hängt ab, wie das Wasser-Molekül auf andere wirkt.

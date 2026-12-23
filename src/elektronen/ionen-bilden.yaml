@@ -144,7 +144,7 @@ blocks:
                 Metall-Atome geben Außenelektronen ab, Nichtmetall-Atome nehmen welche auf. Die Ladung entsteht, weil
                 sich nur die Zahl der Elektronen ändert. Die Protonen bleiben.
               en: |
-                Metal atoms give away outer electrons, nonmetal atoms take them in. The charge appears because only the
+                Metal atoms give away outer electrons, non-metal atoms take them in. The charge appears because only the
                 number of electrons changes. The protons stay.
   - type: section
     id: uebung
@@ -191,6 +191,32 @@ blocks:
           - title: { de: "Ionenbindung (Serlo)", en: "Ionic bonding (Serlo, German)" }
             url: https://de.serlo.org/chemie/157270/ionenbindung
       - type: number
+        id: schwefel-ladung
+        text:
+          de: Ein Schwefel-Atom hat 6 Außenelektronen. Welche Ladung hat das Ion, das aus ihm wird? Gib die Zahl an, das Vorzeichen zuerst, zum Beispiel +1.
+          en: A sulfur atom has 6 outer electrons. What charge does its ion have? Give the number, sign first, for example +1.
+        answer: -2
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message:
+              de: Prüfe das Vorzeichen. Elektronen sind negativ. Kommen welche dazu oder gehen welche weg?
+              en: Check the sign. Electrons are negative. Are some added or taken away?
+          - answer: 6
+            message:
+              de: Sechs Elektronen abzugeben ist viel mehr Aufwand als der andere Weg.
+              en: Giving away six electrons takes much more than the other way.
+          - answer: -6
+            message:
+              de: Sechs hat das Atom schon. Wie viele kommen dazu?
+              en: The atom already has six. How many are added?
+        hint:
+          de: Wie weit ist es von sechs bis acht?
+          en: How far is it from six to eight?
+        explanation:
+          de: Jedes zusätzliche Elektron bringt eine negative Ladung.
+          en: Each extra electron brings one negative charge.
+      - type: number
         id: sauerstoff-elektronen
         text:
           de: Ein Sauerstoff-Atom hat 8 Protonen und 6 Außenelektronen. Wie viele Elektronen hat sein Ion insgesamt?
@@ -215,33 +241,7 @@ blocks:
           en: Does an atom with six outer electrons give away or take in?
         explanation:
           de: Ein Nichtmetall-Atom füllt seine Schale auf. Die Protonenzahl bleibt.
-          en: A nonmetal atom fills up its shell. The number of protons stays.
-      - type: number
-        id: schwefel-ladung
-        text:
-          de: Ein Schwefel-Atom hat 6 Außenelektronen. Welche Ladung hat das Ion, das aus ihm wird? Gib die Zahl mit Vorzeichen an.
-          en: A sulfur atom has 6 outer electrons. What charge does its ion have? Give the number with its sign.
-        answer: -2
-        tolerance: 0
-        mistakes:
-          - answer: 2
-            message:
-              de: Prüfe das Vorzeichen. Elektronen sind negativ. Kommen welche dazu oder gehen welche weg?
-              en: Check the sign. Electrons are negative. Are some added or taken away?
-          - answer: 6
-            message:
-              de: Sechs Elektronen abzugeben ist viel mehr Aufwand als der andere Weg.
-              en: Giving away six electrons takes much more than the other way.
-          - answer: -6
-            message:
-              de: Sechs hat das Atom schon. Wie viele kommen dazu?
-              en: The atom already has six. How many are added?
-        hint:
-          de: Wie weit ist es von sechs bis acht?
-          en: How far is it from six to eight?
-        explanation:
-          de: Jedes zusätzliche Elektron bringt eine negative Ladung.
-          en: Each extra electron brings one negative charge.
+          en: A non-metal atom fills up its shell. The number of protons stays.
       - type: multiple-choice
         id: natrium-ion
         text:
@@ -278,4 +278,4 @@ blocks:
       - type: text
         text:
           de: Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
-          en: Nonmetal atoms readily take in electrons. But what if two nonmetal atoms meet and neither gives any away? The next page answers that.
+          en: Non-metal atoms readily take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.

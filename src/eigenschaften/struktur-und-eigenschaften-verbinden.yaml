@@ -118,7 +118,7 @@ blocks:
         id: schmelz-kette
         text:
           de: Stoff P schmilzt bei 44 °C und ist nach dem Erstarren wieder derselbe. Stoff Q schmilzt erst bei 747 °C und leitet nur flüssig oder gelöst. Welche Erklärung passt?
-          en: Substance P melts at 44 °C and is the same again after setting. Substance Q melts only at 747 °C and conducts only when molten or dissolved. Which explanation fits?
+          en: Substance P melts at 44 °C and is the same again after solidifying. Substance Q melts only at 747 °C and conducts only when molten or dissolved. Which explanation fits?
         options:
           - text:
               {
@@ -129,7 +129,7 @@ blocks:
             info:
               {
                 de: "P ist nach dem Erstarren derselbe Stoff. Was kann sich dann nur getrennt haben?",
-                en: "P is the same substance after setting. So what can have come apart?",
+                en: "P is the same substance after solidifying. So what can have come apart?",
               }
           - text:
               {
@@ -316,21 +316,26 @@ blocks:
       - type: matching
         id: bau-profil
         text:
-          de: Drei neue Stoffe. Welche Eigenschaften passen zu welchem Bau?
-          en: Three new substances. Which properties fit which structure?
+          de: Vier neue Stoffe, von denen du nur den Bau kennst. Welches Eigenschaftsprofil passt zu welchem?
+          en: Four new substances of which you know only the structure. Which set of properties fits which?
         pairs:
-          - left: { de: "Gitter aus Na⁺ und F⁻", en: "Lattice of Na⁺ and F⁻" }
-            right: { de: "schmilzt sehr heiß, leitet nur beweglich", en: "melts very hot, conducts only when mobile" }
-          - left: { de: "Atomrümpfe mit Elektronengas", en: "Atomic cores with a sea of electrons" }
-            right: { de: "glänzt, leitet fest, lässt sich walzen", en: "shiny, conducts solid, can be rolled" }
-          - left: { de: "Kleine Moleküle ohne Teilladungen", en: "Small molecules without partial charges" }
-            right: { de: "bei Raumtemperatur ein Gas, leitet nicht", en: "a gas at room temperature, does not conduct" }
+          - left: { de: "Gitter aus Mg²⁺ und O²⁻", en: "Lattice of Mg²⁺ and O²⁻" }
+            right: { de: "schmilzt heiß, kaum löslich", en: "melts hot, barely dissolves" }
+          - left: { de: "Kleine Moleküle mit O-H-Gruppe", en: "Small molecules with an O-H group" }
+            right: { de: "flüssig, mischbar, leitet kaum", en: "liquid, mixes, barely conducts" }
+          - left: { de: "Lange Ketten nur aus C und H", en: "Long chains of C and H only" }
+            right: { de: "weich, unlöslich, nie Strom", en: "soft, insoluble, no current" }
+          - left: { de: "Atomrümpfe in einem Elektronengas", en: "Atomic cores in a sea of electrons" }
+            right: { de: "leitet fest, lässt sich walzen", en: "conducts solid, can be rolled" }
         distractors:
-          - { de: "weich, leitet fest, schmilzt bei 0 °C", en: "soft, conducts solid, melts at 0 °C" }
-          - { de: "schmilzt sehr heiß, leitet fest, spröde", en: "melts very hot, conducts solid, brittle" }
+          - { de: "löslich, Lösung leitet gut", en: "dissolves, solution conducts" }
+          - { de: "schmilzt heiß, leitet fest", en: "melts hot, conducts solid" }
+        hint:
+          de: "Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und kann Wasser anpacken?"
+          en: "Ask for each substance: which particles are they, how strongly do they hold, what can move, and can water get hold?"
         explanation:
-          de: Erst die Teilchen, dann ihr Zusammenhalt, dann die Beweglichkeit der Ladungen.
-          en: First the particles, then how they hold together, then whether charges can move.
+          de: "Was sich löst, leitet noch nicht: Dafür braucht es Ionen. Nicht jedes Salz löst sich gut. Was fest leitet, hat freie Elektronen, und ein solches Metall zerspringt nicht."
+          en: "Dissolving does not mean conducting: that needs ions. Not every salt dissolves well. What conducts as a solid has free electrons, and such a metal does not shatter."
         links:
           - title:
               {
@@ -338,6 +343,9 @@ blocks:
                 en: "Chemical bond (German Wikipedia, CC BY-SA 4.0)",
               }
             url: https://de.wikipedia.org/wiki/Chemische_Bindung
+          - title:
+              { de: "Magnesiumoxid (Wikipedia, CC BY-SA 4.0)", en: "Magnesium oxide (German Wikipedia, CC BY-SA 4.0)" }
+            url: https://de.wikipedia.org/wiki/Magnesiumoxid
       - type: text
         text:
           de: |

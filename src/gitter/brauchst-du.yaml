@@ -25,6 +25,52 @@ blocks:
 
         - **Atoms, ions and molecules:** I can tell atoms, ions and molecules apart and show with examples which particles a substance is made of.
         - **Metals and non-metals:** I can recognise metals, non-metals and borderline cases by their properties and their place in the periodic table.
+  - type: "text"
+    text:
+      de: |
+        **Atom, Ion, Molekül:** Ein **Atom** hat gleich viele Protonen (+) im Kern wie Elektronen (−) darum herum: Es
+        ist ungeladen. Bei einem **Ion** sind es verschieden viele, deshalb ist es geladen. In einem **Molekül** sind
+        mehrere Atome fest verbunden.
+
+        **Metall oder Nichtmetall?** Metalle glänzen, leiten Strom und lassen sich verformen. Sie stehen im
+        Periodensystem links und in der Mitte: Auch Eisen, Kupfer und Zink aus der Mitte sind Metalle. Nichtmetalle
+        stehen rechts oben, dazu kommt Wasserstoff.
+
+        **Das siehst du:** die Spalten am Rand des Periodensystems, ohne die Mitte. **Das bedienst du:** Tippe auf ein
+        Element, darunter steht, ob es ein Metall ist.
+      en: |
+        **Atom, ion, molecule:** an **atom** has as many protons (+) in its nucleus as electrons (−) around it: it has
+        no charge. In an **ion** the numbers differ, so it is charged. In a **molecule** several atoms are firmly
+        joined.
+
+        **Metal or non-metal?** Metals are shiny, conduct electricity and can be shaped. In the periodic table they are
+        on the left and in the middle: iron, copper and zinc from the middle are metals too. Non-metals are at the top
+        right, plus hydrogen.
+
+        **What you see:** the columns at the sides of the periodic table, without the middle. **What you use:** tap an
+        element, and below it says whether it is a metal.
+  - type: vue-component
+    component: PeriodensystemAnzeige
+    props:
+      elemente: { data: elemente }
+      sichten: [art]
+      nebengruppen: aus
+      texte:
+        tafel: { de: Periodensystem mit Metallen und Nichtmetallen, en: Periodic table with metals and non-metals }
+        hinweis: { de: Tippe auf ein Element., en: Tap an element. }
+        nummer: { de: Nummer, en: Number }
+        periode: { de: "Periode {n}", en: "period {n}" }
+        hauptgruppe: { de: "Hauptgruppe {n}", en: "main group {n}" }
+        nebengruppe: { de: Nebengruppe, en: transition group }
+        ohne: { de: ohne Wert, en: no value }
+        komma: { de: ",", en: "." }
+        metall: { de: Metall, en: metal }
+        nichtmetall: { de: Nichtmetall, en: non-metal }
+        grenzfall: { de: Halbmetall, en: metalloid }
+        unbekannt: { de: unbekannt, en: unknown }
+    nojs:
+      de: "Periodensystem: Metalle stehen links und in der Mitte, Nichtmetalle rechts oben, Wasserstoff links oben."
+      en: "Periodic table: metals are on the left and in the middle, non-metals at the top right, hydrogen at the top left."
   - type: "single-choice"
     id: "teilchenarten"
     text:
@@ -39,14 +85,14 @@ blocks:
           de: "Vergleiche die Zahl der positiven und der negativen Teile."
           en: "Compare the numbers of positive and negative parts."
       - text:
-          de: "Ein Atomkern mit 12 Protonen, darum 10 Elektronen"
+          de: "Ein Atomkern mit 12 Protonen, um ihn herum 10 Elektronen"
           en: "A nucleus with 12 protons, 10 electrons around it"
         correct: true
         info:
           de: "Zwei Protonen mehr als Elektronen: Das Teilchen ist geladen."
           en: "Two more protons than electrons: the particle is charged."
       - text:
-          de: "Ein Atomkern mit 10 Protonen, darum 10 Elektronen"
+          de: "Ein Atomkern mit 10 Protonen, um ihn herum 10 Elektronen"
           en: "A nucleus with 10 protons, 10 electrons around it"
         correct: false
         info:

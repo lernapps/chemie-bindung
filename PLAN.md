@@ -15,6 +15,8 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 - [x] Kapitel 3 `molekuele` gebaut (C-03 aus `vorgaben` neu kopiert, `src/data/elemente.yaml`). Offen: Lernenden- und
       Fachprüfung; ungeprüft: Ballonmodell, Münztropfen. Hinweis `prerequisites-in-order` bis `lewis-formeln` steht.
 - [x] Kapitel 1–4, zwei Schlussprüfungen (.vibe/pruefung/gesamt-*.md), Funde behoben, `selfAssessment` gesetzt.
+- [x] Lernprüfung (.vibe/lernpruefung.md): Funde behoben (.vibe/lernpruefung-behoben.md). Offen: Nachprüfung der
+      behobenen Stellen (Regeln, Nachtrag 3).
 - [ ] PR `work` → `main`.
 - [x] Kapitel 4 `eigenschaften` gebaut. Zweitquellen: Wikipedia „Chemische Bindung“, „Löslichkeit“, Wikibooks „Ionen,
       Salze“. Stoffwerte KCl, Stearinsäure, Saccharose (ohne GHS) aus Wikipedia. Ungeprüft: Beobachtungen der Versuche
@@ -29,10 +31,14 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
 - `ordering` und `matching` sagen bei Fehlern nur „Lies … noch einmal“.
 - C-02 `VersuchAnzeige` (#418) kennt keinen Vermutungsschritt und zeigt kein Ergebnis verdeckt; hier über doppelte
   Schritte („Strom ist aus. Rate.“) gelöst.
-- C-02 (Stand vorgaben cd9b24d) hat kein `ghs06` (auch nicht `ghs04`, `ghs09`). Auf `ionen-bilden` fehlen deshalb bei
-  Chlor Totenkopf (GHS06), Gasflasche (GHS04) und Umwelt (GHS09). Die Seite nennt die Lebensgefahr beim Einatmen und das
-  fehlende Totenkopf-Zeichen im Text. Nach dem Update der Komponente: `ghs06` ergänzen, Satz streichen. Die neuere
-  Kopiervorlage C-02 ist nicht übernommen.
+- C-02 `VersuchAnzeige` (vorgaben d63e769, neu übernommen: Zeichengröße, `ghs08`, Waage) kennt weiter kein `ghs06`
+  (auch nicht `ghs04`, `ghs09`). Auf `ionen-bilden` fehlen deshalb bei Chlor Totenkopf (GHS06), Gasflasche (GHS04) und
+  Umwelt (GHS09). Die Seite nennt die Lebensgefahr beim Einatmen und das fehlende Totenkopf-Zeichen im Text. Sobald die
+  Komponente `ghs06` kennt: ergänzen, Satz streichen.
+- `matching` kennt keine Rückmeldung je Ablenker; hier über `hint` und `explanation` gelöst.
+- Versuchsbilder in `VersuchAnzeige`, die sich beim Weiterklicken nicht sichtbar ändern (`ionen-bilden` Schritt 3,
+  Stoff X Schritte 1–5).
+- C-03 bei 360 px: in der Sicht `en` steht unter der Tafel eine lange Liste aller Werte.
 - Laufzeit: Text nach dem letzten Abschnitt steht unter jedem Schritt; hier in den Abschnitt `uebung` gelegt.
 - Laufzeit: `recap` ohne `recapTitles` zeigt rohe IDs; hier überall gesetzt.
 - C-03: Der Bau meldet, dass `elemente.hauptgruppe` nicht im Prop-Typ steht und abgeschnitten wird.
@@ -46,7 +52,7 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
   Wasserstrahl am Hahn, Ballon zieht Alukügelchen an.
 - Gefahren: RiSU nicht geöffnet; SDB Natrium zuletzt nicht erreichbar.
 - Lizenz der Sicherheitszeichen außer GHS07 (Commons antwortete 429).
-- „Magnesiumoxid kaum löslich“ (Quelle nicht geöffnet) und „Chips unter Stickstoff“ (ohne Quelle).
+- „Chips unter Stickstoff“ (ohne Quelle).
 - Ob Seitentexte Sätze aus den CC-BY-SA-Quellen übernehmen, nicht systematisch verglichen.
 - DOI 10.1021/ed077p1520 nur über Abstract (OpenAlex) und Titel (Crossref) geprüft.
 

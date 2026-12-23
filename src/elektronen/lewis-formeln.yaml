@@ -96,9 +96,16 @@ blocks:
           de: |
             So zeichnest du: Außenelektronen aller Atome zusammenzählen. Atome durch Striche verbinden. Die übrigen Paare
             verteilen, bis jedes Atom acht zählt (H: zwei). Reicht es nicht, wird aus freien Paaren eine Mehrfachbindung.
+
+            Beispiel Ethen C₂H₄: 4 + 4 + 4 × 1 = 12 Elektronen, also 6 Paare. Fünf Striche verbinden die Atome. Das
+            sechste Paar kommt an ein C-Atom. Dann zählt das andere C nur sechs. Deshalb wandert das Paar zwischen die
+            C-Atome: eine Doppelbindung.
           en: |
             How to draw one: add up the outer electrons of all atoms. Join the atoms with lines. Spread the remaining
             pairs until each atom counts eight (H: two). If that is not enough, lone pairs turn into a multiple bond.
+
+            Example ethene C₂H₄: 4 + 4 + 4 × 1 = 12 electrons, so 6 pairs. Five lines join the atoms. The sixth pair goes
+            to one C atom. Then the other C counts only six. So the pair moves between the C atoms: a double bond.
       - type: note
         title: { de: Merke, en: Remember }
         blocks:
@@ -197,9 +204,12 @@ blocks:
         distractors:
           - { de: "3 Striche, kein freies Paar", en: "3 lines, no lone pair" }
           - { de: "7 Striche, davon 6 freie Paare", en: "7 lines, 6 of them lone pairs" }
+        hint:
+          de: "Zähle alle Außenelektronen, H bringt eines mit. Die Hälfte davon sind die Striche. Wie viele davon verbinden Atome?"
+          en: "Add up all outer electrons; H brings one. Half of that is the number of lines. How many of them join atoms?"
         explanation:
-          de: H-Atome haben nie freie Paare. Die freien Paare sitzen an den anderen Atomen.
-          en: H atoms never have lone pairs. Lone pairs sit on the other atoms.
+          de: "Drei Striche ohne freies Paar passen zu NH₃ nicht, weil das Paar am N fehlt. Sieben Striche brauchen 14 Außenelektronen, keines dieser Moleküle hat so viele. H-Atome haben nie freie Paare."
+          en: "Three lines without a lone pair do not fit NH₃, because the pair on N is missing. Seven lines need 14 outer electrons, and none of these molecules has that many. H atoms never have lone pairs."
       - type: open-task
         id: wasserstoffperoxid-zeichnen
         task:

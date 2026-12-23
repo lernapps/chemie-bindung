@@ -1,7 +1,7 @@
 title: { de: Elektronenpaarbindung, en: Covalent bonding }
 description:
   de: Wie Nichtmetall-Atome Elektronenpaare teilen und Moleküle bilden.
-  en: How nonmetal atoms share pairs of electrons and form molecules.
+  en: How non-metal atoms share pairs of electrons and form molecules.
 competencies: [elektronenpaarbindung]
 blocks:
   - type: text
@@ -11,7 +11,7 @@ blocks:
         eine Schale wie ein **Edelgas** (acht Außenelektronen, bei Wasserstoff zwei). Beim Salz wandern dafür
         Elektronen.
       en: |
-        By the end you can explain why **nonmetal atoms** share pairs of electrons. You know already: atoms tend
+        By the end you can explain why **non-metal atoms** share pairs of electrons. You know already: atoms tend
         towards a shell like a **noble gas** (eight outer electrons, two for hydrogen). In salt, electrons move across
         for that.
   - type: section
@@ -144,7 +144,7 @@ blocks:
                 Nichtmetall-Atome teilen Elektronen, weil allen welche fehlen: Geteilte Paare füllen beide Schalen. Kein
                 Elektron wechselt ganz, deshalb entstehen keine Ionen.
               en: |
-                Nonmetal atoms share electrons because all of them are short of some: shared pairs fill both shells. No
+                Non-metal atoms share electrons because all of them are short of some: shared pairs fill both shells. No
                 electron moves over completely, so no ions form.
   - type: section
     id: uebung
@@ -170,12 +170,12 @@ blocks:
             correct: true
             info:
               de: Beide sind Nichtmetalle, beiden fehlen Elektronen.
-              en: Both are nonmetals and both are short of electrons.
+              en: Both are non-metals and both are short of electrons.
           - text: { de: Kalium und Chlor, en: Potassium and chlorine }
             correct: false
             info:
               de: Chlor teilt mit Chlor. Ist Kalium auch ein Nichtmetall?
-              en: Chlorine shares with chlorine. Is potassium a nonmetal too?
+              en: Chlorine shares with chlorine. Is potassium a non-metal too?
         explanation:
           de: Die Art der Elemente entscheidet, ob Elektronen wechseln oder geteilt werden.
           en: The kind of elements decides whether electrons move or are shared.
@@ -252,7 +252,7 @@ blocks:
             correct: false
             info:
               de: So läuft es zwischen Metall und Nichtmetall. Sind H und Cl so ein Paar?
-              en: That happens between a metal and a nonmetal. Are H and Cl such a pair?
+              en: That happens between a metal and a non-metal. Are H and Cl such a pair?
           - text: { de: Das H-Atom zählt zwei Elektronen., en: The H atom counts two electrons. }
             correct: true
             info:
