@@ -94,6 +94,8 @@ is needed to part them.
 
 - Exercise `gleiche-formel` (below)
 
+- Exercise `kraefte-ohne-bruecke` (below)
+
 **Why is water a liquid?** At room temperature the collisions are not enough to break all hydrogen bonds between
 the molecules. The molecules stay close and slide past one another.
 
@@ -107,7 +109,7 @@ the molecules. The molecules stay close and slide past one another.
   - ✗ Picture C – Which atom is this H bonded to? Is it strongly δ+ because of that?
   - ✓ Picture D – N has a lone pair and attracts the H of water.
 - Solution: Picture A; Picture D
-- Explanation: Check the H (bonded to O, N or F?) and the target (lone pair on O, N or F?).
+- Explanation: Check the H and the target.
 - Link: [../?via=tutor#bruecke-bild](../?via=tutor#bruecke-bild)
 
 ### Exercise sieden-was-trennt
@@ -115,8 +117,8 @@ the molecules. The molecules stay close and slide past one another.
 - Task: Water boils in a pot. What happens to the particles?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The O–H bonds break and hydrogen and oxygen form. – When steam condenses you get water again. So what stayed whole?
-  - ✗ The water molecules expand and get lighter. – Molecules do not change size. Does their distance change?
+  - ✗ The O–H bonds break and hydrogen and oxygen form. – Steam turns back into water. What stayed whole?
+  - ✗ The water molecules expand and get lighter. – Does their size change, or their distance?
   - ✓ The molecules tear free from each other and stay whole. – Only the forces between the molecules are overcome.
   - ✗ The hydrogen and oxygen ions separate. – Water consists of molecules, not of ions.
 - Solution: The molecules tear free from each other and stay whole.
@@ -128,19 +130,19 @@ the molecules. The molecules stay close and slide past one another.
 - Task: Substance and particles. Which explanation fits which observation?
 - Answer format: match each item on the left with one on the right
 - Solution: Methane is already a gas at −162 °C. – Only very weak forces act between the non-polar particles.; Water is a liquid. – Each particle can form several bridges to its neighbours.; Steam condenses to water. – Particles that stayed whole come together again.; Ammonia boils much higher than methane. – The N has a lone pair: hydrogen bonds form here too.
-- Explanation: The bonds inside the molecule stay whole on boiling, so they do not explain the difference. A single molecule is never liquid; only the substance made of very many is.
-- The app's hint: Ask: when something boils or condenses, does anything change inside the molecules, or only between them?
+- Explanation: Boiling parts molecules, not bonds. Only the substance is liquid, never a molecule.
+- The app's hint: On boiling, does something change inside or between the molecules?
 - Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)
 
 ### Exercise schwefelwasserstoff-kette
 
-- Task: Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.2). Which chain explains this?
+- Task: Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.20). Which chain explains this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The S–H bonds are weaker than O–H → they break with little heat → single atoms escape as a gas → low boiling temperature. – Bonds inside the molecule stay when boiling. Which forces are overcome?
+  - ✗ The S–H bonds are weaker than O–H → they break with little heat → single atoms escape as a gas → low boiling temperature. – Which forces does boiling overcome?
   - ✓ S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature. – The electronegativity of S is close to that of H.
-  - ✗ H₂S molecules are heavier than water molecules → they have more momentum in collisions → they break loose more easily → low boiling temperature. – Heavier particles do not fly off more easily. Compare the attraction.
-  - ✗ H₂S is bent, so the partial charges cancel → it is not a dipole → no forces act between the molecules → low boiling temperature. – Even non-polar molecules attract each other. There are always forces.
+  - ✗ H₂S molecules are heavier than water molecules → they have more momentum in collisions → they break loose more easily → low boiling temperature. – Compare the attraction.
+  - ✗ H₂S is bent, so the partial charges cancel → it is not a dipole → no forces act between the molecules → low boiling temperature. – Even non-polar molecules attract each other.
 - Solution: S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature.
 - Explanation: Compare the partial charges first, then the kind of attraction.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
@@ -155,5 +157,18 @@ the molecules. The molecules stay close and slide past one another.
   - ✗ Ethanol has the heavier molecules. So much stronger Van der Waals forces act in it. – Compare the formulas: do the molecules differ in mass?
   - ✗ In ethanol the bonds inside the molecule are stronger. So boiling it needs more heat. – What comes apart on boiling: atoms or whole molecules?
 - Solution: Only ethanol has an H on the O. So its molecules form hydrogen bonds with each other.
-- Explanation: Same atoms, joined differently: where the H sits decides the forces between the molecules.
+- Explanation: Where the H sits decides the forces.
 - Link: [../?via=tutor#gleiche-formel](../?via=tutor#gleiche-formel)
+
+### Exercise kraefte-ohne-bruecke
+
+- Task: Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane (non-polar) boils at −42 °C, ethanal of the same mass (dipole, all H on C) at 20 °C. What is correct?
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Br₂ is larger: stronger Van der Waals forces. – Large electron clouds shift more easily.
+  - ✗ The Br–Br bond is stronger than Cl–Cl. – What comes apart on boiling?
+  - ✓ In ethanal, dipole-dipole forces act in addition. – Plus and minus sides attract.
+  - ✗ Ethanal molecules form hydrogen bonds with each other. – What are its H atoms bonded to?
+- Solution: Br₂ is larger: stronger Van der Waals forces.; In ethanal, dipole-dipole forces act in addition.
+- Explanation: Check size, dipole and H on O, N or F.
+- Link: [../?via=tutor#kraefte-ohne-bruecke](../?via=tutor#kraefte-ohne-bruecke)

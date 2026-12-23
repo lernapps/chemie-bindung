@@ -47,8 +47,8 @@ Am Ende kannst du erklären, wie aus Atomen **Ionen** (geladene Teilchen) entste
 ### Das beobachtest du
 
 Alex darf zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
-lebensgefährlich. Natrium ätzt und entzündet sich mit Wasser. Das macht nur eine Fachkraft, nie du selbst. Auf
-der Chlorflasche steht auch das Totenkopf-Zeichen für Lebensgefahr; in der Anzeige unten fehlt es.
+lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
+macht nur eine Fachkraft, nie du selbst.
 
 Interaktiv: Versuch: Erhitztes Natrium, ein weiches Metall, verbrennt in gelbgrünem Chlor mit gelber Flamme. Es entsteht weißes Kochsalz.
 

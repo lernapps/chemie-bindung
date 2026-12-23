@@ -94,6 +94,8 @@ sie zu trennen.
 
 - Aufgabe `gleiche-formel` (unten)
 
+- Aufgabe `kraefte-ohne-bruecke` (unten)
+
 **Warum ist Wasser flüssig?** Bei Raumtemperatur reichen die Stöße nicht, um alle Wasserstoffbrücken zwischen
 den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten aneinander vorbei.
 
@@ -107,7 +109,7 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
   - ✗ Bild C – An welches Atom ist dieses H gebunden? Ist es dadurch stark δ+?
   - ✓ Bild D – N hat ein freies Paar und zieht das H von Wasser an.
 - Lösung: Bild A; Bild D
-- Erklärung: Prüfe das H (an O, N oder F?) und das Ziel (freies Paar an O, N oder F?).
+- Erklärung: Prüfe H und Ziel.
 - Link: [../?via=tutor#bruecke-bild](../?via=tutor#bruecke-bild)
 
 ### Aufgabe sieden-was-trennt
@@ -115,8 +117,8 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 - Aufgabe: In einem Topf siedet Wasser. Was passiert mit den Teilchen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die O–H-Bindungen brechen, es entstehen Wasserstoff und Sauerstoff. – Kondensiert Dampf, entsteht wieder Wasser. Was blieb also ganz?
-  - ✗ Die Wasser-Moleküle dehnen sich aus und werden leichter. – Moleküle verändern ihre Größe nicht. Ändert sich ihr Abstand?
+  - ✗ Die O–H-Bindungen brechen, es entstehen Wasserstoff und Sauerstoff. – Dampf wird wieder Wasser. Was blieb ganz?
+  - ✗ Die Wasser-Moleküle dehnen sich aus und werden leichter. – Ändert sich ihre Größe oder ihr Abstand?
   - ✓ Die Moleküle reißen sich voneinander los und bleiben selbst ganz. – Nur die Kräfte zwischen den Molekülen werden überwunden.
   - ✗ Die Ionen Wasserstoff und Sauerstoff trennen sich. – Wasser besteht aus Molekülen, nicht aus Ionen.
 - Lösung: Die Moleküle reißen sich voneinander los und bleiben selbst ganz.
@@ -128,19 +130,19 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
 - Aufgabe: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Methan ist schon bei −162 °C gasförmig. – Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.; Wasser ist flüssig. – Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.; Wasserdampf kondensiert zu Wasser. – Teilchen, die ganz geblieben sind, finden wieder zueinander.; Ammoniak siedet viel höher als Methan. – Am N sitzt ein freies Paar: Auch hier entstehen Wasserstoffbrücken.
-- Erklärung: Die Bindungen im Molekül bleiben beim Sieden ganz, sie erklären den Unterschied nicht. Ein einzelnes Molekül ist nie flüssig, erst der Stoff aus sehr vielen.
-- Tipp der App: Frage: Ändert sich beim Sieden oder Kondensieren etwas in den Molekülen oder nur zwischen ihnen?
+- Erklärung: Sieden trennt Moleküle, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül.
+- Tipp der App: Ändert sich beim Sieden etwas in oder zwischen den Molekülen?
 - Link: [../?via=tutor#kraft-zuordnen](../?via=tutor#kraft-zuordnen)
 
 ### Aufgabe schwefelwasserstoff-kette
 
-- Aufgabe: Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,2). Welche Kette erklärt das?
+- Aufgabe: Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,20). Welche Kette erklärt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die S–H-Bindungen sind schwächer als O–H → sie brechen schon bei wenig Wärme → einzelne Atome entweichen als Gas → niedrige Siedetemperatur. – Beim Sieden bleiben die Bindungen im Molekül. Welche Kräfte werden überwunden?
+  - ✗ Die S–H-Bindungen sind schwächer als O–H → sie brechen schon bei wenig Wärme → einzelne Atome entweichen als Gas → niedrige Siedetemperatur. – Welche Kräfte überwindet Sieden?
   - ✓ S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur. – Die Elektronegativität von S liegt nahe bei der von H.
-  - ✗ H₂S-Moleküle sind schwerer als Wasser-Moleküle → sie haben beim Stoßen mehr Schwung → sie reißen sich leichter los → niedrige Siedetemperatur. – Schwerere Teilchen fliegen nicht leichter davon. Vergleiche die Anziehung.
-  - ✗ H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur. – Auch unpolare Moleküle ziehen sich an. Ganz ohne Kräfte geht es nicht.
+  - ✗ H₂S-Moleküle sind schwerer als Wasser-Moleküle → sie haben beim Stoßen mehr Schwung → sie reißen sich leichter los → niedrige Siedetemperatur. – Vergleiche die Anziehung.
+  - ✗ H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur. – Auch unpolare Moleküle ziehen sich an.
 - Lösung: S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur.
 - Erklärung: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
 - Link: [../?via=tutor#schwefelwasserstoff-kette](../?via=tutor#schwefelwasserstoff-kette)
@@ -155,5 +157,18 @@ den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten ane
   - ✗ Ethanol hat die schwereren Moleküle. Darum wirken bei ihm viel stärkere Van-der-Waals-Kräfte. – Vergleiche die Formeln: Unterscheiden sich die Moleküle im Gewicht?
   - ✗ Bei Ethanol sind die Bindungen im Molekül fester. Darum braucht sein Sieden mehr Wärme. – Was trennt sich beim Sieden: Atome oder ganze Moleküle?
 - Lösung: Nur bei Ethanol hängt ein H am O. Darum bilden seine Moleküle untereinander Wasserstoffbrücken.
-- Erklärung: Gleiche Atome, anders verbunden: Wo das H sitzt, entscheidet über die Kräfte zwischen den Molekülen.
+- Erklärung: Wo das H sitzt, entscheidet über die Kräfte.
 - Link: [../?via=tutor#gleiche-formel](../?via=tutor#gleiche-formel)
+
+### Aufgabe kraefte-ohne-bruecke
+
+- Aufgabe: Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan (unpolar) siedet bei −42 °C, das gleich schwere Ethanal (Dipol, alle H am C) bei 20 °C. Was stimmt?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Br₂ ist größer: stärkere Van-der-Waals-Kräfte. – Große Elektronenhüllen verschieben sich leichter.
+  - ✗ Die Br–Br-Bindung ist fester als Cl–Cl. – Was trennt sich beim Sieden?
+  - ✓ Bei Ethanal wirken zusätzlich Dipol-Dipol-Kräfte. – Plus- und Minusseiten ziehen sich an.
+  - ✗ Ethanal bildet untereinander Wasserstoffbrücken. – Woran hängen seine H?
+- Lösung: Br₂ ist größer: stärkere Van-der-Waals-Kräfte.; Bei Ethanal wirken zusätzlich Dipol-Dipol-Kräfte.
+- Erklärung: Prüfe Größe, Dipol und H an O, N oder F.
+- Link: [../?via=tutor#kraefte-ohne-bruecke](../?via=tutor#kraefte-ohne-bruecke)

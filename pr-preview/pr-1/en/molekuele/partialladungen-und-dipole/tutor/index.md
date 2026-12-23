@@ -64,15 +64,18 @@ with the model.
 **What you see:** a periodic table, each element has an electronegativity.
 **What you use:** tap an element, the number appears below. Compare O and H.
 
-Interactive: Periodic table: electronegativity grows to the right in a period and falls down a group. H has 2.2, C 2.55, N 3.04, O 3.44, Cl 3.16.
+Interactive: Periodic table: electronegativity grows to the right in a period and falls down a group. H has 2.20, C 2.55, N 3.04, O 3.44, Cl 3.16.
 
 If the difference is larger than about 0.4, one atom draws the electrons closer: the bond is **polar**. That
 atom carries a small **partial charge** δ− (delta minus), the other δ+. This is much less than the charge of
 an ion. Between C and H (0.35) the bond counts as non-polar.
 
+The 0.4 is only a rule of thumb, and the change to ions is gradual: if the difference is very large, as with
+sodium and chlorine (2.23), the electron moves over almost completely. Then ions form, as in table salt.
+
 In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon dioxide.
 
-Interactive: Picture: water with O (3.4) δ− and two H (2.2) δ+.
+Interactive: Picture: water with O (3.44) δ− and two H (2.20) δ+.
 
 Interactive: Picture: CO₂ is straight. Both O are δ−, C is δ+. The charges balance out.
 

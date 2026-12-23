@@ -49,8 +49,6 @@ Alex is curious: sugar and table salt (sodium chloride) look alike. What happens
 
 Interactive: Experiment: heated sugar quickly melts and turns brown. Table salt stays solid in the same flame.
 
-**Substance:** table salt melts only at 801 °C (melting temperature). So its particles hold together very tightly. How?
-
 ### How to explain it
 
 Table salt is made of sodium ions Na⁺ and chloride ions Cl⁻. Alex imagines being so small that four ions lie there like marbles. That is what the bonding kit is for.

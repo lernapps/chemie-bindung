@@ -64,16 +64,19 @@ tragen, prüfst du im Modell.
 **Das siehst du:** ein Periodensystem, jedes Element hat eine Elektronegativität.
 **Das bedienst du:** Tippe auf ein Element, darunter steht die Zahl. Vergleiche O und H.
 
-Interaktiv: Periodensystem: Die Elektronegativität wächst in einer Periode nach rechts und sinkt in einer Gruppe nach unten. H hat 2,2, C 2,55, N 3,04, O 3,44, Cl 3,16.
+Interaktiv: Periodensystem: Die Elektronegativität wächst in einer Periode nach rechts und sinkt in einer Gruppe nach unten. H hat 2,20, C 2,55, N 3,04, O 3,44, Cl 3,16.
 
 Ist der Unterschied größer als etwa 0,4, zieht ein Atom die Elektronen näher zu sich: Die Bindung ist
 **polar**. Dieses Atom trägt eine kleine **Teilladung** (Fachwort: **Partialladung**) δ− (delta minus), das andere δ+. Das ist viel
 weniger als die Ladung eines Ions. Zwischen C und H (0,35) gilt die Bindung als unpolar.
 
+Die 0,4 sind nur eine Faustregel, und der Übergang zu Ionen ist fließend: Ist der Unterschied sehr groß, wie
+bei Natrium und Chlor (2,23), geht das Elektron fast ganz hinüber. Dann entstehen Ionen, wie im Kochsalz.
+
 Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
 Kohlenstoffdioxid.
 
-Interaktiv: Bild: Wasser mit O (3,4) δ− und zwei H (2,2) δ+.
+Interaktiv: Bild: Wasser mit O (3,44) δ− und zwei H (2,20) δ+.
 
 Interaktiv: Bild: CO₂ ist gerade. Beide O sind δ−, C ist δ+. Die Ladungen gleichen sich aus.
 

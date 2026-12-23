@@ -47,8 +47,8 @@ electrons in the outermost shell of an atom.
 ### What you observe
 
 Alex may watch: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
-can kill. Sodium is corrosive and catches fire with water. Only a trained person does this, never you. The
-chlorine cylinder also carries the skull and crossbones for danger to life; the display below lacks it.
+can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
+trained person does this, never you.
 
 Interactive: Experiment: heated sodium, a soft metal, burns in yellow-green chlorine with a yellow flame. White table salt forms.
 

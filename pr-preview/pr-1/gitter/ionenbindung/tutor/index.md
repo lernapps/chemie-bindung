@@ -49,8 +49,6 @@ Alex ist neugierig: Zucker und Kochsalz (Natriumchlorid) sehen ähnlich aus. Was
 
 Interaktiv: Versuch: Erhitzter Zucker schmilzt schnell und wird braun. Kochsalz bleibt in derselben Flamme fest.
 
-**Stoff:** Kochsalz schmilzt erst bei 801 °C (Schmelztemperatur). Seine Teilchen halten also sehr fest zusammen. Womit?
-
 ### So erklärst du es
 
 Kochsalz besteht aus Natrium-Ionen Na⁺ und Chlorid-Ionen Cl⁻. Alex stellt sich vor, so klein zu werden, dass vier Ionen wie Murmeln vor der Nase liegen. Dafür gibt es den Bindungsbaukasten.
