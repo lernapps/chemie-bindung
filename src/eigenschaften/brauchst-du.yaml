@@ -1,5 +1,9 @@
 title: { de: Das brauchst du hier, en: What you need here }
 recap: chemie/stoffeigenschaften-beschreiben
+recapTitles:
+  chemie/stoffeigenschaften-beschreiben:
+    de: "Stoffeigenschaften beschreiben"
+    en: "Describing properties of substances"
 blocks:
   - type: text
     text:

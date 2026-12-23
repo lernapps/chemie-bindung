@@ -22,24 +22,26 @@ blocks:
         text:
           de: |
             Alex knotet Luftballons an einem Punkt zusammen und lässt sie los. Rate zuerst: Liegen vier Ballons flach
-            wie ein Kreuz? Probiere es selbst und sieh dann auf das Bild.
+            wie ein Kreuz? Probiere es selbst. Das Bild dazu kommt
+            bei der Erklärung.
           en: |
             Alex ties balloons together at one point and lets go. Guess first: do four balloons lie flat like a cross?
-            Try it yourself, then look at the picture.
+            Try it yourself. The picture comes with the
+            explanation.
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
       - type: figure
         image: images/molekuele-ballons.svg
         alt:
           de: Zusammengeknotete Ballons. Zwei liegen in einer Linie, drei bilden ein Dreieck, vier zeigen räumlich in vier Richtungen, einer nach vorn.
           en: Balloons tied together. Two lie in a line, three form a triangle, four point in four directions in space, one towards you.
         caption:
-          de: "**Stoff:** Zwei, drei und vier Ballons. Vier liegen nicht flach: Sie zeigen in die Ecken einer Pyramide."
-          en: "**Substance:** two, three and four balloons. Four do not lie flat: they point to the corners of a pyramid."
+          de: "**Stoff:** Zwei, drei und vier Ballons. Vier liegen nicht flach: Sie zeigen in vier Richtungen des Raums."
+          en: "**Substance:** two, three and four balloons. Four do not lie flat: they point in four directions in space."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
-  - type: section
-    id: erklaeren
-    title: { de: So erklärst du es, en: How to explain it }
-    blocks:
       - type: definition
         term: { de: Elektronenpaar-Abstoßung, en: Electron pair repulsion }
         explanation:
@@ -50,14 +52,16 @@ blocks:
           de: |
             Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie alle
             negativ geladen sind. Ein Doppel- oder Dreifachstrich zählt dabei wie ein Bereich. Vier Bereiche zeigen in
-            die Ecken eines **Tetraeders** (Pyramide aus vier Dreiecken).
+            die Ecken eines **Tetraeders** (ein Körper mit vier Ecken und vier dreieckigen Flächen). Bei 3 Bindungen und
+            1 freien Paar bilden die Atome eine **flache Pyramide** mit dreieckigem Boden.
 
             **Das siehst du:** ein Methan-Molekül CH₄. **Das bedienst du:** Die Pfeile ← → ↑ ↓ drehen es (auch mit den
             Pfeiltasten oder durch Ziehen), *Zurücksetzen* stellt den Anfang her.
           en: |
             The balloons need room, so they avoid each other. Electron pairs do the same because they are all
             negatively charged. A double or triple line counts as one region. Four regions point to the corners of a
-            **tetrahedron** (a pyramid of four triangles).
+            **tetrahedron** (a solid with four corners and four triangular faces). With 3 bonds and 1 lone pair the atoms
+            form a **shallow pyramid** with a triangular base.
 
             **What you see:** a methane molecule CH₄. **What you use:** the arrows ← → ↑ ↓ turn it (also arrow keys or
             dragging), *Reset* restores the start.
@@ -130,18 +134,18 @@ blocks:
       - type: single-choice
         id: ammoniak-form
         text:
-          de: Im Ammoniak NH₃ trägt das N-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
-          en: In ammonia NH₃ the N atom has three bonds and one lone pair. What shape is the molecule?
+          de: Phosphor steht unter Stickstoff. In PH₃ trägt das P-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
+          en: Phosphorus stands below nitrogen. In PH₃ the P atom has three bonds and one lone pair. What shape is the molecule?
         options:
-          - text: { de: "Ein flaches Dreieck, das N sitzt in der Mitte.", en: "A flat triangle with N in the middle." }
+          - text: { de: "Ein flaches Dreieck, das P sitzt in der Mitte.", en: "A flat triangle with P in the middle." }
             correct: false
             info:
               de: So sähe es ohne das freie Paar aus. Braucht es keinen Platz?
               en: That would be the shape without the lone pair. Does it need no room?
           - text:
               {
-                de: "Eine flache Pyramide: Das N sitzt über den drei H-Atomen.",
-                en: "A shallow pyramid: N sits above the three H atoms.",
+                de: "Eine flache Pyramide: Das P sitzt über den drei H-Atomen.",
+                en: "A shallow pyramid: P sits above the three H atoms.",
               }
             correct: true
             info:
@@ -171,8 +175,8 @@ blocks:
       - type: number
         id: bereiche-zaehlen
         text:
-          de: Schwefel steht unter Sauerstoff. Im Molekül H₂S hat das S-Atom zwei Bindungen und zwei freie Paare. Wie viele Bereiche stoßen sich um das S-Atom ab?
-          en: Sulfur stands below oxygen. In H₂S the S atom has two bonds and two lone pairs. How many regions around the S atom repel each other?
+          de: Ein S-Atom hat 6 Außenelektronen und bindet im Molekül H₂S zwei H-Atome. Wie viele Bereiche stoßen sich um das S-Atom ab?
+          en: An S atom has 6 outer electrons and binds two H atoms in H₂S. How many regions around the S atom repel each other?
         answer: 4
         tolerance: 0
         mistakes:
@@ -186,8 +190,8 @@ blocks:
               en: You are counting electrons. A pair takes only one region.
           - answer: 6
             message:
-              de: Zähle jedes Paar nur einmal, eine Bindung ist ein Bereich.
-              en: Count each pair only once; one bond is one region.
+              de: Zwei der sechs Elektronen stecken in Bindungen. Wie viele Paare bilden die übrigen?
+              en: Two of the six electrons are used in bonds. How many pairs do the others make?
         hint:
           de: Ein Bereich ist eine Bindung oder ein freies Paar.
           en: A region is one bond or one lone pair.
@@ -239,7 +243,7 @@ blocks:
           - left: { de: "4 Bindungen, 0 freie Paare", en: "4 bonds, 0 lone pairs" }
             right: { de: Tetraeder, en: Tetrahedron }
           - left: { de: "3 Bindungen, 1 freies Paar", en: "3 bonds, 1 lone pair" }
-            right: { de: Dreiseitige Pyramide, en: Triangular pyramid }
+            right: { de: Flache Pyramide, en: Shallow pyramid }
           - left: { de: "2 Bindungen, 2 freie Paare", en: "2 bonds, 2 lone pairs" }
             right: { de: Gewinkelt, en: Bent }
           - left: { de: "2 Doppelbindungen, 0 freie Paare", en: "2 double bonds, 0 lone pairs" }
@@ -250,7 +254,7 @@ blocks:
         explanation:
           de: Erst die Bereiche, dann die Atome.
           en: First the regions, then the atoms.
-  - type: text
-    text:
-      de: Jetzt kennst du die Form. Zieht jedes Atom die Elektronen gleich stark an? Davon hängt ab, wie das Wasser-Molekül auf andere wirkt.
-      en: Now you know the shape. Does every atom pull the electrons equally hard? That decides how a water molecule acts on others.
+      - type: text
+        text:
+          de: Jetzt kennst du die Form. Zieht jedes Atom die Elektronen gleich stark an? Davon hängt ab, wie das Wasser-Molekül auf andere wirkt.
+          en: Now you know the shape. Does every atom pull the electrons equally hard? That decides how a water molecule acts on others.

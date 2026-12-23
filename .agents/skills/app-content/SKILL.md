@@ -64,7 +64,7 @@ Order on a page:
 3. Section `erklaeren` („So erklärst du es“ / "How to explain it"): `definition`, then model (Bindungsbaukasten), then
    a `note` „Merke“ that adds nothing new.
 4. Section `uebung` („Übung“ / "Practice"): 4–5 exercises, at least three kinds, easy → transfer.
-5. `text`: answer is linked to the next page (outlook). The chapter's last page answers its substance question
+5. `text`, last block inside `uebung`: the answer is linked to the next page (outlook). The chapter's last page answers its substance question
    (salt brittle, metal formable, water liquid).
 
 Limits: 350 words to read, 350 in tasks and feedback per page; at most 4 text blocks in a row.
@@ -159,10 +159,13 @@ Name global sources in `sources` of `src/app.yaml` only by asking the coordinato
 
 1. Read PLAN.md "Kapitel parallel bauen": change only your chapter's files and its entry in `chapters`.
 2. `src/<chapter>/chapter.yaml` (`title`, `pages`), recap page, one page per competency after the pattern.
-3. `npx vp build` after each page; before each commit `npx vp check --fix` and `npx --no -- lernapps check`.
-4. Look at each page: `npx --no -- lernapps screenshots --desktop` (writes `screenshots/`, do not commit it), and
+3. Put 2 of each new page's exercises into `selfAssessment` of `chapter.yaml` (clear without the page; skill
+   `lernapps-explainer-self-assessment`).
+4. `npx vp build` after each page; before each commit `npx vp check --fix` and `npx --no -- lernapps check`.
+5. Look at each page: `npx --no -- lernapps screenshots --desktop` (writes `screenshots/`, do not commit it), and
    click through components and exercises.
-5. Once `ionenbindung` exists, the hint `prerequisites-in-order` of `ionengitter` is gone.
+6. The closing `text` of a page belongs at the end of the section `uebung`: outside a section it shows under every step.
+   A result the learner should guess first stands in a later section or experiment step.
 
 ## Rules learned from mistakes
 

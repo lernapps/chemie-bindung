@@ -2,3 +2,13 @@ title:
   de: Moleküle im Raum und ihre Kräfte
   en: Molecules in space and the forces between them
 pages: [brauchst-du, raeumliche-struktur-von-molekuelen, partialladungen-und-dipole, wechselwirkungen-zwischen-teilchen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /molekuele/raeumliche-struktur-von-molekuelen/#ammoniak-form
+        - /molekuele/raeumliche-struktur-von-molekuelen/#bereiche-zaehlen
+        - /molekuele/partialladungen-und-dipole/#ammoniak-ladung
+    - exercises:
+        - /molekuele/partialladungen-und-dipole/#welche-dipole
+        - /molekuele/wechselwirkungen-zwischen-teilchen/#bruecke-bild
+        - /molekuele/wechselwirkungen-zwischen-teilchen/#schwefelwasserstoff-kette

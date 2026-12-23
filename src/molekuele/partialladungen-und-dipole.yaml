@@ -20,10 +20,16 @@ blocks:
         text:
           de: |
             Alex reibt einen Luftballon an den Haaren und hält ihn neben einen dünnen Wasserstrahl. Rate zuerst:
-            Passiert etwas? Probiere es selbst am Wasserhahn.
+            Passiert etwas? Probiere es selbst am Wasserhahn. Das
+            Ergebnis steht bei der Erklärung.
           en: |
             Alex rubs a balloon on their hair and holds it next to a thin stream of water. Guess first: does anything
-            happen? Try it yourself at the tap.
+            happen? Try it yourself at the tap. The result is
+            shown with the explanation.
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
       - type: figure
         image: images/molekuele-wasserstrahl.svg
         alt:
@@ -46,10 +52,6 @@ blocks:
             sides. Researchers explain the bending mainly like this: the rod shifts charged particles (ions) in the
             water. So the drops themselves carry a charge and are attracted. Whether molecules carry charges, you check
             with the model.
-  - type: section
-    id: erklaeren
-    title: { de: So erklärst du es, en: How to explain it }
-    blocks:
       - type: definition
         term: { de: Elektronegativität, en: Electronegativity }
         explanation:
@@ -58,11 +60,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Das siehst du:** ein Periodensystem, die Zahl ist die Elektronegativität. **Das bedienst du:** Tippe auf
-            ein Element. Vergleiche O und H.
+            **Das siehst du:** ein Periodensystem, jedes Element hat eine Elektronegativität.
+            **Das bedienst du:** Tippe auf ein Element, darunter steht die Zahl. Vergleiche O und H.
           en: |
-            **What you see:** a periodic table, the number is the electronegativity. **What you use:** tap an element.
-            Compare O and H.
+            **What you see:** a periodic table, each element has an electronegativity.
+            **What you use:** tap an element, the number appears below. Compare O and H.
       - type: vue-component
         component: PeriodensystemAnzeige
         props:
@@ -97,13 +99,14 @@ blocks:
             **polar**. Dieses Atom trägt eine kleine **Teilladung** δ− (delta minus), das andere δ+. Das ist viel
             weniger als die Ladung eines Ions. Zwischen C und H (0,35) gilt die Bindung als unpolar.
 
-            Tippe zweimal weiter und vergleiche dann Wasser mit Kohlenstoffdioxid.
+            Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
+            Kohlenstoffdioxid.
           en: |
             If the difference is larger than about 0.4, one atom draws the electrons closer: the bond is **polar**. That
             atom carries a small **partial charge** δ− (delta minus), the other δ+. This is much less than the charge of
             an ion. Between C and H (0.35) the bond counts as non-polar.
 
-            Step on twice, then compare water with carbon dioxide.
+            In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon dioxide.
       - type: vue-component
         component: MolekuelAnzeige
         props:
@@ -173,11 +176,15 @@ blocks:
       - type: number
         id: unterschied-nh
         text:
-          de: Lies im Periodensystem ab. Wie groß ist der Unterschied der Elektronegativität zwischen N und H? Runde auf zwei Stellen.
+          de: Lies im Periodensystem ab. Wie groß ist der Unterschied der Elektronegativität zwischen N und H? Runde auf zwei Nachkommastellen.
           en: Read it in the periodic table. How big is the difference in electronegativity between N and H? Round to two decimals.
         answer: 0.84
         tolerance: 0.005
         mistakes:
+          - answer: 0.8
+            message:
+              de: Du hast zu grob gerundet. Gefragt sind zwei Nachkommastellen.
+              en: You rounded too much. The question asks for two decimals.
           - answer: 5.24
             message:
               de: Du hast die Werte addiert. Gefragt ist der Unterschied.
@@ -254,7 +261,7 @@ blocks:
             info:
               de: Polare Bindungen, doch ihre Wirkungen zeigen in entgegengesetzte Richtungen.
               en: Polar bonds, but their effects point in opposite directions.
-          - text: { de: "NH₃ (Pyramide)", en: "NH₃ (pyramid)" }
+          - text: { de: "NH₃ (flache Pyramide)", en: "NH₃ (shallow pyramid)" }
             correct: true
             info:
               de: Die H-Atome sitzen alle auf einer Seite.
@@ -270,39 +277,35 @@ blocks:
       - type: single-choice
         id: strahl-beweis
         text:
-          de: Alex sagt nach dem Versuch mit dem Ballon. „Damit ist bewiesen, dass Wasser-Moleküle Dipole sind.“ Was antwortest du?
-          en: After the balloon experiment Alex says, "This proves that water molecules are dipoles." What do you reply?
+          de: Alex hält den geriebenen Ballon neben ein Kügelchen aus Alufolie an einem Faden. Es wird angezogen. Alex sagt, damit sei bewiesen, dass Aluminium aus Dipol-Molekülen besteht. Was antwortest du?
+          en: Alex holds the rubbed balloon next to a small ball of aluminium foil on a thread. It is attracted. Alex says this proves that aluminium is made of dipole molecules. What do you reply?
         options:
-          - text:
-              {
-                de: "Stimmt: Nur Dipole können vom Ballon angezogen werden.",
-                en: "True: only dipoles can be attracted by the balloon.",
-              }
+          - text: { de: "Stimmt: Nur Dipole können angezogen werden.", en: "True: only dipoles can be attracted." }
             correct: false
             info:
-              de: Auch geladene Tropfen werden angezogen. Woher die Ladung kommt, prüfe im Text oben.
-              en: Charged drops are attracted too. Check above where their charge comes from.
+              de: Überlege, was sich in einem Metall alles bewegen kann.
+              en: Think about what can move inside a metal.
           - text:
               {
-                de: "Nicht allein: Die Ablenkung entsteht vor allem, weil die Tropfen geladen werden.",
-                en: "Not on its own: the bending comes mainly from the drops becoming charged.",
+                de: "Das folgt nicht: Ladungen im Stoff können sich verschieben, auch ganz ohne Moleküle.",
+                en: "That does not follow: charges in a substance can shift, even without any molecules.",
               }
             correct: true
             info:
-              de: Für die Dipole brauchst du Elektronegativität und Form.
-              en: For dipoles you need electronegativity and shape.
+              de: Eine Anziehung allein sagt nicht, aus welchen Teilchen der Stoff besteht.
+              en: Attraction alone does not tell which particles a substance is made of.
           - text:
               {
-                de: "Falsch: Wasser-Moleküle sind gar keine Dipole.",
-                en: "False: water molecules are not dipoles at all.",
+                de: "Stimmt: Der Ballon macht aus den Atomen Dipol-Moleküle.",
+                en: "True: the balloon turns the atoms into dipole molecules.",
               }
             correct: false
             info:
-              de: Prüfe Wasser mit Form und Elektronegativität noch einmal.
-              en: Check water again with shape and electronegativity.
+              de: Entstehen neue Bindungen, nur weil ein Ballon in der Nähe ist? Denk an das Metallgitter.
+              en: Do new bonds form just because a balloon is near? Think of the metal lattice.
         explanation:
-          de: Ein Versuch belegt nur, was er wirklich unterscheidet.
-          en: An experiment only shows what it can actually tell apart.
+          de: Ein Versuch belegt nur, was er wirklich unterscheidet. Das gilt auch für den Wasserstrahl.
+          en: An experiment only shows what it can actually tell apart. That holds for the water stream too.
         links:
           - title:
               {
@@ -310,7 +313,7 @@ blocks:
                 en: "Deflection of liquid streams (Ziaei-Moayyed et al. 2000)",
               }
             url: https://doi.org/10.1021/ed077p1520
-  - type: text
-    text:
-      de: Wasser-Moleküle haben eine δ−-Seite und δ+-Seiten. Was geschieht, wenn sie sich nahekommen?
-      en: Water molecules have a δ− side and δ+ sides. What happens when they come close?
+      - type: text
+        text:
+          de: Wasser-Moleküle haben eine δ−-Seite und δ+-Seiten. Was geschieht, wenn sie sich nahekommen?
+          en: Water molecules have a δ− side and δ+ sides. What happens when they come close?

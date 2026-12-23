@@ -2,3 +2,11 @@ title:
   de: Vom Bau zur Eigenschaft
   en: From structure to properties
 pages: [brauchst-du, bindungstypen-vergleichen, struktur-und-eigenschaften-verbinden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /eigenschaften/bindungstypen-vergleichen/#ionenstoffe-zaehlen
+        - /eigenschaften/bindungstypen-vergleichen/#hoch-kein-salz
+    - exercises:
+        - /eigenschaften/struktur-und-eigenschaften-verbinden/#loeslich-vorhersagen
+        - /eigenschaften/struktur-und-eigenschaften-verbinden/#bau-profil

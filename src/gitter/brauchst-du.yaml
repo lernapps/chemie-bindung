@@ -32,36 +32,36 @@ blocks:
       en: "Which of these particles is an ion?"
     options:
       - text:
-          de: "O₂"
-          en: "O₂"
+          de: "Zwei O-Atome, zusammen 16 Protonen und 16 Elektronen"
+          en: "Two O atoms, 16 protons and 16 electrons together"
         correct: false
         info:
-          de: "Zwei Atome hängen zusammen, aber eine Ladung trägt das Teilchen nicht."
-          en: "Two atoms are joined, but the particle carries no charge."
+          de: "Vergleiche die Zahl der positiven und der negativen Teile."
+          en: "Compare the numbers of positive and negative parts."
       - text:
-          de: "Mg²⁺"
-          en: "Mg²⁺"
+          de: "Ein Atomkern mit 12 Protonen, darum 10 Elektronen"
+          en: "A nucleus with 12 protons, 10 electrons around it"
         correct: true
         info:
-          de: "Das Zeichen 2+ zeigt eine Ladung."
-          en: "The sign 2+ shows a charge."
+          de: "Zwei Protonen mehr als Elektronen: Das Teilchen ist geladen."
+          en: "Two more protons than electrons: the particle is charged."
       - text:
-          de: "Ne"
-          en: "Ne"
+          de: "Ein Atomkern mit 10 Protonen, darum 10 Elektronen"
+          en: "A nucleus with 10 protons, 10 electrons around it"
         correct: false
         info:
-          de: "Ein einzelnes Atom ohne Ladungszeichen ist neutral."
-          en: "A single atom without a charge sign is neutral."
+          de: "Zähle Plus und Minus: Bleibt eine Ladung übrig?"
+          en: "Count plus and minus: is any charge left over?"
       - text:
-          de: "NH₃"
-          en: "NH₃"
+          de: "Ein N-Atom und drei H-Atome, zusammen 10 Protonen und 10 Elektronen"
+          en: "One N atom and three H atoms, 10 protons and 10 electrons together"
         correct: false
         info:
-          de: "Mehrere Atome ohne Ladungszeichen: Das ist ein neutrales Teilchen."
-          en: "Several atoms without a charge sign: this is a neutral particle."
+          de: "Viele Atome machen noch kein Ion. Vergleiche Protonen und Elektronen."
+          en: "Several atoms do not make an ion. Compare protons and electrons."
     explanation:
-      de: "Ein Ion erkennst du an seiner Ladung: hochgestellt steht + oder −."
-      en: "You recognise an ion by its charge: a raised + or −."
+      de: "Bei einem Ion ist die Zahl der Protonen nicht gleich der Zahl der Elektronen."
+      en: "In an ion the number of protons differs from the number of electrons."
   - type: "multiple-choice"
     id: "metalle"
     text:

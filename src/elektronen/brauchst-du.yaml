@@ -3,6 +3,10 @@ description:
   de: Außenelektronen und Edelgase kurz wiederholt.
   en: A short review of outer electrons and noble gases.
 recap: [chemie/reaktionen-mit-atommodell-vorhersagen]
+recapTitles:
+  chemie/reaktionen-mit-atommodell-vorhersagen:
+    de: "Reaktionen mit dem Atommodell vorhersagen"
+    en: "Predicting reactions with the atomic model"
 blocks:
   - type: text
     text:

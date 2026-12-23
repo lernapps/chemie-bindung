@@ -3,6 +3,10 @@ description:
   de: Trends im Periodensystem, die du für Moleküle im Raum brauchst.
   en: Periodic trends you need for molecules in space.
 recap: chemie/eigenschaften-im-periodensystem
+recapTitles:
+  chemie/eigenschaften-im-periodensystem:
+    de: "Trends im Periodensystem"
+    en: "Periodic trends"
 blocks:
   - type: text
     text:

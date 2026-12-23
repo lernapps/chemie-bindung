@@ -21,12 +21,12 @@ blocks:
       - type: text
         text:
           de: |
-            **Stoff:** Alex nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt darauf. Salz und Zucker
+            **Stoff:** Alex nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt, mit Schutzbrille, darauf. Salz und Zucker
             zerspringen, das Kupfer wird nur flacher. Zwei Stäbe an einer 6-V-Stromquelle zeigen: Durch das trockene
             Kupfer leuchtet die Lampe, durch trockenes Salz oder Zucker nicht. Jetzt wird erhitzt. Rate vor jedem
             Ergebnis, dann tippe auf **Nächster Schritt**.
           en: |
-            **Substance:** Alex takes table salt, a piece of copper and rock sugar and hits them. Salt and sugar
+            **Substance:** Alex takes table salt, a piece of copper and rock sugar and, wearing safety goggles, hits them. Salt and sugar
             shatter, the copper only gets flatter. Two rods on a 6 V power supply show: through dry copper the lamp
             lights up, through dry salt or sugar it does not. Now they are heated. Guess before each result, then press
             **Next step**.
@@ -230,10 +230,12 @@ blocks:
         text:
           de: |
             Zucker besteht aus Molekülen (C₁₂H₂₂O₁₁). In jedem halten Elektronenpaare die Atome fest zusammen. Zwischen
-            den Molekülen ist die Anziehung viel schwächer. Sieh sie dir am kleinen Wasser-Molekül an: *Annähern*.
+            den Molekülen ist die Anziehung viel schwächer. Braun wird Zucker, weil beim Erhitzen auch einige Moleküle
+            zerfallen. Sieh sie dir am kleinen Wasser-Molekül an: *Annähern*.
           en: |
             Sugar is made of molecules (C₁₂H₂₂O₁₁). Inside each one, electron pairs hold the atoms tightly together.
-            Between molecules the attraction is much weaker. Look at it with the small water molecule: *Bring closer*.
+            Between molecules the attraction is much weaker. Sugar turns brown because
+            some molecules break up as well when heated. Look at it with the small water molecule: *Bring closer*.
       - type: vue-component
         component: MolekuelAnzeige
         props:
@@ -271,7 +273,7 @@ blocks:
         rows:
           - [{ de: schmilzt, en: melts }, { de: hoch, en: high }, { de: hoch, en: high }, { de: tief, en: low }]
           - [{ de: Strom fest, en: solid }, { de: nein, en: "no" }, { de: ja, en: "yes" }, { de: nein, en: "no" }]
-          - [{ de: flüssig, en: molten }, { de: ja, en: "yes" }, { de: ja, en: "yes" }, { de: nein, en: "no" }]
+          - [{ de: Strom flüssig, en: molten }, { de: ja, en: "yes" }, { de: ja, en: "yes" }, { de: nein, en: "no" }]
           - [{ de: Schlag, en: blow }, { de: bricht, en: breaks }, { de: biegt, en: bends }, { de: bricht, en: breaks }]
           - [{ de: Wasser, en: water }, { de: oft gut, en: often }, { de: nein, en: "no" }, { de: teils, en: some }]
       - type: note
@@ -281,11 +283,11 @@ blocks:
             text:
               de: |
                 Ordne nach den Teilchen: Metall mit Nichtmetall bildet Ionen. Nur Metall bildet ein Metallgitter. Nur
-                Nichtmetalle bilden Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene Bindungsarten sie
+                Nichtmetalle bilden meist Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene Bindungsarten sie
                 teilen: Auch Kupfer schmilzt erst bei 1085 °C.
               en: |
                 Sort by the particles: a metal with a non-metal forms ions. Metals only form a metal lattice. Non-metals
-                only form molecules. One property alone is not enough, because different types of bonding share it: copper
+                only usually form molecules. One property alone is not enough, because different types of bonding share it: copper
                 too melts only at 1085 °C.
   - type: section
     id: uebung
@@ -321,8 +323,8 @@ blocks:
                 en: "Potassium gives electrons away. What forms then?",
               }
         explanation:
-          de: Moleküle entstehen, wenn nur Nichtmetall-Atome zusammenkommen.
-          en: Molecules form when only non-metal atoms come together.
+          de: Moleküle entstehen meist, wenn nur Nichtmetall-Atome zusammenkommen.
+          en: Molecules usually form when only non-metal atoms come together.
         links:
           - title:
               {
@@ -489,7 +491,12 @@ blocks:
         explanation:
           de: Strom braucht geladene Teilchen, die wandern können. Beim Schmelzen von Zucker müssen vor allem Moleküle voneinander los.
           en: A current needs charged particles that can move. Melting sugar mainly means that molecules come apart from each other.
-  - type: text
-    text:
-      de: Kannst du auch andersherum schließen, vom Bau auf die Eigenschaften? Das probierst du an einem unbekannten Stoff.
-      en: Can you also work the other way round, from structure to properties? You will try that with an unknown substance.
+        links:
+          - title: { de: "Ionen und Salze (Wikibooks)", en: "Ions and salts (German Wikibooks)" }
+            url: https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Ionen,_Salze,_F%C3%A4llungsreaktionen_und_Ionenbindung
+          - title: { de: "Intermolekulare Kräfte (Serlo)", en: "Intermolecular forces (Serlo, German)" }
+            url: https://de.serlo.org/chemie/128636/intermolekulare-kraefte
+      - type: text
+        text:
+          de: Kannst du auch andersherum schließen, vom Bau auf die Eigenschaften? Das probierst du an einem unbekannten Stoff.
+          en: Can you also work the other way round, from structure to properties? You will try that with an unknown substance.

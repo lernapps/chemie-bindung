@@ -1,4 +1,4 @@
-// Kopie: lernapps/anorganische-chemie 5e03f37, src/components/PeriodensystemAnzeige.ts (über vorgaben). Änderungen zuerst dort.
+// Kopie: lernapps/anorganische-chemie 4c823d3, src/components/PeriodensystemAnzeige.ts (über vorgaben cd9b24d). Änderungen zuerst dort.
 // C-03 Periodensystem (PeriodensystemAnzeige): Logik ohne Vue. Herkunft: lernapps/anorganische-chemie
 // (PeriodicTable.ts), Spezifikation lernapps/apps, Branch konzepte/chemie, C-03-periodensystem.md.
 // In sich geschlossen: Wer kopiert, nimmt PeriodensystemAnzeige.{vue,ts,test.ts} und src/data/elemente.yaml.
@@ -114,7 +114,9 @@ export function satz(element: Eintrag, sichten: readonly Sicht[], texte: Satztex
   const teile = [
     `${texte.nummer} ${element.nummer}`,
     texte.periode.replace("{n}", String(element.periode)),
-    roemisch === undefined ? texte.nebengruppe : texte.hauptgruppe.replace("{n}", roemisch),
+    roemisch === undefined
+      ? texte.nebengruppe
+      : texte.hauptgruppe.replace("{n}", roemisch).replace("{g}", String(element.gruppe)),
     artName(element.art, texte),
   ];
   const werte: string[] = [];

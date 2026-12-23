@@ -1,4 +1,4 @@
-<!-- Kopie: lernapps/anorganische-chemie 5e03f37, src/components/PeriodensystemAnzeige.vue (über vorgaben). Änderungen zuerst dort. -->
+<!-- Kopie: lernapps/anorganische-chemie 4c823d3, src/components/PeriodensystemAnzeige.vue (über vorgaben cd9b24d). Änderungen zuerst dort. -->
 <script setup lang="ts">
 // C-03 Periodensystem. Herkunft: lernapps/anorganische-chemie (PeriodicTable.vue), Spezifikation C-03.
 // Zeigt nur (kein `answer`). Schnittstelle: Props unten; Texte je Sprache; `nojs` am Block beschreibt das Bild.
@@ -76,6 +76,7 @@ const felder = new Map<string, HTMLButtonElement>();
 
 const gruppen = computed(() => spalten(alle.value));
 const gezeigt = computed(() => sichtbar(props.elemente, alle.value));
+const perioden = computed(() => [...new Set(gezeigt.value.map((e) => e.periode))].sort((a, b) => a - b));
 const alleElemente = computed(() => sichtbar(props.elemente, modus.value !== "aus"));
 const element = computed(() => props.elemente.find((e) => e.symbol === gewaehlt.value));
 const tabZiel = computed(() =>
@@ -187,18 +188,27 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
       :class="{ 'ps-alle': alle }"
       role="group"
       :aria-label="texte.tafel"
-      :style="{ gridTemplateColumns: `repeat(${gruppen.length}, minmax(0, 1fr))` }"
+      :tabindex="alle ? 0 : undefined"
+      :style="{ gridTemplateColumns: `1.1rem repeat(${gruppen.length}, minmax(var(--ps-spalte, 0px), 1fr))` }"
     >
       <div
         v-for="(gruppe, index) in gruppen"
         :key="gruppe"
         class="ps-kopf"
         aria-hidden="true"
-        :style="{ gridArea: `1 / ${index + 1}` }"
+        :style="{ gridArea: `1 / ${index + 2}` }"
       >
         <b v-if="HAUPTGRUPPEN[gruppe]">{{ HAUPTGRUPPEN[gruppe] }}</b>
         <span>{{ gruppe }}</span>
       </div>
+      <span
+        v-for="periode in perioden"
+        :key="periode"
+        class="ps-zeile"
+        aria-hidden="true"
+        :style="{ gridArea: `${periode + 1} / 1` }"
+        >{{ periode }}</span
+      >
       <button
         v-for="e in gezeigt"
         :key="e.symbol"
@@ -206,7 +216,7 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
         type="button"
         class="ps-feld"
         :class="sicht === 'en' ? '' : `ps-${e.art}`"
-        :style="{ gridArea: `${e.periode + 1} / ${gruppen.indexOf(e.gruppe) + 1}`, background: farbe(e), color: TEXT }"
+        :style="{ gridArea: `${e.periode + 1} / ${gruppen.indexOf(e.gruppe) + 2}`, background: farbe(e), color: TEXT }"
         :aria-pressed="gewaehlt === e.symbol"
         :tabindex="tabZiel === e.symbol ? 0 : -1"
         @click="gewaehlt = e.symbol"
@@ -303,6 +313,13 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
   line-height: 1.2;
   color: var(--page-muted);
 }
+.ps-zeile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6875rem;
+  color: var(--page-muted);
+}
 .ps-feld {
   position: relative;
   min-width: 0;
@@ -337,6 +354,7 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
   outline: 3px solid var(--page-text);
   outline-offset: 0;
 }
+.ps-tafel:focus-visible,
 .ps-radio:focus-visible,
 .ps-feld:focus-visible,
 .ps-liste select:focus-visible {
@@ -385,25 +403,11 @@ const setzeGruppen = (index: number) => (alle.value = index === 1);
     font-size: 0.875rem;
     overflow-wrap: anywhere;
   }
-  /* 18 columns: about 15px each. Thin gaps and borders, so that both letters of a symbol fit. */
+  /* 18 columns do not fit with readable symbols: the map scrolls sideways. The padding keeps outlines visible. */
   .ps-tafel.ps-alle {
-    gap: 1px;
-  }
-  .ps-alle .ps-feld {
-    min-height: 1.875rem;
-    border-width: 1px;
-    font-size: 0.5rem;
-    letter-spacing: -0.04em;
-    white-space: nowrap;
-  }
-  .ps-alle .ps-kopf {
-    font-size: 0.5rem;
-  }
-  /* A double border needs 3px: dotted instead, in the map and in its legend. */
-  .ps-alle .ps-feld.ps-grenzfall,
-  .ps-alle ~ .ps-legende .ps-grenzfall {
-    border-style: dotted;
-    border-width: 1px;
+    --ps-spalte: 2rem;
+    overflow-x: auto;
+    padding: 5px;
   }
   .ps-liste {
     display: block;

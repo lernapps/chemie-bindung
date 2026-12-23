@@ -80,10 +80,10 @@ blocks:
       - type: text
         text:
           de: |
-            **Stoff:** Dann schlägt Alex mit einem Hammer auf einen großen Salzkristall. Er verbiegt sich nicht. Er
+            **Stoff:** Dann schlägt Alex, mit Schutzbrille, mit einem Hammer auf einen großen Salzkristall. Er verbiegt sich nicht. Er
             zerspringt in Stücke mit glatten Flächen. Einen solchen Stoff nennt man **spröde**.
           en: |
-            **Substance:** Then Alex hits a large salt crystal with a hammer. It does not bend. It shatters into pieces
+            **Substance:** Then Alex, wearing safety goggles, hits a large salt crystal with a hammer. It does not bend. It shatters into pieces
             with flat faces. A substance like this is called **brittle**.
   - type: section
     id: erklaeren
@@ -102,13 +102,11 @@ blocks:
 
             **Das siehst du:** Kugeln mit Na⁺ und Cl⁻. **Das bedienst du:** *Ordnen* bringt die Ionen an ihre Plätze,
             *Weiterdenken in 3D* ergänzt, was vor und hinter dem Bild liegt. Prüfe: Welche Nachbarn hat ein Na⁺?
-            Ein Na⁺ ist kleiner als ein Cl⁻, weil seine Elektronenhülle eine Schale weniger hat.
           en: |
             Alex imagines being so small that each ion lies there like a marble. The bonding kit helps with that.
 
             **What you see:** balls marked Na⁺ and Cl⁻. **What you use:** *Order them* puts the ions in their places,
             *Think in 3D* adds what lies in front of and behind the picture. Check: which neighbours does an Na⁺ have?
-            An Na⁺ is smaller than a Cl⁻ because its electron cloud has one shell fewer.
       - type: vue-component
         component: IonengitterAnzeige
         props:
@@ -173,12 +171,12 @@ blocks:
         text:
           de: |
             Strom fließt nur, wenn geladene Teilchen wandern können. Im festen Salz sitzen die Ionen
-            an ihren Plätzen. Im Wasser löst sich das Gitter auf, die Ionen wandern frei zu den Metallstäben. Reines
+            an ihren Plätzen. Im Wasser löst sich das Gitter auf, die Ionen sind frei beweglich. Reines
             Wasser enthält fast keine Ionen. Auch geschmolzenes Salz, die **Schmelze**, leitet: Auch dort sind die Ionen
             beweglich.
           en: |
             And the experiment? A current flows only if charged particles can move. In solid salt the ions stay in
-            their places. In water the lattice breaks up and the ions move freely to the metal rods. Pure water
+            their places. In water the lattice breaks up and the ions can move freely. Pure water
             contains hardly any ions. Molten salt, the **melt**, conducts too: there the ions can also move.
       - type: note
         title: { de: Merke, en: Remember }
@@ -314,8 +312,8 @@ blocks:
       - type: multiple-choice
         id: kaliumchlorid-leitet
         text:
-          de: Kaliumchlorid bildet wie Kochsalz ein Ionengitter. In welchen Proben leuchtet die Lampe?
-          en: Like table salt, potassium chloride forms an ionic lattice. In which samples does the lamp light up?
+          de: Kaliumchlorid bildet wie Kochsalz ein Ionengitter. In welchen dieser Proben leuchtet die Lampe? Eine ist zum Vergleich kein Kaliumchlorid.
+          en: Like table salt, potassium chloride forms an ionic lattice. In which of these samples does the lamp light up? One, for comparison, is not potassium chloride.
         options:
           - text:
               de: "Pulver, in Öl verrührt. Es löst sich darin nicht."
@@ -387,7 +385,7 @@ blocks:
         explanation:
           de: Was du am Stoff siehst, erklärst du mit Anordnung und Beweglichkeit der Teilchen.
           en: You explain what you see in the substance with how its particles are arranged and whether they can move.
-  - type: text
-    text:
-      de: Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmäßig aufgebaut. Was ist bei ihnen anders? Das klärt die Metallbindung.
-      en: A copper wire bends without breaking. Metals are also built regularly. What is different about them? Metallic bonding answers that.
+      - type: text
+        text:
+          de: Ein Kupferdraht lässt sich biegen, ohne zu brechen. Auch Metalle sind regelmäßig aufgebaut. Was ist bei ihnen anders? Das klärt die Metallbindung.
+          en: A copper wire bends without breaking. Metals are also built regularly. What is different about them? Metallic bonding answers that.

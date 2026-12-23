@@ -29,24 +29,23 @@ blocks:
       - type: table
         caption:
           {
-            de: "Steckbriefe. °C: Schmelztemperatur. Strom: leitet als Feststoff.",
-            en: "Fact files. °C: melting temperature. Current: conducts as a solid.",
+            de: "Steckbriefe. °C: Schmelztemperatur. *: zersetzt sich dabei.",
+            en: "Fact files. °C: melting temperature. *: decomposes.",
           }
         rowHeaders: true
         header:
           - { de: Stoff, en: Substance }
           - { de: "in °C", en: "in °C" }
           - { de: Wasser, en: Water }
-          - { de: Strom, en: Current }
         rows:
-          - [{ de: Kochsalz, en: Salt }, { de: "801", en: "801" }, { de: gut, en: well }, { de: nein, en: "no" }]
-          - [{ de: Zucker, en: Sugar }, { de: "185", en: "185" }, { de: gut, en: well }, { de: nein, en: "no" }]
-          - [{ de: Stearin, en: Stearic }, { de: "69", en: "69" }, { de: kaum, en: hardly }, { de: nein, en: "no" }]
-          - [{ de: Kupfer, en: Copper }, { de: "1085", en: "1085" }, { de: nicht, en: "no" }, { de: ja, en: "yes" }]
+          - [{ de: Kochsalz, en: Salt }, { de: "801", en: "801" }, { de: gut, en: well }]
+          - [{ de: Zucker, en: Sugar }, { de: "185*", en: "185*" }, { de: gut, en: well }]
+          - [{ de: Stearinsäure, en: Stearic acid }, { de: "69", en: "69" }, { de: kaum, en: hardly }]
+          - [{ de: Kupfer, en: Copper }, { de: "1085", en: "1085" }, { de: nicht, en: "no" }]
       - type: text
         text:
-          de: "Zucker wird beim Schmelzen braun. Kochsalz leitet gelöst oder geschmolzen, Zucker nie. Stearin steht für Stearinsäure."
-          en: "Sugar turns brown when it melts. Salt conducts when dissolved or molten, sugar never. Stearic stands for stearic acid."
+          de: "Zucker wird beim Schmelzen braun, weil dabei auch einige Moleküle zerfallen. Als Feststoff leitet nur Kupfer den Strom. Kochsalz leitet gelöst oder geschmolzen, Zucker nie."
+          en: "Sugar turns brown when it melts because some molecules break up as well. As a solid only copper conducts. Salt conducts when dissolved or molten, sugar never."
   - type: section
     id: erklaeren
     title: { de: So erklärst du es, en: How to explain it }
@@ -94,11 +93,11 @@ blocks:
         text:
           de: |
             Wasser zieht Ionen und Moleküle mit solchen Teilladungen an und kann sie zwischen sich aufnehmen. Zucker-Moleküle
-            haben viele O-H-Gruppen und lösen sich gut. Stearinsäure ist eine lange Kette aus C- und H-Atomen mit nur
+            haben viele Stellen aus einem O- und einem H-Atom (O-H-Gruppen) und lösen sich gut. Stearinsäure ist eine lange Kette aus C- und H-Atomen mit nur
             einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Das Wasser bleibt lieber unter sich.
           en: |
             Water attracts ions and molecules with such partial charges and can take them in between its own molecules.
-            Sugar molecules have many O-H groups and dissolve well. Stearic acid is a long chain of C and H atoms with
+            Sugar molecules have many spots made of an O and an H atom (O-H groups) and dissolve well. Stearic acid is a long chain of C and H atoms with
             just a small end that has O atoms. The chain is almost non-polar: the water prefers to stay together.
       - type: note
         title: { de: Merke, en: Remember }
@@ -118,41 +117,41 @@ blocks:
       - type: single-choice
         id: schmelz-kette
         text:
-          de: Stearinsäure schmilzt bei 69 °C, Kochsalz erst bei 801 °C. Welche Kette erklärt das?
-          en: Stearic acid melts at 69 °C, table salt only at 801 °C. Which chain explains this?
+          de: Stoff P schmilzt bei 44 °C und ist nach dem Erstarren wieder derselbe. Stoff Q schmilzt erst bei 747 °C und leitet nur flüssig oder gelöst. Welche Erklärung passt?
+          en: Substance P melts at 44 °C and is the same again after setting. Substance Q melts only at 747 °C and conducts only when molten or dissolved. Which explanation fits?
         options:
           - text:
               {
-                de: "Beim Schmelzen reißen die C-H-Bindungen. Sie sind schwächer als die Anziehung der Ionen.",
-                en: "Melting breaks the C-H bonds. They are weaker than the attraction between ions.",
+                de: "In P halten die Atome im Molekül schwach und trennen sich bei 44 °C. In Q halten die Atome im Molekül fest.",
+                en: "In P the atoms inside a molecule hold weakly and part at 44 °C. In Q the atoms inside a molecule hold tightly.",
               }
             correct: false
             info:
               {
-                de: "Nach dem Schmelzen ist es immer noch Stearinsäure. Was trennt sich also?",
-                en: "After melting it is still stearic acid. So what comes apart?",
+                de: "P ist nach dem Erstarren derselbe Stoff. Was kann sich dann nur getrennt haben?",
+                en: "P is the same substance after setting. So what can have come apart?",
               }
           - text:
               {
-                de: "Ionen ziehen sich stark an, Moleküle untereinander nur schwach. Zum Trennen reicht wenig Wärme.",
-                en: "Ions attract each other strongly, molecules only weakly. Little heat is enough to separate them.",
+                de: "In P ziehen sich ganze Moleküle nur schwach an. In Q ziehen sich Ionen stark nach allen Seiten an.",
+                en: "In P whole molecules attract each other only weakly. In Q ions attract strongly in all directions.",
               }
             correct: true
             info:
               {
-                de: "Die Anziehung zwischen den Teilchen entscheidet.",
-                en: "The attraction between the particles decides.",
+                de: "Die Anziehung zwischen den Teilchen entscheidet, und Ionen erklären die Leitfähigkeit.",
+                en: "The attraction between the particles decides, and ions explain the conduction.",
               }
           - text:
               {
-                de: "Die Stearinsäure-Moleküle sind größer, deshalb schmelzen sie früher.",
-                en: "Stearic acid molecules are bigger, so they melt earlier.",
+                de: "In P sind die Moleküle größer und deshalb leichter zu trennen. In Q sind sie klein und halten fest.",
+                en: "In P the molecules are bigger and so easier to separate. In Q they are small and hold tightly.",
               }
             correct: false
             info:
               {
-                de: "Die Größe allein senkt die Schmelztemperatur nicht. Vergleiche, was die Teilchen aneinander hält.",
-                en: "Size alone does not lower the melting temperature. Compare what holds the particles to each other.",
+                de: "Größere Moleküle ziehen sich sogar stärker an. Und was in Q leitet, wenn es flüssig ist?",
+                en: "Bigger molecules actually attract each other more. And what in Q conducts when molten?",
               }
         explanation:
           de: Beim Schmelzen kommt es darauf an, wie stark sich die Teilchen untereinander anziehen.
@@ -226,39 +225,48 @@ blocks:
           schritte:
             - satz:
                 {
-                  de: "Alex schlägt auf einen Kristall von X: Er zerspringt.",
-                  en: "Alex hits a crystal of X: it shatters.",
+                  de: "Alex schlägt mit Schutzbrille auf einen Kristall von X. Was passiert?",
+                  en: "Wearing goggles, Alex hits a crystal of X. What happens?",
                 }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz: { de: "Er zerspringt.", en: "It shatters." }
               inhalt: { feststoff: weiss }
               stand: { lampe: false, brenner: false }
             - satz:
                 {
-                  de: "Die Stäbe stecken im trockenen Pulver: Die Lampe bleibt aus.",
-                  en: "The rods are in the dry powder: the lamp stays off.",
+                  de: "Die Stäbe stecken im trockenen Pulver. Leuchtet die Lampe?",
+                  en: "The rods are in the dry powder. Does the lamp light up?",
                 }
               inhalt: { feststoff: weiss }
               stand: { lampe: false, brenner: false }
+            - satz: { de: "Die Lampe bleibt aus.", en: "The lamp stays off." }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
             - satz:
-                {
-                  de: "Der Brenner heizt: X bleibt weiß und fest.",
-                  en: "The burner heats it: X stays white and solid.",
-                }
+                { de: "Jetzt heizt der Brenner. Schmilzt X bald?", en: "Now the burner heats it. Will X melt soon?" }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz: { de: "X bleibt weiß und fest.", en: "X stays white and solid." }
               inhalt: { feststoff: weiss }
               stand: { lampe: false, brenner: true }
             - satz:
                 {
-                  de: "X kommt in Wasser und ist bald nicht mehr zu sehen. Die Lampe leuchtet.",
-                  en: "X goes into water and soon can no longer be seen. The lamp lights up.",
+                  de: "X kommt in Wasser. Was passiert mit X und der Lampe?",
+                  en: "X goes into water. What happens to X and the lamp?",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz:
+                {
+                  de: "X ist bald nicht mehr zu sehen, die Lampe leuchtet. X war Kaliumchlorid (Schmelztemperatur 773 °C).",
+                  en: "X soon can no longer be seen and the lamp lights up. X was potassium chloride (melting temperature 773 °C).",
                 }
               inhalt: { fluessig: 0.82, farbe: wasser }
               stand: { lampe: true, brenner: false }
         nojs:
           de: "Versuch: X zerspringt beim Schlag, leitet trocken nicht, bleibt über dem Brenner fest, löst sich in Wasser und leitet dann."
           en: "Experiment: X shatters when hit, does not conduct when dry, stays solid over the burner, dissolves in water and then conducts."
-      - type: text
-        text:
-          de: "Stoff X war **Kaliumchlorid**. Seine Schmelztemperatur ist 773 °C."
-          en: "Substance X was **potassium chloride**. Its melting temperature is 773 °C."
       - type: multiple-choice
         id: loeslich-vorhersagen
         text:
@@ -300,6 +308,11 @@ blocks:
         explanation:
           de: Gut löslich sind oft Stoffe mit Ionen oder vielen polaren Gruppen. Sicher wird es erst durch einen Versuch, denn auch manche Salze lösen sich kaum.
           en: Substances with ions or many polar groups often dissolve well. Only an experiment makes sure, because some salts hardly dissolve.
+        links:
+          - title: { de: "Ionen und Salze (Wikibooks)", en: "Ions and salts (German Wikibooks)" }
+            url: https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Ionen,_Salze,_F%C3%A4llungsreaktionen_und_Ionenbindung
+          - title: { de: "Intermolekulare Kräfte (Serlo)", en: "Intermolecular forces (Serlo, German)" }
+            url: https://de.serlo.org/chemie/128636/intermolekulare-kraefte
       - type: matching
         id: bau-profil
         text:
@@ -325,13 +338,13 @@ blocks:
                 en: "Chemical bond (German Wikipedia, CC BY-SA 4.0)",
               }
             url: https://de.wikipedia.org/wiki/Chemische_Bindung
-  - type: text
-    text:
-      de: |
-        Jetzt kannst du die drei Anfangsfragen beantworten: Salz ist spröde, weil verschobene Ionen sich abstoßen. Metall
-        ist verformbar, weil das Elektronengas auch verschobene Atomrümpfe zusammenhält. Wasser ist bei Raumtemperatur
-        flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest an ihren Platz zu binden.
-      en: |
-        Now you can answer the three opening questions: salt is brittle because shifted ions repel each other. Metal can
-        be shaped because the sea of electrons still holds shifted atomic cores together. Water is liquid at room
-        temperature because hydrogen bonds hold the molecules together without fixing them in place.
+      - type: text
+        text:
+          de: |
+            Jetzt kannst du die drei Anfangsfragen beantworten: Salz ist spröde, weil verschobene Ionen sich abstoßen. Metall
+            ist verformbar, weil das Elektronengas auch verschobene Atomrümpfe zusammenhält. Wasser ist bei Raumtemperatur
+            flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest an ihren Platz zu binden.
+          en: |
+            Now you can answer the three opening questions: salt is brittle because shifted ions repel each other. Metal can
+            be shaped because the sea of electrons still holds shifted atomic cores together. Water is liquid at room
+            temperature because hydrogen bonds hold the molecules together without fixing them in place.

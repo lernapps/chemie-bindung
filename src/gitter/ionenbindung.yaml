@@ -362,7 +362,7 @@ blocks:
         explanation:
           de: "Die Ladungen müssen sich aufheben."
           en: "The charges have to cancel."
-  - type: "text"
-    text:
-      de: "Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Schlag zerspringt, zeigt das Ionengitter."
-      en: "Many ions arrange themselves regularly. The ionic lattice shows what that looks like and why salt shatters when struck."
+      - type: "text"
+        text:
+          de: "Viele Ionen ordnen sich regelmäßig an. Wie das aussieht und warum Salz beim Schlag zerspringt, zeigt das Ionengitter."
+          en: "Many ions arrange themselves regularly. The ionic lattice shows what that looks like and why salt shatters when struck."

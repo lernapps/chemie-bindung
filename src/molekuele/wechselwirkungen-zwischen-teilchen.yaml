@@ -31,7 +31,7 @@ blocks:
       - type: table
         caption:
           {
-            de: "**Stoff:** Drei Stoffe mit fast gleich schweren Molekülen.",
+            de: "Stoff: Drei Stoffe mit fast gleich schweren Molekülen.",
             en: "Substance: three substances with molecules of almost the same mass.",
           }
         header:
@@ -79,18 +79,20 @@ blocks:
       - type: text
         text:
           de: |
-            Drei Arten von Anziehung zwischen Molekülen, von schwach nach stark:
+            Drei Arten von Anziehung zwischen Molekülen. Bei ähnlich großen Molekülen sind sie hier von schwach nach stark
+            geordnet. Van-der-Waals-Kräfte wachsen mit der Größe.
 
-            1. **Van-der-Waals-Kräfte:** bei allen Molekülen, auch bei unpolaren.
+            1. **Van-der-Waals-Kräfte:** bei allen Molekülen, weil sich ihre Elektronen kurz ungleich verteilen können.
             2. **Dipol-Dipol-Kräfte:** zusätzlich bei Dipolen.
             3. **Wasserstoffbrücken:** ein besonders starker Fall davon.
 
             Alle sind viel schwächer als die Bindung **im** Molekül. Beim Sieden trennen sich Moleküle voneinander. Die
             Bindungen im Molekül bleiben: Der Dampf besteht aus Wasser-Molekülen.
           en: |
-            Three kinds of attraction between molecules, from weak to strong:
+            Three kinds of attraction between molecules. For molecules of similar size they are listed here from weak to
+            strong. Van der Waals forces grow with size.
 
-            1. **Van der Waals forces:** in all molecules, non-polar ones too.
+            1. **Van der Waals forces:** in all molecules, because their electrons can be unevenly spread for a moment.
             2. **Dipole-dipole forces:** in addition, between dipoles.
             3. **Hydrogen bonds:** an especially strong case of these.
 
@@ -204,8 +206,8 @@ blocks:
         options:
           - text:
               {
-                de: "Die S–H-Bindungen sind schwach → sie brechen früh → das Gas entweicht.",
-                en: "The S–H bonds are weak → they break early → the gas escapes.",
+                de: "Die S–H-Bindungen sind schwächer als O–H → sie brechen schon bei wenig Wärme → einzelne Atome entweichen als Gas → niedrige Siedetemperatur.",
+                en: "The S–H bonds are weaker than O–H → they break with little heat → single atoms escape as a gas → low boiling temperature.",
               }
             correct: false
             info:
@@ -222,8 +224,8 @@ blocks:
               en: The electronegativity of S is close to that of H.
           - text:
               {
-                de: "H₂S-Moleküle sind schwerer → sie fliegen leichter davon → niedrige Siedetemperatur.",
-                en: "H₂S molecules are heavier → they fly off more easily → low boiling temperature.",
+                de: "H₂S-Moleküle sind schwerer als Wasser-Moleküle → sie haben beim Stoßen mehr Schwung → sie reißen sich leichter los → niedrige Siedetemperatur.",
+                en: "H₂S molecules are heavier than water molecules → they have more momentum in collisions → they break loose more easily → low boiling temperature.",
               }
             correct: false
             info:
@@ -231,8 +233,8 @@ blocks:
               en: Heavier particles do not fly off more easily. Compare the attraction.
           - text:
               {
-                de: "H₂S ist kein Dipol, weil er gewinkelt ist → keine Kräfte zwischen den Molekülen.",
-                en: "H₂S is not a dipole because it is bent → no forces between the molecules.",
+                de: "H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur.",
+                en: "H₂S is bent, so the partial charges cancel → it is not a dipole → no forces act between the molecules → low boiling temperature.",
               }
             correct: false
             info:
@@ -282,11 +284,11 @@ blocks:
             url: https://de.wikipedia.org/wiki/Methan
           - title: { de: "Ammoniak (Wikipedia)", en: "Ammonia (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Ammoniak
-  - type: text
-    text:
-      de: |
-        **Warum ist Wasser flüssig?** Bei Raumtemperatur reichen die Stöße nicht, um alle Wasserstoffbrücken zwischen
-        den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten aneinander vorbei.
-      en: |
-        **Why is water a liquid?** At room temperature the collisions are not enough to break all hydrogen bonds between
-        the molecules. The molecules stay close and slide past one another.
+      - type: text
+        text:
+          de: |
+            **Warum ist Wasser flüssig?** Bei Raumtemperatur reichen die Stöße nicht, um alle Wasserstoffbrücken zwischen
+            den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten aneinander vorbei.
+          en: |
+            **Why is water a liquid?** At room temperature the collisions are not enough to break all hydrogen bonds between
+            the molecules. The molecules stay close and slide past one another.

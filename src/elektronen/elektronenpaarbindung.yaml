@@ -180,7 +180,11 @@ blocks:
           de: Die Art der Elemente entscheidet, ob Elektronen wechseln oder geteilt werden.
           en: The kind of elements decides whether electrons move or are shared.
         links:
-          - title: { de: "Kovalente Bindung (Wikipedia, CC BY-SA)", en: "Covalent bond (German Wikipedia, CC BY-SA)" }
+          - title:
+              {
+                de: "Kovalente Bindung (Wikipedia, CC BY-SA 4.0)",
+                en: "Covalent bond (German Wikipedia, CC BY-SA 4.0)",
+              }
             url: https://de.wikipedia.org/wiki/Kovalente_Bindung
       - type: number
         id: phosphor-bindungen
@@ -267,7 +271,7 @@ blocks:
         explanation:
           de: Ein geteiltes Paar zählt für beide Atome.
           en: A shared pair counts for both atoms.
-  - type: text
-    text:
-      de: Punkte zu zählen wird schnell unübersichtlich. Chemikerinnen und Chemiker zeichnen kürzer. Wie, zeigt die Lewis-Formel.
-      en: Counting dots soon gets confusing. Chemists draw it in a shorter way. The Lewis structure shows how.
+      - type: text
+        text:
+          de: Punkte zu zählen wird schnell unübersichtlich. Chemikerinnen und Chemiker zeichnen kürzer. Wie, zeigt die Lewis-Formel.
+          en: Counting dots soon gets confusing. Chemists draw it in a shorter way. The Lewis structure shows how.

@@ -187,24 +187,24 @@ blocks:
           en: Draw the Lewis structures on paper. What do you find in them?
         pairs:
           - left: { de: "NH₃ (N: 5 Außenelektronen)", en: "NH₃ (N: 5 outer electrons)" }
-            right: { de: "drei Einfachbindungen, ein freies Paar", en: "three single bonds, one lone pair" }
+            right: { de: "4 Striche, davon 1 freies Paar", en: "4 lines, 1 of them a lone pair" }
           - left: { de: "CH₄ (C: 4)", en: "CH₄ (C: 4)" }
-            right: { de: "vier Einfachbindungen, kein freies Paar", en: "four single bonds, no lone pair" }
+            right: { de: "4 Striche, kein freies Paar", en: "4 lines, no lone pair" }
           - left: { de: "HCl (Cl: 7)", en: "HCl (Cl: 7)" }
-            right: { de: "eine Einfachbindung, drei freie Paare", en: "one single bond, three lone pairs" }
+            right: { de: "4 Striche, davon 3 freie Paare", en: "4 lines, 3 of them lone pairs" }
           - left: { de: "O₂ (O: 6)", en: "O₂ (O: 6)" }
-            right: { de: "eine Doppelbindung, vier freie Paare", en: "one double bond, four lone pairs" }
+            right: { de: "6 Striche, davon 4 freie Paare", en: "6 lines, 4 of them lone pairs" }
         distractors:
-          - { de: "drei Einfachbindungen, kein freies Paar", en: "three single bonds, no lone pair" }
-          - { de: "eine Einfachbindung, sechs freie Paare", en: "one single bond, six lone pairs" }
+          - { de: "3 Striche, kein freies Paar", en: "3 lines, no lone pair" }
+          - { de: "7 Striche, davon 6 freie Paare", en: "7 lines, 6 of them lone pairs" }
         explanation:
           de: H-Atome haben nie freie Paare. Die freien Paare sitzen an den anderen Atomen.
           en: H atoms never have lone pairs. Lone pairs sit on the other atoms.
       - type: open-task
         id: wasserstoffperoxid-zeichnen
         task:
-          de: "Zeichne auf Papier die Lewis-Formel von H₂O₂. Die Atome sind so verbunden: H, O, O, H. O hat 6 Außenelektronen. Prüfe dann mit den Punkten."
-          en: "Draw the Lewis structure of H₂O₂ on paper. The atoms are joined like this: H, O, O, H. O has 6 outer electrons. Then check against the points."
+          de: "Zeichne auf Papier die Lewis-Formel von H₂O₂. Die Atome sind so verbunden: H, O, O, H. O hat 6 Außenelektronen. Zähle danach an jedem Atom die Elektronen."
+          en: "Draw the Lewis structure of H₂O₂ on paper. The atoms are joined like this: H, O, O, H. O has 6 outer electrons. Then count the electrons at each atom."
         points:
           - text:
               {
@@ -220,11 +220,11 @@ blocks:
         solution:
           de: "Insgesamt 14 Außenelektronen, also 7 Striche: H−O−O−H mit zwei freien Paaren an jedem O."
           en: "14 outer electrons in total, so 7 lines: H−O−O−H with two lone pairs on each O."
-  - type: text
-    text:
-      de: |
-        Jetzt weißt du, warum Salzwasser leitet und Zuckerwasser nicht: Salz besteht aus Ionen, Zucker aus ungeladenen
-        Molekülen. Doch eine Lewis-Formel ist flach. Wie sieht ein Wasser-Molekül im Raum aus?
-      en: |
-        Now you know why salt water conducts and sugar water does not: salt is made of ions, sugar of molecules without
-        charge. But a Lewis structure is flat. What does a water molecule look like in space?
+      - type: text
+        text:
+          de: |
+            Jetzt weißt du, warum Salzwasser leitet und Zuckerwasser nicht: Salz besteht aus Ionen, Zucker aus ungeladenen
+            Molekülen. Doch eine Lewis-Formel ist flach. Wie sieht ein Wasser-Molekül im Raum aus?
+          en: |
+            Now you know why salt water conducts and sugar water does not: salt is made of ions, sugar of molecules without
+            charge. But a Lewis structure is flat. What does a water molecule look like in space?

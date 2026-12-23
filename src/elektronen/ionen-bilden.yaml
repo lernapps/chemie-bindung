@@ -23,11 +23,13 @@ blocks:
       - type: text
         text:
           de: |
-            Alex darf zuschauen: Die Lehrkraft zeigt im Abzug, wie Natrium in Chlor verbrennt. Chlor ist sehr giftig,
-            Natrium ätzt und entzündet sich mit Wasser. Das macht nur eine Fachkraft, nie du selbst.
+            Alex darf zuschauen: Die Lehrkraft zeigt im Abzug, wie Natrium in Chlor verbrennt. Chlor einzuatmen ist
+            lebensgefährlich. Natrium ätzt und entzündet sich mit Wasser. Das macht nur eine Fachkraft, nie du selbst. Auf
+            der Chlorflasche steht auch das Totenkopf-Zeichen für Lebensgefahr; in der Anzeige unten fehlt es.
           en: |
-            Alex may watch: in the fume cupboard the teacher shows sodium burning in chlorine. Chlorine is very toxic,
-            sodium is corrosive and catches fire with water. Only a trained person does this, never you.
+            Alex may watch: in the fume cupboard the teacher shows sodium burning in chlorine. Breathing in chlorine
+            can kill. Sodium is corrosive and catches fire with water. Only a trained person does this, never you. The
+            chlorine cylinder also carries the skull and crossbones for danger to life; the display below lacks it.
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -46,7 +48,7 @@ blocks:
               abzug: { de: Abzug benutzen, en: Use a fume cupboard }
               schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
               ghs02: { de: "Natrium: entzündbar mit Wasser", en: "Sodium: flammable with water" }
-              ghs03: { de: "Chlor: brandfördernd und giftig", en: "Chlorine: oxidising and toxic" }
+              ghs03: { de: "Chlor: brandfördernd", en: "Chlorine: oxidising" }
               ghs05: { de: "Natrium: ätzend", en: "Sodium: corrosive" }
             brennerAn: { de: Brenner an, en: Burner on }
             brennerAus: { de: Brenner aus, en: Burner off }
@@ -273,7 +275,7 @@ blocks:
         explanation:
           de: Ion und Atom haben denselben Kern, aber verschiedene Elektronenzahlen.
           en: An ion and its atom have the same nucleus but different numbers of electrons.
-  - type: text
-    text:
-      de: Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
-      en: Nonmetal atoms readily take in electrons. But what if two nonmetal atoms meet and neither gives any away? The next page answers that.
+      - type: text
+        text:
+          de: Nichtmetall-Atome nehmen gern Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
+          en: Nonmetal atoms readily take in electrons. But what if two nonmetal atoms meet and neither gives any away? The next page answers that.
