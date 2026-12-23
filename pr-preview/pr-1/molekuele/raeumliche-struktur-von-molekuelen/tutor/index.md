@@ -41,11 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Welche Form kleine Moleküle wie Wasser und Methan haben und warum.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Ihr zeichnet ihre Teilchen auf flaches Papier. Welche
-Form haben sie wirklich?
+Auf Papier zeichnet man Teilchen flach. In Wirklichkeit haben sie Platz nach allen Seiten. Welche Form
+haben **Moleküle** wirklich? Das sind Teilchen aus fest verbundenen Atomen.
 
-Ein **Molekül** besteht aus fest verbundenen Atomen. Am Ende kannst du sagen, welche Form ein kleines
-Molekül hat.
+Am Ende kannst du sagen, welche Form ein kleines Molekül hat.
 
 ### Das beobachtest du
 

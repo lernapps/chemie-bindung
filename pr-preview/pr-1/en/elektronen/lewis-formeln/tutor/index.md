@@ -41,11 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Drawing and reading electron pairs as lines.
 
-In the chemistry lab you study substances with Alex. Today you draw their tiniest particles. How do
-you show what joins the atoms?
+Water is written H₂O for short. It contains two hydrogen atoms and one oxygen atom. They are firmly
+joined. Such a particle is called a **molecule**. How do you draw what joins the atoms?
 
-**Molecules** are particles of firmly joined atoms. By the end you can draw and read their **Lewis
-structures**.
+By the end you can draw and read **Lewis structures**.
 
 ### What you observe
 

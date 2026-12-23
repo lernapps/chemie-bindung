@@ -41,14 +41,14 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie Nichtmetall-Atome Elektronenpaare teilen und Moleküle bilden.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht Zucker auf dem Tisch. Er sieht aus wie
-Salz. Hält er auch so zusammen?
+Ein Löffel Zucker sieht fast aus wie ein Löffel Salz. Was hält die kleinsten Teile von Zucker
+zusammen?
 
-Am Ende kannst du erklären, warum **Nichtmetall-Atome** Elektronenpaare teilen.
+Am Ende kannst du erklären, wie sich Atome Elektronen teilen.
 
 ### Das beobachtest du
 
-Alex löst Zucker in reinem Wasser und prüft wie beim Salz: Leitet das? Rate vor jedem Schritt.
+Alex, mit dir im Labor, löst Zucker in reinem Wasser. Fließt jetzt Strom hindurch? Rate vor jedem Schritt.
 
 Interaktiv: Versuch: In Zuckerwasser bleibt die Lampe aus. In Salzwasser leuchtet sie.
 

@@ -41,11 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Why salt shatters and when it conducts electricity.
 
-In the chemistry lab you study substances with Alex. Today there is table salt in front of you. How is
-it built inside?
+Hit a grain of salt and it breaks into pieces. You cannot bend it. How is salt built inside?
 
-By the end you can explain why salt shatters and when it conducts electricity. You
-need **ions**. These are charged particles.
+By the end you can explain why salt shatters and when it conducts electricity. You need **ions**.
+These are charged particles.
 
 ### What you observe
 

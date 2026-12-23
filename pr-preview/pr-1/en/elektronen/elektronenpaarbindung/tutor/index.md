@@ -41,14 +41,14 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How non-metal atoms share pairs of electrons and form molecules.
 
-In the chemistry lab you study substances with Alex. Today there is sugar on the bench. It looks like
-salt. Does it hold together in the same way?
+A spoonful of sugar looks almost like a spoonful of salt. What holds the tiniest parts of sugar
+together?
 
-By the end you can explain why **non-metal atoms** share pairs of electrons.
+By the end you can explain how atoms share electrons.
 
 ### What you observe
 
-Alex dissolves sugar in pure water and tests it as with salt: does it conduct? Guess before each step.
+Alex, in the lab with you, dissolves sugar in pure water. Does electricity flow through it now? Guess before each step.
 
 Interactive: Experiment: in sugar water the lamp stays off. In salt water it lights up.
 

@@ -41,8 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Kochsalz, Kupfer und Zucker im Vergleich, mit Schmelztemperatur, Leitfähigkeit und Löslichkeit.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegen Kochsalz, Kupfer und Zucker nebeneinander.
-Worin unterscheiden sie sich innen?
+Salz, Zucker und Kupferkabel findest du in fast jeder Wohnung. Worin unterscheiden sie sich innen?
 
 Eine **Bindung** hält Teilchen zusammen. Am Ende kannst du Stoffe nach ihrer Bindung ordnen.
 

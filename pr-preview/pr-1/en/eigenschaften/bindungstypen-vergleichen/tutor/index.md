@@ -41,8 +41,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Table salt, copper and sugar compared by melting temperature, conductivity and solubility.
 
-In the chemistry lab you study substances with Alex. Today table salt, copper and sugar lie side by
-side. How do they differ inside?
+You can find salt, sugar and copper cables in almost every home. How do they differ inside?
 
 A **bond** holds particles together. By the end you can sort substances by their bonding.
 

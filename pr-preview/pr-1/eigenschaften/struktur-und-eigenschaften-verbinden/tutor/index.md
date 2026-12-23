@@ -41,10 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus dem Bau eines Stoffs seine Eigenschaften vorhersagen und im Labor prüfen.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute lest ihr Steckbriefe. Das sind kurze Listen mit
-Eigenschaften eines Stoffs. Kann man solche Eigenschaften vorhersagen?
+Ein Steckbrief ist eine kurze Liste. Er nennt Eigenschaften eines Stoffs. Kann man solche
+Eigenschaften vorhersagen?
 
-Am Ende sagst du Eigenschaften aus Teilchen und Bindung voraus. Du prüfst deine Vorhersage auch.
+Eine **Bindung** hält Teilchen zusammen. Am Ende sagst du Eigenschaften aus Teilchen und Bindung
+voraus. Du prüfst deine Vorhersage auch.
 
 ### Das beobachtest du
 

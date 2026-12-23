@@ -41,9 +41,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Hydrogen bonds and other forces between molecules, and why water is a liquid.
 
-In the chemistry lab you study substances with Alex. Today there is a glass of water in front of you.
-Water is made of very many **molecules**. These are particles of firmly joined atoms. What keeps them
-together?
+A glass of water stands on the table. The water in it is liquid. It is made of very many
+**molecules**. These are particles of firmly joined atoms. What keeps them together?
 
 By the end you can explain why water is a liquid at room temperature.
 

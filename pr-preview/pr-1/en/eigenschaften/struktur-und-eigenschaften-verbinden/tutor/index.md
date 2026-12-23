@@ -41,10 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Predict a substance's properties from its structure and test them in the lab.
 
-In the chemistry lab you study substances with Alex. Today you read fact files. These are short lists
-of the properties of a substance. Can such properties be predicted?
+A fact file is a short list. It names the properties of a substance. Can such properties be predicted?
 
-By the end you can predict properties from particles and bonding. You also test your prediction.
+A **bond** holds particles together. By the end you can predict properties from particles and bonding.
+You also test your prediction.
 
 ### What you observe
 

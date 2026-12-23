@@ -41,14 +41,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie aus Atomen Ionen werden, wenn Elektronen den Besitzer wechseln.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute geht es um Kochsalz. Es besteht aus geladenen
-Teilchen. Woher haben sie ihre Ladung?
+Das Kochsalz aus der Küche besteht aus geladenen Teilchen. Woher haben sie ihre Ladung?
 
-Am Ende kannst du erklären, wie aus Atomen **Ionen** entstehen. Ionen sind geladene Teilchen.
+Am Ende kannst du erklären, wie solche Teilchen aus Atomen entstehen. Sie heißen **Ionen**.
 
 ### Das beobachtest du
 
-Alex darf zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
+Du darfst mit Alex im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
 lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
 macht nur eine Fachkraft, nie du selbst.
 

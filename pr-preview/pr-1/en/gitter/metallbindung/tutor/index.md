@@ -41,15 +41,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 What holds metals together and how they differ from salt.
 
-In the chemistry lab you study substances with Alex. Today there are metals such as copper in front of
-you. What holds a metal together?
+You can bend a copper wire with your fingers. It does not break straight away. Copper is a metal. What
+holds a metal together?
 
-By the end you can explain how metals behave with electricity and under a hammer. You can also explain
-why.
+By the end you can explain whether metals conduct electricity and what a hammer blow does. You can
+also explain why.
 
 ### What you observe
 
-Alex tests conductivity again: two metal rods on a safe power supply (6 V ~) and a lamp. This time solids go in. Guess, then press **Next step**.
+In the lab Alex, on your team, tests whether electricity flows through solids, using two metal rods on a safe power supply (6 V ~) and a lamp. Guess, then press **Next step**.
 
 Interactive: Experiment: with solid salt the lamp stays off. With solid copper it lights up.
 

@@ -41,15 +41,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was Metalle zusammenhält und was sie von Salz unterscheidet.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegen Metalle wie Kupfer vor euch. Was hält ein
-Metall zusammen?
+Ein Kupferdraht lässt sich mit den Fingern biegen. Er bricht dabei nicht gleich. Kupfer ist ein
+Metall. Was hält ein Metall zusammen?
 
-Am Ende kannst du erklären, wie Metalle sich bei Strom und Hammerschlag verhalten. Du erklärst auch,
-warum.
+Am Ende kannst du erklären, ob Metalle Strom leiten und was ein Hammerschlag bewirkt. Du erklärst
+auch, warum.
 
 ### Das beobachtest du
 
-Alex prüft wieder die Leitfähigkeit: zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Diesmal kommen feste Stoffe hinein. Rate, dann tippe auf **Nächster Schritt**.
+Im Labor prüft Alex, mit dir im Team, ob Strom durch feste Stoffe fließt. Dazu dienen zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Rate, dann tippe auf **Nächster Schritt**.
 
 Interaktiv: Versuch: Mit festem Salz bleibt die Lampe aus. Mit festem Kupfer leuchtet sie.
 

@@ -41,8 +41,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How partial charges arise in molecules and when a molecule is a dipole.
 
-In the chemistry lab you study substances with Alex. Many substances are made of **molecules**. These
-are particles of firmly joined atoms. How are the electrons spread inside them?
+You breathe oxygen and you drink water. Both are made of **molecules**. These are particles of firmly
+joined atoms. Atoms contain electrons. How are they spread in a molecule?
 
 By the end you can tell whether a molecule has a plus side and a minus side.
 

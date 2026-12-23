@@ -41,10 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Warum Salz zerspringt und wann es Strom leitet.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute liegt Kochsalz vor euch. Wie ist es innen gebaut?
+Schlägst du auf ein Salzkorn, zerspringt es. Biegen lässt es sich nicht. Wie ist Salz innen
+gebaut?
 
-Am Ende kannst du erklären, warum Salz zerspringt und wann es Strom leitet. Dafür
-brauchst du **Ionen**. Das sind geladene Teilchen.
+Am Ende kannst du erklären, warum Salz zerspringt und wann es Strom leitet. Dafür brauchst du
+**Ionen**. Das sind geladene Teilchen.
 
 ### Das beobachtest du
 

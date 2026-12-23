@@ -41,14 +41,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How atoms turn into ions when electrons change owners.
 
-In the chemistry lab you study substances with Alex. Today the topic is table salt. It is made of
-charged particles. Where does their charge come from?
+The table salt in your kitchen is made of charged particles. Where does their charge come from?
 
-By the end you can explain how atoms become **ions**. Ions are charged particles.
+By the end you can explain how such particles form from atoms. They are called **ions**.
 
 ### What you observe
 
-Alex may watch: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
+You and Alex may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
 can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
 trained person does this, never you.
 

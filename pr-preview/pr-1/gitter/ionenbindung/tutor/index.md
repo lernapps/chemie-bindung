@@ -45,8 +45,7 @@ Chemie findet oft in einem Labor statt. Dort untersucht man Stoffe. Stell dir vo
 mit Alex. Auf eurem Tisch steht Kochsalz. Ihr wollt wissen: Was hält so ein Salzkorn zusammen?
 
 Ein **Ion** ist ein geladenes Teilchen. Am Ende kannst du sagen, was Ionen zusammenhält. Du weißt
-auch, welche Stoffe so gebunden sind. Und du kannst ihre Formel bilden. **Metalle** und
-**Nichtmetalle** kennst du schon.
+auch, welche Stoffe so aufgebaut sind.
 
 ### Das beobachtest du
 

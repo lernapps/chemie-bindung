@@ -41,8 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie Teilladungen in Molekülen entstehen und wann ein Molekül ein Dipol ist.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Viele Stoffe bestehen aus **Molekülen**. Das sind
-Teilchen aus fest verbundenen Atomen. Wie sind die Elektronen darin verteilt?
+Du atmest Sauerstoff, du trinkst Wasser. Beide bestehen aus **Molekülen**. Das sind Teilchen aus fest
+verbundenen Atomen. In den Atomen stecken Elektronen. Wie sind sie im Molekül verteilt?
 
 Am Ende erkennst du, ob ein Molekül eine Plusseite und eine Minusseite hat.
 

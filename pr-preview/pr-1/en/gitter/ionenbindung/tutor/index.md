@@ -45,8 +45,7 @@ Chemistry often happens in a lab. There people study substances. Imagine you do 
 Alex. Table salt is on your bench. You both want to know: what holds a grain of salt together?
 
 An **ion** is a charged particle. By the end you can say what holds ions together. You also know which
-substances are bonded like this. And you can work out their formula. You already know **metals** and
-**non-metals**.
+substances are built like this.
 
 ### What you observe
 

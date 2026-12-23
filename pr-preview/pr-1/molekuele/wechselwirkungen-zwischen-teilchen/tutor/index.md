@@ -41,9 +41,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wasserstoffbrücken und andere Kräfte zwischen Molekülen, und warum Wasser flüssig ist.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute steht ein Glas Wasser vor euch. Wasser besteht
-aus sehr vielen **Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie
-beieinander?
+Ein Glas Wasser steht auf dem Tisch. Das Wasser darin ist flüssig. Es besteht aus sehr vielen
+**Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie beieinander?
 
 Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist.
 

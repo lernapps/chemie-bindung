@@ -41,11 +41,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Elektronenpaare als Striche zeichnen und lesen.
 
-Im Chemielabor untersuchst du mit Alex Stoffe. Heute zeichnet ihr ihre kleinsten Teilchen. Wie zeigt
-man, was die Atome verbindet?
+Für Wasser schreibt man kurz H₂O. Darin stecken zwei Wasserstoff-Atome und ein Sauerstoff-Atom. Sie
+sind fest verbunden. So ein Teilchen heißt **Molekül**. Wie zeichnet man, was die Atome verbindet?
 
-**Moleküle** sind Teilchen aus fest verbundenen Atomen. Am Ende kannst du ihre **Lewis-Formeln**
-zeichnen und lesen.
+Am Ende kannst du **Lewis-Formeln** zeichnen und lesen.
 
 ### Das beobachtest du
 

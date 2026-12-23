@@ -41,10 +41,10 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 What shape small molecules such as water and methane have, and why.
 
-In the chemistry lab you study substances with Alex. You draw their particles on flat paper. What
-shape do they really have?
+On paper, particles are drawn flat. In reality they have room in every direction. What shape do
+**molecules** really have? These are particles of firmly joined atoms.
 
-A **molecule** is made of firmly joined atoms. By the end you can say what shape a small molecule has.
+By the end you can say what shape a small molecule has.
 
 ### What you observe
 
