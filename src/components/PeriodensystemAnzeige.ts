@@ -1,4 +1,4 @@
-// Kopie: lernapps/anorganische-chemie 9aa34cf, src/components/PeriodensystemAnzeige.ts (über vorgaben aed363b). Änderungen zuerst dort.
+// Kopie: lernapps/anorganische-chemie 5e03f37, src/components/PeriodensystemAnzeige.ts (über vorgaben). Änderungen zuerst dort.
 // C-03 Periodensystem (PeriodensystemAnzeige): Logik ohne Vue. Herkunft: lernapps/anorganische-chemie
 // (PeriodicTable.ts), Spezifikation lernapps/apps, Branch konzepte/chemie, C-03-periodensystem.md.
 // In sich geschlossen: Wer kopiert, nimmt PeriodensystemAnzeige.{vue,ts,test.ts} und src/data/elemente.yaml.
@@ -80,6 +80,14 @@ export function feldwert(element: Eintrag, sicht: Sicht, komma: string): string 
   if (sicht === "art") return String(element.nummer);
   const wert = sicht === "masse" ? element.masse : element.en;
   return wert === undefined ? "–" : zahl(wert, komma);
+}
+
+/** What the list for narrow screens says about an element: its kind, or the value of the view. */
+export function listenwert(element: Eintrag, sicht: Sicht, texte: Satztexte): string {
+  if (sicht === "art") return artName(element.art, texte);
+  return (sicht === "masse" ? element.masse : element.en) === undefined
+    ? texte.ohne
+    : feldwert(element, sicht, texte.komma);
 }
 
 export interface Satztexte {

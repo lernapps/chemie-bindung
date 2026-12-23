@@ -12,6 +12,8 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 - [x] Musterseite `gitter/ionengitter` gebaut (`lernapps check` grün; Hinweis `prerequisites-in-order` bis `ionenbindung`
       steht). Lernendenprüfung: 11 Funde (.vibe/pruefung/musterseite.md) behoben bzw. unter „Funde für den PR“. Offen: Fachprüfung.
 - [x] C-02, C-01 (`kugel`), C-03 aus `vorgaben` aed363b nach `src/components/` kopiert (Herkunft im Dateikopf).
+- [x] Kapitel 3 `molekuele` gebaut (C-03 aus `vorgaben` neu kopiert, `src/data/elemente.yaml`). Offen: Lernenden- und
+      Fachprüfung; ungeprüft: Ballonmodell, Münztropfen. Hinweis `prerequisites-in-order` bis `lewis-formeln` steht.
 - [ ] Kapitel 1–4, zwei Schlussprüfungen, PR `work` → `main`.
 - [x] Kapitel 4 `eigenschaften` gebaut. Zweitquellen: Wikipedia „Chemische Bindung“, „Löslichkeit“, Wikibooks „Ionen,
       Salze“. Stoffwerte KCl, Stearinsäure, Saccharose (ohne GHS) aus Wikipedia. Ungeprüft: Beobachtungen der Versuche

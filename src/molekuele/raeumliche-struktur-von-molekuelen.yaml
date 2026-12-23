@@ -1,0 +1,256 @@
+title: { de: Räumlicher Bau von Molekülen, en: Molecular geometry }
+description:
+  de: Warum Wasser gewinkelt und Methan ein Tetraeder ist.
+  en: Why water is bent and methane is a tetrahedron.
+competencies: [raeumliche-struktur-von-molekuelen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Am Ende kannst du sagen, welche Form ein kleines **Molekül** hat (ein Teilchen aus Atomen, die fest
+        verbunden sind). Du brauchst die **Lewis-Formel**: Jeder Strich ist ein Elektronenpaar. Ein Paar, das nicht
+        verbindet, heißt **freies Elektronenpaar**.
+      en: |
+        By the end you can say what shape a small **molecule** has (a particle of atoms firmly joined together). You
+        need the **Lewis structure**: each line is a pair of electrons. A pair that does not join atoms is a **lone
+        pair**.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Alex knotet Luftballons an einem Punkt zusammen und lässt sie los. Rate zuerst: Liegen vier Ballons flach
+            wie ein Kreuz? Probiere es selbst und sieh dann auf das Bild.
+          en: |
+            Alex ties balloons together at one point and lets go. Guess first: do four balloons lie flat like a cross?
+            Try it yourself, then look at the picture.
+      - type: figure
+        image: images/molekuele-ballons.svg
+        alt:
+          de: Zusammengeknotete Ballons. Zwei liegen in einer Linie, drei bilden ein Dreieck, vier zeigen räumlich in vier Richtungen, einer nach vorn.
+          en: Balloons tied together. Two lie in a line, three form a triangle, four point in four directions in space, one towards you.
+        caption:
+          de: "**Stoff:** Zwei, drei und vier Ballons. Vier liegen nicht flach: Sie zeigen in die Ecken einer Pyramide."
+          en: "**Substance:** two, three and four balloons. Four do not lie flat: they point to the corners of a pyramid."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: definition
+        term: { de: Elektronenpaar-Abstoßung, en: Electron pair repulsion }
+        explanation:
+          de: Elektronenpaare um ein Atom stoßen sich ab und halten möglichst großen Abstand.
+          en: Electron pairs around an atom repel each other and stay as far apart as possible.
+      - type: text
+        text:
+          de: |
+            Die Ballons brauchen Platz, deshalb weichen sie sich aus. Elektronenpaare tun das auch, weil sie alle
+            negativ geladen sind. Ein Doppel- oder Dreifachstrich zählt dabei wie ein Bereich. Vier Bereiche zeigen in
+            die Ecken eines **Tetraeders** (Pyramide aus vier Dreiecken).
+
+            **Das siehst du:** ein Methan-Molekül CH₄. **Das bedienst du:** Die Pfeile ← → ↑ ↓ drehen es (auch mit den
+            Pfeiltasten oder durch Ziehen), *Zurücksetzen* stellt den Anfang her.
+          en: |
+            The balloons need room, so they avoid each other. Electron pairs do the same because they are all
+            negatively charged. A double or triple line counts as one region. Four regions point to the corners of a
+            **tetrahedron** (a pyramid of four triangles).
+
+            **What you see:** a methane molecule CH₄. **What you use:** the arrows ← → ↑ ↓ turn it (also arrow keys or
+            dragging), *Reset* restores the start.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          ansicht: raum
+          molekuel: ch4
+          marke: { de: Teilchen, en: Particles }
+          bild: { de: "Methan-Molekül im Raum, drehbar.", en: "Methane molecule in space, can be turned." }
+          saetze:
+            - de: "Methan CH₄: vier Bindungen, keine freien Paare. Die H-Atome zeigen in die Ecken eines Tetraeders, Winkel 109,5°."
+              en: "Methane CH₄: four bonds, no lone pairs. The H atoms point to the corners of a tetrahedron, angle 109.5°."
+          knoepfe: []
+          zurueck: { de: Zurücksetzen, en: Reset }
+          drehen:
+            - { de: Nach links drehen, en: Turn left }
+            - { de: Nach rechts drehen, en: Turn right }
+            - { de: Nach oben kippen, en: Tip up }
+            - { de: Nach unten kippen, en: Tip down }
+        nojs:
+          de: "Bild: Im Methan-Molekül zeigen die vier H-Atome in die Ecken eines Tetraeders (Winkel 109,5°)."
+          en: "Picture: in the methane molecule the four H atoms point to the corners of a tetrahedron (angle 109.5°)."
+      - type: text
+        text:
+          de: |
+            Beim Wasser hat das O-Atom zwei Bindungen und zwei freie Paare. Auch freie Paare zählen. Drehe das Molekül
+            und tippe dann auf *Freie Paare zeigen*.
+          en: |
+            In water the O atom has two bonds and two lone pairs. Lone pairs count too. Turn the molecule, then press
+            *Show lone pairs*.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          ansicht: raum
+          molekuel: h2o
+          marke: { de: Teilchen, en: Particles }
+          bild: { de: "Wasser-Molekül im Raum, drehbar.", en: "Water molecule in space, can be turned." }
+          saetze:
+            - de: Das Wasser-Molekül ist gewinkelt. Dreh es.
+              en: The water molecule is bent. Turn it.
+            - de: "Zwei freie Paare brauchen Platz und drängen die H-Atome zusammen: etwa 104° statt 109,5°."
+              en: "Two lone pairs need room and push the H atoms together: about 104° instead of 109.5°."
+          knoepfe:
+            - { de: Freie Paare zeigen, en: Show lone pairs }
+          zurueck: { de: Zurücksetzen, en: Reset }
+          drehen:
+            - { de: Nach links drehen, en: Turn left }
+            - { de: Nach rechts drehen, en: Turn right }
+            - { de: Nach oben kippen, en: Tip up }
+            - { de: Nach unten kippen, en: Tip down }
+        nojs:
+          de: "Bild: Das Wasser-Molekül ist gewinkelt. Zwei freie Paare am O drängen die H-Atome zusammen (etwa 104°)."
+          en: "Picture: the water molecule is bent. Two lone pairs on O push the H atoms together (about 104°)."
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Die Form entsteht, weil sich Elektronenpaare abstoßen. Freie Paare zählen mit, aber im Molekül siehst
+                du nur die Atome. Darum heißt die Form von Wasser **gewinkelt**.
+              en: |
+                The shape arises because electron pairs repel. Lone pairs count, but in the molecule you only see the
+                atoms. That is why water is called **bent**.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: ammoniak-form
+        text:
+          de: Im Ammoniak NH₃ trägt das N-Atom drei Bindungen und ein freies Paar. Welche Form hat das Molekül?
+          en: In ammonia NH₃ the N atom has three bonds and one lone pair. What shape is the molecule?
+        options:
+          - text: { de: "Ein flaches Dreieck, das N sitzt in der Mitte.", en: "A flat triangle with N in the middle." }
+            correct: false
+            info:
+              de: So sähe es ohne das freie Paar aus. Braucht es keinen Platz?
+              en: That would be the shape without the lone pair. Does it need no room?
+          - text:
+              {
+                de: "Eine flache Pyramide: Das N sitzt über den drei H-Atomen.",
+                en: "A shallow pyramid: N sits above the three H atoms.",
+              }
+            correct: true
+            info:
+              de: Das freie Paar belegt die vierte Ecke.
+              en: The lone pair takes the fourth corner.
+          - text:
+              {
+                de: "Ein Winkel wie beim Wasser, ein H bleibt außen vor.",
+                en: "A bent shape like water, with one H left aside.",
+              }
+            correct: false
+            info:
+              de: Alle drei H-Atome sind gebunden. Zähle die Bindungen.
+              en: All three H atoms are bonded. Count the bonds.
+          - text:
+              {
+                de: "Ein Tetraeder mit je einem H an allen vier Ecken.",
+                en: "A tetrahedron with an H at each of its four corners.",
+              }
+            correct: false
+            info:
+              de: Vier Bereiche ja, aber eine Ecke gehört keinem Atom.
+              en: Four regions, yes, but one corner belongs to no atom.
+        explanation:
+          de: "Zähle alle Bereiche, auch die freien. Dann schau, wo die Atome sitzen."
+          en: "Count all regions, lone pairs too. Then see where the atoms sit."
+      - type: number
+        id: bereiche-zaehlen
+        text:
+          de: Schwefel steht unter Sauerstoff. Im Molekül H₂S hat das S-Atom zwei Bindungen und zwei freie Paare. Wie viele Bereiche stoßen sich um das S-Atom ab?
+          en: Sulfur stands below oxygen. In H₂S the S atom has two bonds and two lone pairs. How many regions around the S atom repel each other?
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message:
+              de: Du zählst nur die Bindungen. Brauchen die freien Paare Platz?
+              en: You count only the bonds. Do the lone pairs need room?
+          - answer: 8
+            message:
+              de: Du zählst Elektronen. Ein Paar belegt nur einen Bereich.
+              en: You are counting electrons. A pair takes only one region.
+          - answer: 6
+            message:
+              de: Zähle jedes Paar nur einmal, eine Bindung ist ein Bereich.
+              en: Count each pair only once; one bond is one region.
+        hint:
+          de: Ein Bereich ist eine Bindung oder ein freies Paar.
+          en: A region is one bond or one lone pair.
+        explanation:
+          de: Deshalb ist auch H₂S gewinkelt.
+          en: That is why H₂S is bent too.
+      - type: single-choice
+        id: kohlendioxid-form
+        text:
+          de: In CO₂ hat das C-Atom zwei Doppelbindungen und kein freies Paar. Welche Form erwartest du?
+          en: In CO₂ the C atom has two double bonds and no lone pair. What shape do you expect?
+        options:
+          - text:
+              {
+                de: "Gewinkelt, wie Wasser, weil auch hier drei Atome sind.",
+                en: "Bent like water, because here too there are three atoms.",
+              }
+            correct: false
+            info:
+              de: Drei Atome allein sagen nichts. Vergleiche die freien Paare am mittleren Atom.
+              en: Three atoms alone say nothing. Compare the lone pairs on the middle atom.
+          - text:
+              {
+                de: "Ein Tetraeder, weil es vier Elektronenpaare sind.",
+                en: "A tetrahedron, because there are four electron pairs.",
+              }
+            correct: false
+            info:
+              de: Ein Doppelstrich zählt als ein Bereich.
+              en: A double line counts as one region.
+          - text:
+              {
+                de: "Linear: Die beiden O-Atome stehen auf entgegengesetzten Seiten.",
+                en: "Linear: the two O atoms sit on opposite sides.",
+              }
+            correct: true
+            info:
+              de: Zwei Bereiche halten den größten Abstand.
+              en: Two regions stay as far apart as possible.
+        explanation:
+          de: Zwei Bereiche weichen sich bis auf 180° aus.
+          en: Two regions push apart to 180°.
+      - type: matching
+        id: form-zuordnen
+        text:
+          de: Alex beschreibt Teilchen nach ihrem mittleren Atom. Welche Form gehört dazu?
+          en: Alex describes particles by their middle atom. Which shape belongs to each?
+        pairs:
+          - left: { de: "4 Bindungen, 0 freie Paare", en: "4 bonds, 0 lone pairs" }
+            right: { de: Tetraeder, en: Tetrahedron }
+          - left: { de: "3 Bindungen, 1 freies Paar", en: "3 bonds, 1 lone pair" }
+            right: { de: Dreiseitige Pyramide, en: Triangular pyramid }
+          - left: { de: "2 Bindungen, 2 freie Paare", en: "2 bonds, 2 lone pairs" }
+            right: { de: Gewinkelt, en: Bent }
+          - left: { de: "2 Doppelbindungen, 0 freie Paare", en: "2 double bonds, 0 lone pairs" }
+            right: { de: Gerade Linie, en: Straight line }
+        distractors:
+          - { de: Flaches Kreuz, en: Flat cross }
+          - { de: Flaches Dreieck, en: Flat triangle }
+        explanation:
+          de: Erst die Bereiche, dann die Atome.
+          en: First the regions, then the atoms.
+  - type: text
+    text:
+      de: Jetzt kennst du die Form. Zieht jedes Atom die Elektronen gleich stark an? Davon hängt ab, wie das Wasser-Molekül auf andere wirkt.
+      en: Now you know the shape. Does every atom pull the electrons equally hard? That decides how a water molecule acts on others.

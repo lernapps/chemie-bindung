@@ -27,9 +27,9 @@ published.
 | `elektronen` | `ionen-bilden` | beschreiben, wie durch Abgeben oder Aufnehmen von Elektronen Ionen entstehen | open |
 | | `elektronenpaarbindung` | die Elektronenpaarbindung beschreiben und erklären, warum Nichtmetall-Atome Paare teilen | open |
 | | `lewis-formeln` | Lewis-Formeln einfacher Moleküle zeichnen und lesen | open |
-| `molekuele` | `raeumliche-struktur-von-molekuelen` | den räumlichen Bau einfacher Moleküle beschreiben (Wasser, Methan) | open |
-| | `partialladungen-und-dipole` | erklären, wie Partialladungen entstehen, und Dipole erkennen | open |
-| | `wechselwirkungen-zwischen-teilchen` | Wechselwirkungen wie Wasserstoffbrücken nennen und Stoffeigenschaften erklären | open |
+| `molekuele` | `raeumliche-struktur-von-molekuelen` | den räumlichen Bau einfacher Moleküle beschreiben (Wasser, Methan) | `ammoniak-form`, `bereiche-zaehlen`, `kohlendioxid-form`, `form-zuordnen` |
+| | `partialladungen-und-dipole` | erklären, wie Partialladungen entstehen, und Dipole erkennen | `unterschied-nh`, `ammoniak-ladung`, `welche-dipole`, `strahl-beweis` |
+| | `wechselwirkungen-zwischen-teilchen` | Wechselwirkungen wie Wasserstoffbrücken nennen und Stoffeigenschaften erklären | `bruecke-bild`, `sieden-was-trennt`, `schwefelwasserstoff-kette`, `kraft-zuordnen` |
 | `eigenschaften` | `bindungstypen-vergleichen` | Stoffe nach ihrer Bindung ordnen | open |
 | | `struktur-und-eigenschaften-verbinden` | aus Bau und Bindung auf Eigenschaften eines Stoffs schließen | open |
 
@@ -151,7 +151,8 @@ For other pages see `.vibe/plans/01-chemie-bindung.md` "Quellen" and open each s
 `git show origin/vorgaben:konzepte/daten/stoffe.yaml`, check each value you use. Hazards from safety data sheets, ECHA or
 RiSU; drop what you cannot back, or list it in PLAN.md as „im PR nennen“. Never use gestis-api.dguv.de or any token
 nobody gave us. Unverified:
-hazards of the experiment on `ionengitter`; second sources for chapter 4; bond angles; water jet deflection.
+hazards of the experiment on `ionengitter`; second sources for chapter 4; balloon model and drop on a coin (chapter 3). Water jet: deflection is mainly induced charge on the
+drops, not turning dipoles (doi:10.1021/ed077p1520); never present it as proof of dipoles.
 Name global sources in `sources` of `src/app.yaml` only by asking the coordinator.
 
 ## Adding a chapter or round

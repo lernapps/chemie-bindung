@@ -1,0 +1,89 @@
+title: { de: Das brauchst du hier, en: What you need here }
+description:
+  de: Trends im Periodensystem, die du für Moleküle im Raum brauchst.
+  en: Periodic trends you need for molecules in space.
+recap: chemie/eigenschaften-im-periodensystem
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Ich kann Eigenschaften von Elementen innerhalb einer Gruppe oder Periode vergleichen und
+        Trends erklären (**Trends im Periodensystem**).
+
+        Du brauchst das hier, weil Atome die Elektronen einer Bindung verschieden stark an sich ziehen. Zwei Ideen
+        helfen dir: Ein Kern mit mehr Protonen zieht stärker. Elektronen, die weiter vom Kern entfernt sind, zieht er
+        schwächer.
+      en: |
+        Can you do this already? I can compare properties of elements within a group or a period and explain the trends
+        (**Periodic trends**).
+
+        You need it here because atoms pull the electrons of a bond towards themselves with different strength. Two
+        ideas help: a nucleus with more protons pulls harder. Electrons farther from the nucleus are pulled more weakly.
+  - type: single-choice
+    id: gruppe-anziehung
+    text:
+      de: Fluor steht in Gruppe VII über Chlor. Bei welchem Atom werden die Außenelektronen stärker angezogen?
+      en: Fluorine stands above chlorine in group VII. In which atom are the outer electrons pulled more strongly?
+    options:
+      - text: { de: "Bei Chlor, weil es mehr Protonen hat.", en: "In chlorine, because it has more protons." }
+        correct: false
+        info:
+          de: Mehr Protonen ziehen zwar stärker, aber prüfe auch, wie weit die Außenelektronen vom Kern weg sind.
+          en: More protons do pull harder, but also check how far the outer electrons are from the nucleus.
+      - text:
+          {
+            de: "Bei Fluor, weil seine Außenelektronen näher am Kern sind.",
+            en: "In fluorine, because its outer electrons are closer to the nucleus.",
+          }
+        correct: true
+        info:
+          de: In einer Gruppe nimmt der Abstand zum Kern nach unten zu.
+          en: Down a group the distance to the nucleus grows.
+      - text:
+          {
+            de: "Gleich stark, weil beide sieben Außenelektronen haben.",
+            en: "Equally, because both have seven outer electrons.",
+          }
+        correct: false
+        info:
+          de: Gleich viele Außenelektronen heißt nicht gleicher Abstand zum Kern.
+          en: The same number of outer electrons does not mean the same distance from the nucleus.
+    explanation:
+      de: In einer Gruppe kommt nach unten je eine Schale dazu.
+      en: Down a group one shell is added each time.
+  - type: single-choice
+    id: periode-anziehung
+    text:
+      de: Kohlenstoff und Sauerstoff stehen in derselben Periode. Welcher Satz stimmt?
+      en: Carbon and oxygen are in the same period. Which statement is true?
+    options:
+      - text:
+          {
+            de: "Sauerstoff zieht stärker, weil er bei gleich vielen Schalen mehr Protonen hat.",
+            en: "Oxygen pulls harder because it has more protons with the same number of shells.",
+          }
+        correct: true
+        info:
+          de: In einer Periode wächst die Kernladung von links nach rechts.
+          en: Across a period the nuclear charge grows from left to right.
+      - text:
+          {
+            de: "Kohlenstoff zieht stärker, weil er mehr Platz in der Außenschale hat.",
+            en: "Carbon pulls harder because it has more room in its outer shell.",
+          }
+        correct: false
+        info:
+          de: Freier Platz zieht nicht. Vergleiche die Protonenzahlen.
+          en: Empty room does not pull. Compare the numbers of protons.
+      - text:
+          {
+            de: "Beide ziehen gleich stark, weil sie in derselben Periode stehen.",
+            en: "Both pull equally because they are in the same period.",
+          }
+        correct: false
+        info:
+          de: Die Zahl der Schalen ist gleich, die der Protonen nicht.
+          en: The number of shells is the same, the number of protons is not.
+    explanation:
+      de: "Gleiche Schalenzahl, andere Kernladung: Das bestimmt den Unterschied."
+      en: "Same number of shells, different nuclear charge: that makes the difference."
