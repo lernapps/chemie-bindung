@@ -6,6 +6,8 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 ## Stand
 
 - [x] `lernapps init` und `update` (0.27.0), Skills, LICENSE, dieser Plan.
+- [ ] Recherche und Plan samt Inhaltsmethode liegen in `.vibe/plans/01-chemie-bindung.md` (Skizzen `.vibe/sketches/`) und warten
+      auf die Prüfung durch den Orchestrator (regeln.md Nachtrag 1); Haltepunkte nicht abgehakt.
 - [ ] **App noch nicht erzeugt.** `lernapps create` verweigert: „the plan … is in the phase explore: the creator
       must confirm the plan first“. Nicht umgehen (keine Antworten erfinden, App nicht von Hand schreiben). Der Mensch
       oder Orchestrator klärt das. Bis dahin läuft `lernapps check` nicht durch (`spawnSync vp ENOENT`).
