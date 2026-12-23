@@ -50,8 +50,8 @@ export const BLOECKE = [
         "Each ion has only neighbours of the other charge: an ionic lattice.",
       ),
       t(
-        "Das Bild zeigt eine Ebene. Im Kristall liegt auch davor und dahinter je ein Nachbar: sechs insgesamt.",
-        "The picture shows one layer. In the crystal there is also one neighbour in front and one behind: six in all.",
+        "Vier Nachbarn sah man, je einer liegt davor und dahinter: Ein Na⁺ hat sechs Cl⁻ als Nachbarn.",
+        "You saw four neighbours; one more lies in front and one behind: an Na⁺ has six Cl⁻ neighbours.",
       ),
     ],
     [t("Ordnen", "Order them"), t("Weiterdenken in 3D", "Think in 3D")],
@@ -70,8 +70,8 @@ export const BLOECKE = [
         "An ionic lattice. The hammer is about to hit the upper layers.",
       ),
       t(
-        "Die oberen Schichten sind verschoben. Jetzt liegen gleiche Ladungen nebeneinander.",
-        "The upper layers have shifted. Now equal charges are next to each other.",
+        "Die oberen Schichten sind verschoben. Gleiche Ladungen liegen sich gegenüber, die gelben Pfeile zeigen ihre Abstoßung.",
+        "The upper layers have shifted. Equal charges face each other; the yellow arrows show their repulsion.",
       ),
       t("Gleiche Ladungen stoßen sich ab: Der Kristall bricht.", "Equal charges repel: the crystal breaks."),
     ],

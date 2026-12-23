@@ -1,5 +1,14 @@
 import { expect, test } from "vite-plus/test";
-import { elektronen, gleicheNachbarn, SCHRITTE, teile, WEITE, type Teil } from "./IonengitterAnzeige.ts";
+import {
+  elektronen,
+  ebenenNachbarn,
+  gleicheNachbarn,
+  raumNachbarn,
+  SCHRITTE,
+  teile,
+  WEITE,
+  type Teil,
+} from "./IonengitterAnzeige.ts";
 
 const abstand = (a: Teil, b: Teil) => Math.hypot(a.x - b.x, a.y - b.y);
 
@@ -34,4 +43,10 @@ test("electron transfer: one electron moves, sodium plus, chlorine minus with ei
   expect([na.ladung, cl.ladung]).toEqual([1, -1]);
   for (const e of elektronen(2)) expect(Math.round(Math.hypot(e.x - cl.x, e.y - cl.y))).toBe(31);
   expect(SCHRITTE.uebergabe).toBe(3);
+});
+
+test("in 3D a sodium ion has six neighbours, all of the other charge", () => {
+  const sechs = [...ebenenNachbarn(), ...raumNachbarn()];
+  expect(sechs.length).toBe(6);
+  for (const t of sechs) expect(t.ladung).toBe(-1);
 });

@@ -10,9 +10,19 @@ vollständig. „du“ / „you“. Keine Klassenstufe in Texten, Titel, README.
 - [x] Baukasten in `src/components/`; `vp check`, `vp test`, `lernapps check` grün (noch ohne Seite, die ihn nutzt).
 - [x] Inhaltsleitfaden `.agents/skills/app-content/SKILL.md`; `src/app.yaml` (de, en), Platzhalter entfernt.
 - [x] Musterseite `gitter/ionengitter` gebaut (`lernapps check` grün; Hinweis `prerequisites-in-order` bis `ionenbindung`
-      steht). Offen: Lernenden- und Fachprüfung der Seite durch frische Agenten.
+      steht). Lernendenprüfung: 11 Funde (.vibe/pruefung/musterseite.md) behoben bzw. unter „Funde für den PR“. Offen: Fachprüfung.
 - [x] C-02, C-01 (`kugel`), C-03 aus `vorgaben` aed363b nach `src/components/` kopiert (Herkunft im Dateikopf).
 - [ ] Kapitel 1–4, zwei Schlussprüfungen, PR `work` → `main`.
+
+## Funde für den PR
+
+Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
+
+- `ordering`: nach dem Umstellen bleiben die Marken „×/am falschen Platz“ an nun richtigen Einträgen; bei 360 px sehr
+  schmale Einträge („nebeneina-nder“).
+- `ordering` und `matching` sagen bei Fehlern nur „Lies … noch einmal“.
+- C-02 `VersuchAnzeige` (#418) kennt keinen Vermutungsschritt und zeigt kein Ergebnis verdeckt; hier über doppelte
+  Schritte („Strom ist aus. Rate.“) gelöst.
 
 ## Auflagen des Orchestrators
 

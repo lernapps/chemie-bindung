@@ -15,6 +15,7 @@ Texte für alle Ansichten in beiden Sprachen: `texte.mjs` in diesem Ordner (Vorl
 | 1 | `IonengitterAnzeige` | `anziehung` (2), `gitter` (3), `schlag` (3) | |
 | 1 | `MetallgitterAnzeige` | `gitter` (2), `schlag` (2) | |
 | 2 | `IonengitterAnzeige` | `uebergabe` (3) | |
+| | | zu `gitter` | `davor`, `dahinter` (Wörter im 3D-Schritt) |
 | 2 | `MolekuelAnzeige` | `teilen`, `punkte`, `striche` (je 2) | `molekuel` |
 | 3 | `MolekuelAnzeige` | `raum` (2 bei h2o, nh3; sonst 1), `ladung` (3), `bruecke` (2) | `molekuel`; `drehen` (links, rechts, hoch, runter), `dezimal`, `brueckenName` |
 | 4 | alle drei | unverändert | |

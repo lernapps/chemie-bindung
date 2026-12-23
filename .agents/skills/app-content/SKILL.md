@@ -105,11 +105,24 @@ spot open and report it. Every `vue-component` has `nojs` in both languages.
 |---|---|---|---|
 | Bild deuten | `multiple-choice` / `single-choice` with `material` figure | `ionengitter`: `verschiebung-bricht` | judge a new picture, not the one shown before |
 | Zählen im Modell | `number` with `mistakes` | `paare-zaehlen` | values the page did not show |
-| Ursachenkette | `ordering`, items without numbers | `bruch-kette` | cause → effect |
+| Ursachenkette | `single-choice` between chains, or `ordering` if language does not give the order | `bruch-kette` | cause → effect |
 | Übertragen | `multiple-choice` | `kaliumchlorid-leitet` | another substance, a trap from the misconceptions |
 | Stoff ↔ Teilchen | `matching` with one distractor | `beobachtung-teilchen` | observation to explanation |
 | Unbekannter Stoff | `single-choice` + `matching` | chapter 4 | clues → kind of bonding |
 | Ionen verrechnen, Elektronenbilanz | `number` or `generated` | chapters 1, 2 | ratio, electrons given and taken |
+
+No trivial tasks (found on the pattern page). Before you keep one, solve it as a child who has not read the page:
+- `matching`: no shared words or everyday logic between left and right („leitet“ – „wandern“, „fest“ – „feste
+  Plätze“); distractors are misconceptions that sound like explanations, never obvious nonsense.
+- `ordering`: if language alone gives the order (hammer first, split last), use `single-choice` between whole causal
+  chains, the wrong ones built from misconceptions (`ionengitter`: `bruch-kette`). `ordering` has no distractors.
+- Never ask what „Merke“ or a sentence on the page says verbatim: give new samples with traps (liquid but not
+  conducting, was molten and is solid again).
+- Figures must not hand over the answer: label only part (first ion of each row) so the pattern must be applied.
+- `number`: a `mistakes` entry for each likely wrong count, not only the hint again.
+
+Also: every mark in a picture (arrows) is named in the sentence; a button must visibly change the picture; ask for a
+guess before an experiment shows its result; „Merke“ gives the reason („weil“), not just two facts.
 
 Rules: a task solvable without the page is rebuilt. Feedback names the mistake and the way, never the result. Every
 option has `info`; correct answers stand at changing places. `generated`: 67 seeds, a naive solver wrong on ≥ 70 %, no

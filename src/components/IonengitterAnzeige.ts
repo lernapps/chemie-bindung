@@ -80,6 +80,21 @@ export function elektronen(schritt: number): (Punkt & { id: string; wandert: boo
   return liste;
 }
 
+/** The sodium ion whose six neighbours "Think in 3D" shows: four in the picture, one in front, one behind. */
+export const MITTE = "2-2";
+
+/** The neighbour in front of MITTE (drawn lower left) and the one behind it (upper right). */
+export function raumNachbarn(): [Teil, Teil] {
+  const m = teile("gitter", 1).find((t) => t.id === MITTE) as Teil;
+  return [ion("davor", false, m.x - 62, m.y + 60), ion("dahinter", false, m.x + 62, m.y - 60)];
+}
+
+export function ebenenNachbarn(): Teil[] {
+  const alle = teile("gitter", 1);
+  const m = alle.find((t) => t.id === MITTE) as Teil;
+  return alle.filter((t) => Math.hypot(t.x - m.x, t.y - m.y) === WEITE);
+}
+
 /** Pairs of neighbours across the hit layer border that carry the same charge. */
 export function gleicheNachbarn(schritt: number): [Teil, Teil][] {
   const alle = teile("schlag", schritt);
