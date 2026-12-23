@@ -12,7 +12,7 @@ intro:
   en: |
     Salt shatters, copper bends, water is a liquid. Why? First you observe, then you use the bonding kit to see how the
     particles hold together.
-chapters: [gitter]
+chapters: [gitter, elektronen]
 sources:
   - title: { de: "Salze (Serlo, CC BY-SA 4.0)", en: "Salts (Serlo, German, CC BY-SA 4.0)" }
     url: https://de.serlo.org/chemie/77125/salze

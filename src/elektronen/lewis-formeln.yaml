@@ -1,0 +1,230 @@
+title: { de: Lewis-Formeln, en: Lewis structures }
+description:
+  de: Elektronenpaare als Striche zeichnen und lesen.
+  en: Drawing and reading electron pairs as lines.
+competencies: [lewis-formeln]
+blocks:
+  - type: text
+    text:
+      de: |
+        Am Ende kannst du **Lewis-Formeln** einfacher Moleküle zeichnen und lesen. Du brauchst **Außenelektronen** und
+        die **Elektronenpaarbindung**: Zwei Atome teilen ein Elektronenpaar.
+      en: |
+        By the end you can draw and read **Lewis structures** of simple molecules. You need **outer electrons** and the
+        **covalent bond**: two atoms share a pair of electrons.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Stoff:** In Alex' Chipstüte ist vor dem Öffnen oft Stickstoff. Die Chips werden darin lange nicht ranzig,
+            denn Stickstoff reagiert kaum. In Luft, also mit Sauerstoff, verderben sie mit der Zeit.
+          en: |
+            **Substance:** before it is opened, Alex's bag of crisps often holds nitrogen. The crisps stay fresh in it
+            for a long time, because nitrogen hardly reacts. In air, that is with oxygen, they go stale over time.
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: |
+            In einer Zeichnung eines Moleküls heißen Paare zwischen zwei Atomen **bindend**, Paare nur an einem Atom **frei**.
+
+            **Das siehst du:** das Wasser-Molekül mit Punkten. **Das bedienst du:** *Wer zählt was?* kreist ein, was bei
+            jedem Atom mitzählt.
+          en: |
+            In a drawing of a molecule, pairs between two atoms are called **bonding pairs**, pairs at only one atom **lone pairs**.
+
+            **What you see:** the water molecule with dots. **What you use:** *Who counts what?* circles what counts for
+            each atom.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          molekuel: h2o
+          ansicht: punkte
+          marke: { de: Formel, en: Formula }
+          bild:
+            de: Wasser-Molekül in der Punktschreibweise.
+            en: Water molecule in dot notation.
+          saetze:
+            - de: Jeder Punkt ist ein Außenelektron.
+              en: Each dot is one outer electron.
+            - de: Der Sauerstoff zählt acht Elektronen, jeder Wasserstoff zwei.
+              en: Oxygen counts eight electrons, each hydrogen two.
+          knoepfe:
+            - { de: "Wer zählt was?", en: "Who counts what?" }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Wasser mit Punkten. Der Sauerstoff hat zwei bindende und zwei freie Elektronenpaare, jedes H-Atom ein bindendes."
+          en: "Picture: water with dots. Oxygen has two bonding pairs and two lone pairs, each H atom one bonding pair."
+      - type: definition
+        term: { de: Lewis-Formel, en: Lewis structure }
+        explanation:
+          de: Eine Zeichnung eines Moleküls mit Elementzeichen, in der jeder Strich für ein Elektronenpaar steht, zwischen Atomen oder an einem Atom.
+          en: A drawing of a molecule with element symbols in which each line stands for one pair of electrons, between atoms or at one atom.
+      - type: text
+        text:
+          de: |
+            Nun Stickstoff: *Striche zeichnen* macht aus je zwei Punkten einen Strich.
+          en: |
+            Now nitrogen: *Draw lines* turns every two dots into one line.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          molekuel: n2
+          ansicht: striche
+          marke: { de: Formel, en: Formula }
+          bild:
+            de: Aus den Punkten eines Stickstoff-Moleküls werden Striche.
+            en: The dots of a nitrogen molecule become lines.
+          saetze:
+            - de: Je zwei Punkte bilden ein Elektronenpaar.
+              en: Two dots make one electron pair.
+            - de: "Drei bindende Paare (Dreifachbindung) und je ein freies Paar."
+              en: "Three bonding pairs (a triple bond) and one lone pair on each atom."
+          knoepfe:
+            - { de: Striche zeichnen, en: Draw lines }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Lewis-Formel von N₂ mit drei Strichen zwischen den Atomen und einem freien Paar an jedem Atom."
+          en: "Picture: Lewis structure of N₂ with three lines between the atoms and one lone pair on each."
+      - type: text
+        text:
+          de: |
+            So zeichnest du: Außenelektronen aller Atome zusammenzählen. Atome durch Striche verbinden. Die übrigen Paare
+            verteilen, bis jedes Atom acht zählt (H: zwei). Reicht es nicht, wird aus freien Paaren eine Mehrfachbindung.
+          en: |
+            How to draw one: add up the outer electrons of all atoms. Join the atoms with lines. Spread the remaining
+            pairs until each atom counts eight (H: two). If that is not enough, lone pairs turn into a multiple bond.
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Die starke Dreifachbindung in N₂ ist schwer zu trennen. Deshalb reagiert Stickstoff kaum. Freie Paare
+                gehören dazu, weil sie bei acht mitzählen.
+              en: |
+                The strong triple bond in N₂ is hard to break. That is why nitrogen hardly reacts. Lone pairs belong in
+                the drawing because they count towards eight.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: kohlenstoffdioxid
+        text:
+          de: Kohlenstoff hat 4 Außenelektronen, Sauerstoff 6. Welche Lewis-Formel von CO₂ stimmt?
+          en: Carbon has 4 outer electrons, oxygen 6. Which Lewis structure of CO₂ is correct?
+        material:
+          - type: figure
+            image: images/elektronen-co2.svg
+            alt:
+              de: "Vier Zeichnungen von CO₂. A: zwei Doppelstriche, keine weiteren Striche. B: zwei Einfachstriche, an jedem O drei freie Paare. C: zwei Doppelstriche, an jedem O zwei freie Paare. D: zwei Doppelstriche, an jedem O zwei und am C zwei freie Paare."
+              en: "Four drawings of CO₂. A: two double lines, no other lines. B: two single lines, three lone pairs on each O. C: two double lines, two lone pairs on each O. D: two double lines, two lone pairs on each O and two on C."
+            caption:
+              de: "**Formel:** Vier Vorschläge für Kohlenstoffdioxid."
+              en: "**Formula:** four suggestions for carbon dioxide."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        options:
+          - text: { de: Zeichnung A, en: Drawing A }
+            correct: false
+            info:
+              de: Zähle die Elektronen an einem O-Atom. Fehlt dort etwas?
+              en: Count the electrons at one O atom. Is something missing?
+          - text: { de: Zeichnung B, en: Drawing B }
+            correct: false
+            info:
+              de: Zähle die Elektronen am C-Atom. Hat es genug?
+              en: Count the electrons at the C atom. Does it have enough?
+          - text: { de: Zeichnung C, en: Drawing C }
+            correct: true
+            info:
+              de: Jedes Atom zählt acht, zusammen sind es 16 Außenelektronen.
+              en: Each atom counts eight, 16 outer electrons altogether.
+          - text: { de: Zeichnung D, en: Drawing D }
+            correct: false
+            info:
+              de: Zähle alle Elektronen in der Zeichnung und vergleiche mit 4 + 6 + 6.
+              en: Count all electrons in the drawing and compare with 4 + 6 + 6.
+        explanation:
+          de: "Prüfe immer beides: die Summe aller Außenelektronen und die Zahl an jedem Atom."
+          en: "Always check both: the total of outer electrons and the number at each atom."
+      - type: number
+        id: striche-chlor
+        text:
+          de: Wie viele Striche hat die Lewis-Formel von Cl₂ insgesamt? Ein Chlor-Atom hat 7 Außenelektronen.
+          en: How many lines does the Lewis structure of Cl₂ have altogether? A chlorine atom has 7 outer electrons.
+        answer: 7
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message:
+              de: Das sind nur die bindenden Paare. Was ist mit den freien?
+              en: Those are only the bonding pairs. What about the lone pairs?
+          - answer: 14
+            message:
+              de: Du zählst Elektronen. Ein Strich steht für zwei davon.
+              en: You are counting electrons. One line stands for two of them.
+          - answer: 6
+            message:
+              de: Das sind die freien Paare. Fehlt noch der Strich zwischen den Atomen?
+              en: Those are the lone pairs. Is the line between the atoms still missing?
+        hint:
+          de: Zähle die Außenelektronen beider Atome und bilde Paare.
+          en: Count the outer electrons of both atoms and make pairs.
+        explanation:
+          de: Alle Außenelektronen stehen in der Formel, je zwei als ein Strich.
+          en: All outer electrons appear in the structure, two to a line.
+      - type: matching
+        id: formeln-lesen
+        text:
+          de: Zeichne die Lewis-Formeln auf Papier. Was findest du darin?
+          en: Draw the Lewis structures on paper. What do you find in them?
+        pairs:
+          - left: { de: "NH₃ (N: 5 Außenelektronen)", en: "NH₃ (N: 5 outer electrons)" }
+            right: { de: "drei Einfachbindungen, ein freies Paar", en: "three single bonds, one lone pair" }
+          - left: { de: "CH₄ (C: 4)", en: "CH₄ (C: 4)" }
+            right: { de: "vier Einfachbindungen, kein freies Paar", en: "four single bonds, no lone pair" }
+          - left: { de: "HCl (Cl: 7)", en: "HCl (Cl: 7)" }
+            right: { de: "eine Einfachbindung, drei freie Paare", en: "one single bond, three lone pairs" }
+          - left: { de: "O₂ (O: 6)", en: "O₂ (O: 6)" }
+            right: { de: "eine Doppelbindung, vier freie Paare", en: "one double bond, four lone pairs" }
+        distractors:
+          - { de: "drei Einfachbindungen, kein freies Paar", en: "three single bonds, no lone pair" }
+          - { de: "eine Einfachbindung, sechs freie Paare", en: "one single bond, six lone pairs" }
+        explanation:
+          de: H-Atome haben nie freie Paare. Die freien Paare sitzen an den anderen Atomen.
+          en: H atoms never have lone pairs. Lone pairs sit on the other atoms.
+      - type: open-task
+        id: wasserstoffperoxid-zeichnen
+        task:
+          de: "Zeichne auf Papier die Lewis-Formel von H₂O₂. Die Atome sind so verbunden: H, O, O, H. O hat 6 Außenelektronen. Prüfe dann mit den Punkten."
+          en: "Draw the Lewis structure of H₂O₂ on paper. The atoms are joined like this: H, O, O, H. O has 6 outer electrons. Then check against the points."
+        points:
+          - text:
+              {
+                de: Zwischen den Atomen steht jeweils genau ein Strich.,
+                en: There is exactly one line between neighbouring atoms.,
+              }
+            source: /elektronen/lewis-formeln/#erklaeren
+          - text: { de: Jedes O-Atom hat zwei freie Paare., en: Each O atom has two lone pairs. }
+            source: /elektronen/lewis-formeln/#erklaeren
+          - text:
+              { de: Jedes O zählt acht Elektronen und jedes H zwei., en: Each O counts eight electrons and each H two. }
+            source: /elektronen/lewis-formeln/#erklaeren
+        solution:
+          de: "Insgesamt 14 Außenelektronen, also 7 Striche: H−O−O−H mit zwei freien Paaren an jedem O."
+          en: "14 outer electrons in total, so 7 lines: H−O−O−H with two lone pairs on each O."
+  - type: text
+    text:
+      de: |
+        Jetzt weißt du, warum Salzwasser leitet und Zuckerwasser nicht: Salz besteht aus Ionen, Zucker aus ungeladenen
+        Molekülen. Doch eine Lewis-Formel ist flach. Wie sieht ein Wasser-Molekül im Raum aus?
+      en: |
+        Now you know why salt water conducts and sugar water does not: salt is made of ions, sugar of molecules without
+        charge. But a Lewis structure is flat. What does a water molecule look like in space?
