@@ -41,6 +41,8 @@ begründen aus diesem Bau Eigenschaften von Stoffen (Leitidee aus Issue #422).
 - Genehmiger ist der Orchestrator im Auftrag des Menschen (regeln.md Nachtrag 1), nicht ein „Creator“.
 - Ende ist der PR `work` → `main`. Veröffentlichen, Listing und jeder Push auf `main` sind gestrichen (regeln.md §6);
   Merge und Katalogeintrag machen Mensch und Orchestrator. Die betreffenden Commit-Aufgaben werden übersprungen.
+- Selbsteinschätzung: 22 Übungen (2 je Seite) statt etwa 15–20: mit nur einer Übung je Seite gäbe es nie „Kannst du
+  wahrscheinlich schon“.
 
 ## Notes
 
@@ -129,6 +131,9 @@ Lehrpläne KMK, Hessen, Bayern, NRW; diese habe ich nicht selbst geöffnet).
   `daten/stoffe.yaml`: ungeprüft. Vor dem PR belegen oder dort als ungeprüft nennen (Auflage 6).
 - Kein Video ausgewählt.
 - `naiv(task)` und 67 Seeds (regeln.md §4) für `generated`-Blöcke in YAML: Weg noch ungeklärt; sonst Test in `src/components/`.
+**Prüfungen** (.vibe/pruefung/): Musterseite, ganze App als Kind der Zielstufe, Fach/Sicherheit/Bildrechte. Funde
+behoben (Commit „Funde der beiden Gesamtprüfungen behoben“); offen: GHS06/04/09 bei Chlor (Komponente C-02). Die
+Behebungen wurden nicht von einem frischen Agenten nachgeprüft.
 
 ## Explore
 
@@ -307,8 +312,8 @@ ergänzen, `npx vp build`, `lernapps check`, Inhaltsleitfaden nachziehen.
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Baukasten IonengitterAnzeige (Ansichten gitter, schlag) mit Test nach src/components/ bringen und die Musterseite gitter/ionengitter bauen: zeigt Beobachtung, Modell und vier Übungen aus mindestens zwei Arten.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 fertig: MetallgitterAnzeige, Ansicht anziehung, Wiederholung, Seiten ionenbindung und metallbindung; zeigt Ionengitter und Metallgitter im Vergleich.
