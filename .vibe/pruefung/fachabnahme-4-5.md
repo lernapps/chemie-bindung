@@ -85,3 +85,19 @@ Sonst nichts, was den Merge aufhält.
 
 - Ob Salz im Reagenzglas über dem Brenner wirklich fest bleibt (nur Literaturwert 801 °C, kein Versuch).
 - Andere Seiten und andere Punkte der Fachabnahme.
+
+## Nachprüfung der Behebung (Commit d42d78a)
+
+Im Browser, 360 px, Deutsch und Englisch, nur die geänderten Stellen. Nichts an der App geändert.
+
+| Stelle | Jetzt | Urteil |
+|---|---|---|
+| `kraft-zuordnen`, Erklärung (**war „muss vor dem Merge“**) | „Sieden trennt Moleküle voneinander, keine Bindungen. …“ / „Boiling separates molecules from each other; it breaks no bonds. …“ | behoben, eindeutig |
+| `bruecke-bild`, Erklärung | „Nötig: H an O, N oder F, gegenüber ein freies Paar.“ / „Needed: H on O, N or F, facing a lone pair.“ | behoben, fachlich richtig |
+| `kraefte-ohne-bruecke`, Erklärung | „Größere Moleküle: stärkere Van-der-Waals-Kräfte. Dipole: zusätzlich Dipol-Dipol-Kräfte.“ (en gleich) | behoben, erscheint nach „Richtig!“ |
+| `schwefelwasserstoff-kette`, Option 4 | „Gewinkelt hebt sich nichts auf. Auch unpolare Moleküle ziehen sich an.“ / „Bent, nothing cancels. …“ | behoben, richtig (H₂S ist ein schwacher Dipol) |
+| Astat auf `gitter/brauchst-du` und `molekuele/partialladungen-und-dipole` | „Astat (At): …, Hauptgruppe VII, Art unbekannt.“ / „kind unknown“; Legende „Art unbekannt“ | behoben |
+
+Alle vier Übungen im Browser gelöst: Die richtigen Antworten werden weiter angenommen, kein Überlauf bei 360 px.
+Offen bleibt nur der Vorschlag, bei Ethanal die Formel statt des Etiketts „(Dipol, alle H am C)“ zu zeigen (kein
+Fehler). **Muss vor dem Merge: nichts mehr.**
