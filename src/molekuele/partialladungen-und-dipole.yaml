@@ -84,7 +84,7 @@ blocks:
             metall: { de: Metall, en: metal }
             nichtmetall: { de: Nichtmetall, en: non-metal }
             grenzfall: { de: Halbmetall, en: metalloid }
-            unbekannt: { de: unbekannt, en: unknown }
+            unbekannt: { de: Art unbekannt, en: kind unknown }
             enName: { de: Elektronegativität, en: Electronegativity }
             enKlein: { de: kleine Elektronegativität, en: low electronegativity }
             enGross: { de: große Elektronegativität, en: high electronegativity }

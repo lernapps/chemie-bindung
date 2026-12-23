@@ -153,8 +153,8 @@ blocks:
               de: N hat ein freies Paar und zieht das H von Wasser an.
               en: N has a lone pair and attracts the H of water.
         explanation:
-          de: Prüfe H und Ziel.
-          en: Check the H and the target.
+          de: "Nötig: H an O, N oder F, gegenüber ein freies Paar."
+          en: "Needed: H on O, N or F, facing a lone pair."
       - type: single-choice
         id: sieden-was-trennt
         text:
@@ -240,8 +240,8 @@ blocks:
           de: "Ändert sich beim Sieden etwas in oder zwischen den Molekülen?"
           en: "On boiling, does something change inside or between the molecules?"
         explanation:
-          de: "Sieden trennt Moleküle, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül."
-          en: "Boiling parts molecules, not bonds. Only the substance is liquid, never a molecule."
+          de: "Sieden trennt Moleküle voneinander, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül."
+          en: "Boiling separates molecules from each other; it breaks no bonds. Only the substance is liquid, never a molecule."
         links:
           - title: { de: "Methan (Wikipedia)", en: "Methane (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Methan
@@ -287,8 +287,8 @@ blocks:
               }
             correct: false
             info:
-              de: Auch unpolare Moleküle ziehen sich an.
-              en: Even non-polar molecules attract each other.
+              de: Gewinkelt hebt sich nichts auf. Auch unpolare Moleküle ziehen sich an.
+              en: Bent, nothing cancels. Even non-polar molecules attract each other.
         explanation:
           de: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
           en: Compare the partial charges first, then the kind of attraction.
@@ -385,7 +385,11 @@ blocks:
               }
             correct: false
             info: { de: "Woran hängen seine H?", en: "What are its H atoms bonded to?" }
-        explanation: { de: "Prüfe Größe, Dipol und H an O, N oder F.", en: "Check size, dipole and H on O, N or F." }
+        explanation:
+          {
+            de: "Größere Moleküle: stärkere Van-der-Waals-Kräfte. Dipole: zusätzlich Dipol-Dipol-Kräfte.",
+            en: "Larger molecules: stronger Van der Waals forces. Dipoles: dipole-dipole forces in addition.",
+          }
         links:
           - title: { de: "Propan (Wikipedia)", en: "Propane (Wikipedia, German)" }
             url: https://de.wikipedia.org/wiki/Propan

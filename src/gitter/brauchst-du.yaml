@@ -67,7 +67,7 @@ blocks:
         metall: { de: Metall, en: metal }
         nichtmetall: { de: Nichtmetall, en: non-metal }
         grenzfall: { de: Halbmetall, en: metalloid }
-        unbekannt: { de: unbekannt, en: unknown }
+        unbekannt: { de: Art unbekannt, en: kind unknown }
     nojs:
       de: "Periodensystem: Metalle stehen links und in der Mitte, Nichtmetalle rechts oben, Wasserstoff links oben."
       en: "Periodic table: metals are on the left and in the middle, non-metals at the top right, hydrogen at the top left."
