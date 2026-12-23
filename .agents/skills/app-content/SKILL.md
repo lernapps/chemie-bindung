@@ -148,8 +148,10 @@ Facts only, no copied sentences. Opened 2026-12-23:
   conduct, no GHS pictogram.
 
 For other pages see `.vibe/plans/01-chemie-bindung.md` "Quellen" and open each source before use. Material values:
-`git show origin/vorgaben:konzepte/daten/stoffe.yaml`, check each value you use. Hazards from GESTIS. Unverified:
-GESTIS for the experiment on `ionengitter`; second sources for chapter 4; bond angles; water jet deflection.
+`git show origin/vorgaben:konzepte/daten/stoffe.yaml`, check each value you use. Hazards from safety data sheets, ECHA or
+RiSU; drop what you cannot back, or list it in PLAN.md as „im PR nennen“. Never use gestis-api.dguv.de or any token
+nobody gave us. Unverified:
+hazards of the experiment on `ionengitter`; second sources for chapter 4; bond angles; water jet deflection.
 Name global sources in `sources` of `src/app.yaml` only by asking the coordinator.
 
 ## Adding a chapter or round

@@ -36,7 +36,8 @@ Gemeinsame Laufzeit und Vorlage, nicht in der App behoben:
 5. Kapitel 4: Löslichkeit ergänzen. Die Vorhersage zum unbekannten Stoff im Labor prüfen lassen: C-02 einer anderen
    Session, folgt in `vorgaben`. Nicht nachbauen; fehlt sie, Stelle offen lassen.
 6. Vor dem PR belegen oder im PR „ungeprüft“ nennen: Zweitquellen für `bindungstypen-vergleichen` und
-   `struktur-und-eigenschaften-verbinden`, GESTIS, Stoffwerte, Bindungswinkel, Wasserstrahl. „Kovalente Bindung“
+   `struktur-und-eigenschaften-verbinden`, Gefahren (Sicherheitsdatenblatt, ECHA oder RiSU; nie gestis-api.dguv.de oder
+   fremde Token), Stoffwerte, Bindungswinkel, Wasserstrahl. „Kovalente Bindung“
    (Wikipedia) ist CC BY-SA.
 
 ## Seiten
