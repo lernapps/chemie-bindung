@@ -320,7 +320,7 @@ blocks:
           en: Four new substances of which you know only the structure. Which set of properties fits which?
         pairs:
           - left: { de: "Gitter aus Mg²⁺ und O²⁻", en: "Lattice of Mg²⁺ and O²⁻" }
-            right: { de: "schmilzt heiß, kaum löslich", en: "melts hot, barely dissolves" }
+            right: { de: "schmilzt heiß, spröde, kaum löslich", en: "melts hot, brittle, barely dissolves" }
           - left: { de: "Kleine Moleküle mit O-H-Gruppe", en: "Small molecules with an O-H group" }
             right: { de: "flüssig, mischbar, leitet kaum", en: "liquid, mixes, barely conducts" }
           - left: { de: "Lange Ketten nur aus C und H", en: "Long chains of C and H only" }
@@ -329,7 +329,7 @@ blocks:
             right: { de: "leitet fest, lässt sich walzen", en: "conducts solid, can be rolled" }
         distractors:
           - { de: "löslich, Lösung leitet gut", en: "dissolves, solution conducts" }
-          - { de: "schmilzt heiß, leitet fest", en: "melts hot, conducts solid" }
+          - { de: "leitet fest, zerspringt", en: "conducts solid, shatters" }
         hint:
           de: "Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und kann Wasser anpacken?"
           en: "Ask for each substance: which particles are they, how strongly do they hold, what can move, and can water get hold?"
