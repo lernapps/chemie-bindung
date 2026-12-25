@@ -1,0 +1,348 @@
+title: { de: Partialladungen und Dipole, en: Partial charges and dipoles }
+description:
+  de: Wie Teilladungen in Molekülen entstehen und wann ein Molekül ein Dipol ist.
+  en: How partial charges arise in molecules and when a molecule is a dipole.
+competencies: [partialladungen-und-dipole]
+blocks:
+  - type: text
+    text:
+      de: |
+        Du atmest Sauerstoff, du trinkst Wasser. Beide bestehen aus **Molekülen**. Das sind Teilchen aus fest
+        verbundenen Atomen. In den Atomen stecken Elektronen. Wie sind sie im Molekül verteilt?
+
+        Am Ende erkennst du, ob ein Molekül eine Plusseite und eine Minusseite hat.
+      en: |
+        You breathe oxygen and you drink water. Both are made of **molecules**. These are particles of firmly
+        joined atoms. Atoms contain electrons. How are they spread in a molecule?
+
+        By the end you can tell whether a molecule has a plus side and a minus side.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Alex aus deiner Laborgruppe reibt einen Luftballon an den Haaren und hält ihn neben einen dünnen Wasserstrahl. Rate zuerst:
+            Passiert etwas? Probiere es selbst am Wasserhahn. Das
+            Ergebnis steht bei der Erklärung.
+          en: |
+            Alex from your lab group rubs a balloon against some hair and holds it next to a thin stream of water. Guess first: does anything
+            happen? Try it yourself at the tap. The result is
+            shown with the explanation.
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: figure
+        image: images/molekuele-wasserstrahl.svg
+        alt:
+          de: "Zwei Bilder. A: Der Wasserstrahl fällt gerade. B: Ein geladener Stab steht daneben, der Strahl biegt sich zum Stab."
+          en: "Two pictures. A: the stream falls straight. B: a charged rod stands beside it and the stream bends towards the rod."
+        caption:
+          de: "**Stoff:** Der Strahl biegt sich zum geladenen Gegenstand, egal ob dieser positiv oder negativ geladen ist."
+          en: "**Substance:** the stream bends towards the charged object, whether it is charged positive or negative."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            **Vorsicht mit der Deutung.** Der Strahl beweist allein noch nicht, dass Wasser-Moleküle Plus- und
+            Minusseiten haben. Forschende erklären die Ablenkung vor allem so: Der Stab verschiebt geladene Teilchen
+            (Ionen) im Wasser. Dadurch sind die Tropfen selbst geladen und werden angezogen. Ob Moleküle Ladungen
+            tragen, prüfst du im Modell.
+          en: |
+            **Careful with the explanation.** The stream alone does not prove that water molecules have plus and minus
+            sides. Researchers explain the bending mainly like this: the rod shifts charged particles (ions) in the
+            water. So the drops themselves carry a charge and are attracted. Whether molecules carry charges, you check
+            with the model.
+      - type: definition
+        term: { de: Elektronegativität, en: Electronegativity }
+        explanation:
+          de: Ein Maß dafür, wie stark ein Atom die Elektronen einer Bindung zu sich zieht.
+          en: A measure of how strongly an atom pulls the electrons of a bond towards itself.
+      - type: text
+        text:
+          de: |
+            **Das siehst du:** ein Periodensystem, jedes Element hat eine Elektronegativität.
+            **Das bedienst du:** Tippe auf ein Element, darunter steht die Zahl. Vergleiche O und H.
+          en: |
+            **What you see:** a periodic table, each element has an electronegativity.
+            **What you use:** tap an element, the number appears below. Compare O and H.
+      - type: vue-component
+        component: PeriodensystemAnzeige
+        props:
+          elemente: { data: elemente }
+          sichten: [en]
+          nebengruppen: aus
+          auswahl: O
+          texte:
+            tafel: { de: Periodensystem mit Elektronegativität, en: Periodic table with electronegativity }
+            hinweis: { de: Tippe auf ein Element., en: Tap an element. }
+            nummer: { de: Nummer, en: Number }
+            periode: { de: "Periode {n}", en: "period {n}" }
+            hauptgruppe: { de: "Hauptgruppe {n}", en: "main group {n}" }
+            nebengruppe: { de: Nebengruppe, en: transition group }
+            ohne: { de: ohne Wert, en: no value }
+            komma: { de: ",", en: "." }
+            metall: { de: Metall, en: metal }
+            nichtmetall: { de: Nichtmetall, en: non-metal }
+            grenzfall: { de: Halbmetall, en: metalloid }
+            unbekannt: { de: Art unbekannt, en: kind unknown }
+            enName: { de: Elektronegativität, en: Electronegativity }
+            enKlein: { de: kleine Elektronegativität, en: low electronegativity }
+            enGross: { de: große Elektronegativität, en: high electronegativity }
+            keinWert: { de: ohne Wert, en: no value }
+        nojs:
+          de: "Periodensystem: Die Elektronegativität wächst in einer Periode nach rechts und sinkt in einer Gruppe nach unten. H hat 2,20, C 2,55, N 3,04, O 3,44, Cl 3,16."
+          en: "Periodic table: electronegativity grows to the right in a period and falls down a group. H has 2.20, C 2.55, N 3.04, O 3.44, Cl 3.16."
+      - type: text
+        text:
+          de: |
+            Ist der Unterschied größer als etwa 0,4, zieht ein Atom die Elektronen näher zu sich: Die Bindung ist
+            **polar**. Dieses Atom trägt eine kleine **Teilladung** (Fachwort: **Partialladung**) δ− (delta minus), das andere δ+. Das ist viel
+            weniger als die Ladung eines Ions. Zwischen C und H (0,35) gilt die Bindung als unpolar.
+
+            Die 0,4 sind nur eine Faustregel, und der Übergang zu Ionen ist fließend: Ist der Unterschied sehr groß, wie
+            bei Natrium und Chlor (2,23), geht das Elektron fast ganz hinüber. Dann entstehen Ionen, wie im Kochsalz.
+
+            Tippe in jedem Bild auf *Elektronegativität*, dann auf *Teilladungen*. Vergleiche Wasser mit
+            Kohlenstoffdioxid. Wasser ist gewinkelt, Kohlenstoffdioxid gerade.
+          en: |
+            If the difference is larger than about 0.4, one atom draws the electrons closer: the bond is **polar**. That
+            atom carries a small **partial charge** δ− (delta minus), the other δ+. This is much less than the charge of
+            an ion. Between C and H (0.35) the bond counts as non-polar.
+
+            The 0.4 is only a rule of thumb, and the change to ions is gradual: if the difference is very large, as with
+            sodium and chlorine (2.23), the electron moves over almost completely. Then ions form, as in table salt.
+
+            In each picture press *Electronegativity*, then *Partial charges*. Compare water with carbon
+            dioxide. Water is bent, carbon dioxide is straight.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          ansicht: ladung
+          molekuel: h2o
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            {
+              de: Wasser-Molekül mit Elektronegativität und Teilladungen.,
+              en: Water molecule with electronegativity and partial charges.,
+            }
+          saetze:
+            - { de: Ein Wasser-Molekül., en: A water molecule. }
+            - de: "Sauerstoff zieht Elektronen stärker an als Wasserstoff: größere Zahl, kräftigerer Ring."
+              en: "Oxygen attracts electrons more strongly than hydrogen: bigger number, stronger ring."
+            - de: "O ist δ−, die H-Atome sind δ+. Unten die Plusseite, oben die Minusseite."
+              en: "O is δ−, the H atoms are δ+. The plus side is below, the minus side on top."
+          knoepfe:
+            - { de: Elektronegativität, en: Electronegativity }
+            - { de: Teilladungen, en: Partial charges }
+          zurueck: { de: Zurücksetzen, en: Reset }
+          dezimal: { de: ",", en: "." }
+        nojs:
+          de: "Bild: Wasser mit O (3,44) δ− und zwei H (2,20) δ+."
+          en: "Picture: water with O (3.44) δ− and two H (2.20) δ+."
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          ansicht: ladung
+          molekuel: co2
+          marke: { de: Teilchen, en: Particles }
+          bild: { de: Kohlenstoffdioxid-Molekül mit Teilladungen., en: Carbon dioxide molecule with partial charges. }
+          saetze:
+            - { de: Ein Kohlenstoffdioxid-Molekül. Es ist gerade., en: A carbon dioxide molecule. It is straight. }
+            - de: O zieht Elektronen stärker an als C.
+              en: O attracts electrons more strongly than C.
+            - de: "Zwei polare Bindungen, aber die δ− sitzen auf entgegengesetzten Seiten: Es gibt keine Plus- und Minusseite."
+              en: "Two polar bonds, but the δ− sit on opposite sides: there is no plus side and minus side."
+          knoepfe:
+            - { de: Elektronegativität, en: Electronegativity }
+            - { de: Teilladungen, en: Partial charges }
+          zurueck: { de: Zurücksetzen, en: Reset }
+          dezimal: { de: ",", en: "." }
+        nojs:
+          de: "Bild: CO₂ ist gerade. Beide O sind δ−, C ist δ+. Die Ladungen gleichen sich aus."
+          en: "Picture: CO₂ is straight. Both O are δ−, C is δ+. The charges balance out."
+      - type: definition
+        term: { de: Partialladung, en: Partial charge }
+        explanation:
+          de: Eine Teilladung. Die kleine Ladung δ+ oder δ− an einem Atom, dessen Bindung polar ist.
+          en: The small charge δ+ or δ− on an atom whose bond is polar.
+      - type: definition
+        term: { de: Dipol, en: Dipole }
+        explanation:
+          de: Ein Molekül, bei dem die Mitte der positiven und die Mitte der negativen Teilladungen nicht am selben Ort liegen.
+          en: A molecule in which the centre of the positive and the centre of the negative partial charges lie in different places.
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Ein Molekül ist ein Dipol, wenn es polare Bindungen hat **und** sich ihre Wirkung nicht aufhebt. Darum
+                zählt die Form mit.
+              en: |
+                A molecule is a dipole if it has polar bonds **and** their effects do not cancel. That is why the shape
+                matters.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: number
+        id: unterschied-nh
+        text:
+          de: Lies im Periodensystem ab. Wie groß ist der Unterschied der Elektronegativität zwischen N und H? Runde auf zwei Nachkommastellen.
+          en: Read it in the periodic table. How big is the difference in electronegativity between N and H? Round to two decimals.
+        answer: 0.84
+        tolerance: 0.005
+        mistakes:
+          - answer: 0.8
+            message:
+              de: Du hast zu grob gerundet. Gefragt sind zwei Nachkommastellen.
+              en: You rounded too much. The question asks for two decimals.
+          - answer: 5.24
+            message:
+              de: Du hast die Werte addiert. Gefragt ist der Unterschied.
+              en: You added the values. The question asks for the difference.
+          - answer: 1.24
+            message:
+              de: Du hast mit O gerechnet. Gesucht ist N.
+              en: You used O. The question is about N.
+          - answer: 0.49
+            message:
+              de: Du hast mit C gerechnet. Gesucht ist H.
+              en: You used C. The question is about H.
+        hint:
+          de: Ziehe den kleineren Wert vom größeren ab.
+          en: Subtract the smaller value from the larger one.
+        explanation:
+          de: Der Unterschied liegt über 0,4, also ist die N–H-Bindung polar.
+          en: The difference is above 0.4, so the N–H bond is polar.
+      - type: single-choice
+        id: ammoniak-ladung
+        text:
+          de: Wie sind die Teilladungen im Ammoniak NH₃ verteilt?
+          en: How are the partial charges distributed in ammonia NH₃?
+        options:
+          - text:
+              {
+                de: "N ist δ+, weil es in der Mitte sitzt. Die H-Atome sind δ−.",
+                en: "N is δ+ because it sits in the middle. The H atoms are δ−.",
+              }
+            correct: false
+            info:
+              de: Die Lage entscheidet nicht, sondern wer stärker zieht.
+              en: The position does not decide; what matters is which atom pulls harder.
+          - text: { de: "N ist N³⁻, jedes H ist H⁺.", en: "N is N³⁻, each H is H⁺." }
+            correct: false
+            info:
+              de: Teilladungen sind keine Ionenladungen. Die Elektronen bleiben geteilt.
+              en: Partial charges are not ion charges. The electrons stay shared.
+          - text: { de: "N ist δ−, die H-Atome sind δ+.", en: "N is δ−, the H atoms are δ+." }
+            correct: true
+            info:
+              de: N zieht die Bindungselektronen zu sich.
+              en: N draws the bonding electrons towards itself.
+          - text:
+              {
+                de: "Alle Atome sind neutral, weil sie Elektronen teilen.",
+                en: "All atoms are neutral because they share electrons.",
+              }
+            correct: false
+            info:
+              de: Geteilt heißt nicht gleich verteilt. Vergleiche die Elektronegativitäten.
+              en: Shared does not mean shared equally. Compare the electronegativities.
+        explanation:
+          de: Wer die größere Zahl hat, bekommt δ−.
+          en: The atom with the bigger number gets δ−.
+      - type: multiple-choice
+        id: welche-dipole
+        text:
+          de: Welche Moleküle sind Dipole? Denk an die Form.
+          en: Which molecules are dipoles? Think of the shape.
+        options:
+          - text: { de: "H₂ (zwei gleiche Atome)", en: "H₂ (two equal atoms)" }
+            correct: false
+            info:
+              de: Gleiche Atome ziehen gleich stark.
+              en: Equal atoms pull equally hard.
+          - text: { de: "HCl (zwei verschiedene Atome)", en: "HCl (two different atoms)" }
+            correct: true
+            info:
+              de: Cl zieht stärker, und es gibt nur eine Bindung.
+              en: Cl pulls harder, and there is only one bond.
+          - text: { de: "CCl₄ (Tetraeder)", en: "CCl₄ (tetrahedron)" }
+            correct: false
+            info:
+              de: Vier polare Bindungen, doch ihre Wirkungen heben sich bei dieser Form auf.
+              en: Four polar bonds, but in this shape their effects cancel.
+          - text: { de: "NH₃ (flache Pyramide)", en: "NH₃ (shallow pyramid)" }
+            correct: true
+            info:
+              de: Die H-Atome sitzen alle auf einer Seite.
+              en: All H atoms sit on one side.
+          - text: { de: "CH₄ (Tetraeder)", en: "CH₄ (tetrahedron)" }
+            correct: false
+            info:
+              de: Die C–H-Bindung ist kaum polar, und die Form ist rundum gleich.
+              en: The C–H bond is hardly polar, and the shape is the same all round.
+        explanation:
+          de: Erst die Bindung prüfen, dann die Form.
+          en: Check the bond first, then the shape.
+      - type: single-choice
+        id: strahl-beweis
+        text:
+          de: Alex hält den geriebenen Ballon neben ein Kügelchen aus Alufolie an einem Faden. Es wird angezogen. Alex sagt, damit sei bewiesen, dass Aluminium aus Dipol-Molekülen besteht. Was antwortest du?
+          en: Alex holds the rubbed balloon next to a small ball of aluminium foil on a thread. It is attracted. Alex says this proves that aluminium is made of dipole molecules. What do you reply?
+        options:
+          - text:
+              {
+                de: "Das folgt: Angezogen wird nur, was aus Dipolen besteht, und das Kügelchen wird angezogen.",
+                en: "That follows: only things made of dipoles are attracted, and the ball is attracted.",
+              }
+            correct: false
+            info:
+              de: Überlege, was sich in einem Metall alles bewegen kann.
+              en: Think about what can move inside a metal.
+          - text:
+              {
+                de: "Das folgt nicht: Ladungen im Stoff können sich verschieben, auch ganz ohne Moleküle.",
+                en: "That does not follow: charges in a substance can shift, even without any molecules.",
+              }
+            correct: true
+            info:
+              de: Eine Anziehung allein sagt nicht, aus welchen Teilchen der Stoff besteht.
+              en: Attraction alone does not tell which particles a substance is made of.
+          - text:
+              {
+                de: "Das folgt nicht: Der Ballon zieht nur an, weil Aluminium magnetisch ist, nicht wegen Molekülen.",
+                en: "That does not follow: the balloon attracts it only because aluminium is magnetic, not because of molecules.",
+              }
+            correct: false
+            info:
+              de: Aluminium haftet an keinem Magneten. Was kann sich in einem Metall bewegen?
+              en: Aluminium does not stick to a magnet. What can move inside a metal?
+          - text:
+              {
+                de: "Das folgt: Der geladene Ballon macht aus den Atomen Dipol-Moleküle und zieht sie dann an.",
+                en: "That follows: the charged balloon turns the atoms into dipole molecules and then attracts them.",
+              }
+            correct: false
+            info:
+              de: Entstehen neue Bindungen, nur weil ein Ballon in der Nähe ist? Denk an das Metallgitter.
+              en: Do new bonds form just because a balloon is near? Think of the metal lattice.
+        explanation:
+          de: Ein Versuch belegt nur, was er wirklich unterscheidet. Das gilt auch für den Wasserstrahl.
+          en: An experiment only shows what it can actually tell apart. That holds for the water stream too.
+        links:
+          - title:
+              {
+                de: "Ablenkung von Flüssigkeitsstrahlen (Ziaei-Moayyed u. a. 2000, englisch)",
+                en: "Deflection of liquid streams (Ziaei-Moayyed et al. 2000)",
+              }
+            url: https://doi.org/10.1021/ed077p1520
+      - type: text
+        text:
+          de: Wasser-Moleküle haben eine δ−-Seite und δ+-Seiten. Was geschieht, wenn sie sich nahekommen?
+          en: Water molecules have a δ− side and δ+ sides. What happens when they come close?

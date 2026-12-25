@@ -1,0 +1,50 @@
+title: { de: Das brauchst du hier, en: What you need here }
+description:
+  de: Außenelektronen und Edelgase kurz wiederholt.
+  en: A short review of outer electrons and noble gases.
+recap: [chemie/reaktionen-mit-atommodell-vorhersagen]
+recapTitles:
+  chemie/reaktionen-mit-atommodell-vorhersagen:
+    de: "Reaktionen mit dem Atommodell vorhersagen"
+    en: "Predicting reactions with the atomic model"
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann mit der Zahl der Außenelektronen vorhersagen, wie ein Atom reagiert.**
+
+        Ein Atom hat im Kern **Protonen** (+) und außen herum **Elektronen** (−) in Schalen. Es hat gleich viele von
+        beiden, deshalb ist es ungeladen. Die Elektronen der äußersten Schale heißen **Außenelektronen**.
+
+        **Edelgase** wie Neon oder Argon reagieren fast nie. Sie haben acht Außenelektronen (Helium zwei). Andere Atome
+        haben weniger Außenelektronen und reagieren leichter.
+      en: |
+        Can you do this already? **I can use the number of outer electrons to predict how an atom reacts.**
+
+        An atom has **protons** (+) in its nucleus and **electrons** (−) around it in shells. It has equal numbers of
+        both, so it has no charge. The electrons of the outermost shell are called **outer electrons**.
+
+        **Noble gases** such as neon or argon hardly ever react. They have eight outer electrons (helium two). Other
+        atoms have fewer outer electrons and react more easily.
+  - type: number
+    id: aussenelektronen
+    text:
+      de: Ein Schwefel-Atom hat 16 Elektronen. Auf der ersten Schale sitzen 2, auf der zweiten 8, der Rest ist außen. Wie viele Elektronen fehlen ihm bis zu acht Außenelektronen?
+      en: A sulfur atom has 16 electrons. The first shell holds 2, the second 8, and the rest are outside. How many electrons is it short of eight outer electrons?
+    answer: 2
+    tolerance: 0
+    mistakes:
+      - answer: 6
+        message:
+          de: Das sind die Außenelektronen, die es schon hat. Gefragt ist, wie viele noch fehlen.
+          en: Those are the outer electrons it already has. The question asks how many are missing.
+      - answer: 8
+        message:
+          de: So viele sind es, wenn die Schale voll ist. Wie viele sitzen schon dort?
+          en: That is how many a full shell has. How many are there already?
+    hint:
+      de: Zieh zuerst die Elektronen der inneren Schalen ab.
+      en: First take away the electrons of the inner shells.
+    explanation:
+      de: Erst die Außenelektronen bestimmen, dann bis acht ergänzen.
+      en: First find the outer electrons, then count up to eight.

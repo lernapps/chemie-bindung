@@ -1,0 +1,14 @@
+title:
+  de: Ionengitter und Metalle
+  en: Ionic lattices and metals
+pages: [brauchst-du, ionenbindung, ionengitter, metallbindung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gitter/ionenbindung/#formel-ausgleich
+        - /gitter/ionenbindung/#aluminiumoxid-zahl
+        - /gitter/ionengitter/#verschiebung-bricht
+    - exercises:
+        - /gitter/ionengitter/#paare-zaehlen
+        - /gitter/metallbindung/#blech-kette
+        - /gitter/metallbindung/#zwei-unbekannte

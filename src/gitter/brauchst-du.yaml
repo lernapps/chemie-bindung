@@ -1,0 +1,154 @@
+title:
+  de: "Das brauchst du hier"
+  en: "What you need here"
+description:
+  de: "Wiederholung: Teilchenarten und Metalle."
+  en: "Recap: kinds of particles and metals."
+recap: ["chemie/atome-ionen-und-molekuele-unterscheiden", "chemie/metalle-und-nichtmetalle"]
+recapTitles:
+  chemie/atome-ionen-und-molekuele-unterscheiden:
+    de: "Atome, Ionen und Moleküle"
+    en: "Atoms, ions and molecules"
+  chemie/metalle-und-nichtmetalle:
+    de: "Metalle und Nichtmetalle"
+    en: "Metals and non-metals"
+blocks:
+  - type: "text"
+    text:
+      de: |
+        Kannst du das schon?
+
+        - **Atome, Ionen und Moleküle:** Ich kann Atome, Ionen und Moleküle unterscheiden und an Beispielen zeigen, aus welchen Teilchen ein Stoff besteht.
+        - **Metalle und Nichtmetalle:** Ich kann Metalle, Nichtmetalle und Grenzfälle an ihren Eigenschaften und ihrem Platz im Periodensystem erkennen.
+      en: |
+        Can you do this already?
+
+        - **Atoms, ions and molecules:** I can tell atoms, ions and molecules apart and show with examples which particles a substance is made of.
+        - **Metals and non-metals:** I can recognise metals, non-metals and borderline cases by their properties and their place in the periodic table.
+  - type: "text"
+    text:
+      de: |
+        **Atom, Ion, Molekül:** Ein **Atom** hat gleich viele Protonen (+) im Kern wie Elektronen (−) darum herum: Es
+        ist ungeladen. Bei einem **Ion** sind es verschieden viele, deshalb ist es geladen. In einem **Molekül** sind
+        mehrere Atome fest verbunden.
+
+        **Metall oder Nichtmetall?** Metalle glänzen, leiten Strom und lassen sich verformen. Sie stehen im
+        Periodensystem links und in der Mitte: Auch Eisen, Kupfer und Zink aus der Mitte sind Metalle. Nichtmetalle
+        stehen rechts oben, dazu kommt Wasserstoff.
+
+        **Das siehst du:** die Spalten am Rand des Periodensystems, ohne die Mitte. **Das bedienst du:** Tippe auf ein
+        Element, darunter steht, ob es ein Metall ist.
+      en: |
+        **Atom, ion, molecule:** an **atom** has as many protons (+) in its nucleus as electrons (−) around it: it has
+        no charge. In an **ion** the numbers differ, so it is charged. In a **molecule** several atoms are firmly
+        joined.
+
+        **Metal or non-metal?** Metals are shiny, conduct electricity and can be shaped. In the periodic table they are
+        on the left and in the middle: iron, copper and zinc from the middle are metals too. Non-metals are at the top
+        right, plus hydrogen.
+
+        **What you see:** the columns at the sides of the periodic table, without the middle. **What you use:** tap an
+        element, and below it says whether it is a metal.
+  - type: vue-component
+    component: PeriodensystemAnzeige
+    props:
+      elemente: { data: elemente }
+      sichten: [art]
+      nebengruppen: aus
+      texte:
+        tafel: { de: Periodensystem mit Metallen und Nichtmetallen, en: Periodic table with metals and non-metals }
+        hinweis: { de: Tippe auf ein Element., en: Tap an element. }
+        nummer: { de: Nummer, en: Number }
+        periode: { de: "Periode {n}", en: "period {n}" }
+        hauptgruppe: { de: "Hauptgruppe {n}", en: "main group {n}" }
+        nebengruppe: { de: Nebengruppe, en: transition group }
+        ohne: { de: ohne Wert, en: no value }
+        komma: { de: ",", en: "." }
+        metall: { de: Metall, en: metal }
+        nichtmetall: { de: Nichtmetall, en: non-metal }
+        grenzfall: { de: Halbmetall, en: metalloid }
+        unbekannt: { de: Art unbekannt, en: kind unknown }
+    nojs:
+      de: "Periodensystem: Metalle stehen links und in der Mitte, Nichtmetalle rechts oben, Wasserstoff links oben."
+      en: "Periodic table: metals are on the left and in the middle, non-metals at the top right, hydrogen at the top left."
+  - type: "single-choice"
+    id: "teilchenarten"
+    text:
+      de: "Welches dieser Teilchen ist ein Ion?"
+      en: "Which of these particles is an ion?"
+    options:
+      - text:
+          de: "Zwei O-Atome, zusammen 16 Protonen und 16 Elektronen"
+          en: "Two O atoms, 16 protons and 16 electrons together"
+        correct: false
+        info:
+          de: "Vergleiche die Zahl der positiven und der negativen Teile."
+          en: "Compare the numbers of positive and negative parts."
+      - text:
+          de: "Ein Atomkern mit 12 Protonen, um ihn herum 10 Elektronen"
+          en: "A nucleus with 12 protons, 10 electrons around it"
+        correct: true
+        info:
+          de: "Zwei Protonen mehr als Elektronen: Das Teilchen ist geladen."
+          en: "Two more protons than electrons: the particle is charged."
+      - text:
+          de: "Ein Atomkern mit 10 Protonen, um ihn herum 10 Elektronen"
+          en: "A nucleus with 10 protons, 10 electrons around it"
+        correct: false
+        info:
+          de: "Zähle Plus und Minus: Bleibt eine Ladung übrig?"
+          en: "Count plus and minus: is any charge left over?"
+      - text:
+          de: "Ein N-Atom und drei H-Atome, zusammen 10 Protonen und 10 Elektronen"
+          en: "One N atom and three H atoms, 10 protons and 10 electrons together"
+        correct: false
+        info:
+          de: "Viele Atome machen noch kein Ion. Vergleiche Protonen und Elektronen."
+          en: "Several atoms do not make an ion. Compare protons and electrons."
+    explanation:
+      de: "Bei einem Ion ist die Zahl der Protonen nicht gleich der Zahl der Elektronen."
+      en: "In an ion the number of protons differs from the number of electrons."
+  - type: "multiple-choice"
+    id: "metalle"
+    text:
+      de: "Welche dieser Elemente sind Metalle?"
+      en: "Which of these elements are metals?"
+    options:
+      - text:
+          de: "Calcium"
+          en: "Calcium"
+        correct: true
+        info:
+          de: "Calcium steht links im Periodensystem."
+          en: "Calcium is on the left of the periodic table."
+      - text:
+          de: "Schwefel"
+          en: "Sulfur"
+        correct: false
+        info:
+          de: "Schwefel ist spröde und leitet keinen Strom."
+          en: "Sulfur is brittle and does not conduct."
+      - text:
+          de: "Aluminium"
+          en: "Aluminium"
+        correct: true
+        info:
+          de: "Aluminium glänzt, ist verformbar und leitet."
+          en: "Aluminium is shiny, can be shaped and conducts."
+      - text:
+          de: "Chlor"
+          en: "Chlorine"
+        correct: false
+        info:
+          de: "Chlor ist ein Gas und steht rechts im Periodensystem."
+          en: "Chlorine is a gas and is on the right of the periodic table."
+      - text:
+          de: "Kalium"
+          en: "Potassium"
+        correct: true
+        info:
+          de: "Kalium steht in der ersten Spalte."
+          en: "Potassium is in the first column."
+    explanation:
+      de: "Metalle stehen links und in der Mitte, Nichtmetalle rechts oben. Wasserstoff ist eine Ausnahme."
+      en: "Metals are on the left and in the middle, non-metals at the top right. Hydrogen is an exception."

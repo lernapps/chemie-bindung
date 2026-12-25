@@ -1,0 +1,408 @@
+title: { de: Struktur und Eigenschaften, en: Structure and properties }
+description:
+  de: Aus dem Bau eines Stoffs seine Eigenschaften vorhersagen und im Labor prüfen.
+  en: Predict a substance's properties from its structure and test them in the lab.
+competencies: [struktur-und-eigenschaften-verbinden]
+blocks:
+  - type: text
+    text:
+      de: |
+        Ein Steckbrief ist eine kurze Liste. Er nennt Eigenschaften eines Stoffs. Kann man solche
+        Eigenschaften vorhersagen?
+
+        Eine **Bindung** hält Teilchen zusammen. Am Ende sagst du Eigenschaften aus Teilchen und Bindung
+        voraus. Du prüfst deine Vorhersage auch.
+      en: |
+        A fact file is a short list. It names the properties of a substance. Can such properties be predicted?
+
+        A **bond** holds particles together. By the end you can predict properties from particles and bonding.
+        You also test your prediction.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Stoff:** Alex aus deiner Laborgruppe legt Steckbriefe nebeneinander. Zwei weiße Stoffe sehen fast gleich aus: Kochsalz und
+            **Stearinsäure**, die in Kerzen stecken kann. Beim Erwärmen und im Wasser verhalten sie sich ganz
+            verschieden.
+          en: |
+            **Substance:** Alex from your lab group puts fact files side by side. Two white substances look almost the same: table salt and
+            **stearic acid**, which can be found in candles. When warmed or put into water, they behave quite
+            differently.
+      - type: table
+        caption:
+          {
+            de: "Steckbriefe. °C: Schmelztemperatur. *: zersetzt sich dabei.",
+            en: "Fact files. °C: melting temperature. *: decomposes.",
+          }
+        rowHeaders: true
+        header:
+          - { de: Stoff, en: Substance }
+          - { de: "in °C", en: "in °C" }
+          - { de: Wasser, en: Water }
+        rows:
+          - [{ de: Kochsalz, en: Salt }, { de: "801", en: "801" }, { de: gut, en: well }]
+          - [{ de: Zucker, en: Sugar }, { de: "185*", en: "185*" }, { de: gut, en: well }]
+          - [{ de: Stearinsäure, en: Stearic acid }, { de: "69", en: "69" }, { de: kaum, en: hardly }]
+          - [{ de: Kupfer, en: Copper }, { de: "1085", en: "1085" }, { de: nicht, en: "no" }]
+      - type: text
+        text:
+          de: "Zucker wird beim Schmelzen braun, weil dabei auch einige Moleküle zerfallen. Als Feststoff leitet nur Kupfer den Strom. Kochsalz leitet gelöst oder geschmolzen, Zucker nie."
+          en: "Sugar turns brown when it melts because some molecules break up as well. As a solid only copper conducts. Salt conducts when dissolved or molten, sugar never."
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Du brauchst die drei Bindungsarten: Ionen-, Metall- und Elektronenpaarbindung. Frag der Reihe
+            nach: **Welche Teilchen** sind es? **Wie stark** halten sie zusammen? Davon hängt die
+            Schmelztemperatur ab. **Können geladene Teilchen wandern?** Davon hängt die Leitfähigkeit ab.
+
+            Und die Löslichkeit? Wasser-Moleküle haben zwei verschieden geladene Seiten. Tippe im Bild auf
+            *Elektronegativität* und *Teilladungen*.
+          en: |
+            You need the three types of bonding: ionic, metallic and covalent. Ask in this order: **which
+            particles** are there? **How strongly** do they hold together? The melting temperature depends on
+            that. **Can charged particles move?** Conductivity depends on that.
+
+            And solubility? Water molecules have two differently charged sides. In the picture, press
+            *Electronegativity* and *Partial charges*.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          molekuel: h2o
+          ansicht: ladung
+          marke: { de: Teilchen, en: Particles }
+          bild: { de: "Wasser-Molekül mit Teilladungen.", en: "Water molecule with partial charges." }
+          saetze:
+            - { de: Ein Wasser-Molekül., en: A water molecule. }
+            - {
+                de: "Sauerstoff zieht Elektronen stärker an als Wasserstoff.",
+                en: "Oxygen attracts electrons more strongly than hydrogen.",
+              }
+            - {
+                de: "Der Sauerstoff ist etwas negativ (δ−), die H-Atome etwas positiv (δ+).",
+                en: "The oxygen is slightly negative (δ−), the H atoms slightly positive (δ+).",
+              }
+          knoepfe:
+            - { de: Elektronegativität, en: Electronegativity }
+            - { de: Teilladungen, en: Partial charges }
+          zurueck: { de: Zurücksetzen, en: Reset }
+          dezimal: { de: ",", en: "." }
+        nojs:
+          de: "Bild: Am Wasser-Molekül ist der Sauerstoff δ−, die H-Atome sind δ+."
+          en: "Picture: on the water molecule the oxygen is δ−, the H atoms δ+."
+      - type: text
+        text:
+          de: |
+            Wasser zieht Ionen und Moleküle mit solchen Teilladungen an und kann sie zwischen sich aufnehmen. Zucker-Moleküle
+            haben viele Stellen aus einem O- und einem H-Atom (O-H-Gruppen) und lösen sich gut. Stearinsäure ist eine lange Kette aus C- und H-Atomen mit nur
+            einem kleinen Ende mit O-Atomen. Die Kette ist fast unpolar: Wasser-Moleküle halten untereinander stärker zusammen als an der Kette.
+          en: |
+            Water attracts ions and molecules with such partial charges and can take them in between its own molecules.
+            Sugar molecules have many spots made of an O and an H atom (O-H groups) and dissolve well. Stearic acid is a long chain of C and H atoms with
+            just a small end that has O atoms. The chain is almost non-polar: water molecules hold on to each other more strongly than to the chain.
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Frage immer zuerst nach den Teilchen, weil davon abhängt, wie stark sie zusammenhalten und ob Ladungen
+                wandern können. Erst dann folgt die Eigenschaft.
+              en: |
+                Always ask about the particles first, because they decide how strongly the substance holds together and
+                whether charges can move. The property follows from that.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: schmelz-kette
+        text:
+          de: Stoff P schmilzt bei 44 °C und ist nach dem Erstarren wieder derselbe. Stoff Q schmilzt erst bei 747 °C und leitet nur flüssig oder gelöst. Welche Erklärung passt?
+          en: Substance P melts at 44 °C and is the same again after solidifying. Substance Q melts only at 747 °C and conducts only when molten or dissolved. Which explanation fits?
+        options:
+          - text:
+              {
+                de: "In P halten die Atome im Molekül schwach und trennen sich bei 44 °C. In Q halten die Atome im Molekül fest.",
+                en: "In P the atoms inside a molecule hold weakly and part at 44 °C. In Q the atoms inside a molecule hold tightly.",
+              }
+            correct: false
+            info:
+              {
+                de: "P ist nach dem Erstarren derselbe Stoff. Was kann sich dann nur getrennt haben?",
+                en: "P is the same substance after solidifying. So what can have come apart?",
+              }
+          - text:
+              {
+                de: "In P ziehen sich ganze Moleküle nur schwach an. In Q ziehen sich Ionen stark nach allen Seiten an.",
+                en: "In P whole molecules attract each other only weakly. In Q ions attract strongly in all directions.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Anziehung zwischen den Teilchen entscheidet, und Ionen erklären die Leitfähigkeit.",
+                en: "The attraction between the particles decides, and ions explain the conduction.",
+              }
+          - text:
+              {
+                de: "In P sind die Moleküle größer und deshalb leichter zu trennen. In Q sind sie klein und halten fest.",
+                en: "In P the molecules are bigger and so easier to separate. In Q they are small and hold tightly.",
+              }
+            correct: false
+            info:
+              {
+                de: "Größere Moleküle ziehen sich sogar stärker an. Und was in Q leitet, wenn es flüssig ist?",
+                en: "Bigger molecules actually attract each other more. And what in Q conducts when molten?",
+              }
+        explanation:
+          de: Beim Schmelzen kommt es darauf an, wie stark sich die Teilchen untereinander anziehen.
+          en: For melting, what counts is how strongly the particles attract each other.
+      - type: text
+        text:
+          de: |
+            Stoff X ist unbekannt. Du weißt nur: Er ist ein Gitter aus K⁺- und Cl⁻-Ionen. Schreibe auf Papier vier
+            Vermutungen auf: Was passiert beim Schlag, an der Lampe (trocken), über dem Brenner und in Wasser? Dann
+            prüft Alex X im Labor. Vergleiche jeden Befund mit deiner Vermutung.
+          en: |
+            Substance X is unknown. You only know: it is a lattice of K⁺ and Cl⁻ ions. Write four guesses on paper: what
+            happens when it is hit, at the lamp (dry), over the burner and in water? Then Alex tests X in the lab.
+            Compare each finding with your guess.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit, brenner]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Becherglas mit Stoff X, Stäben, Lampe und Brenner. Was man sieht, steht im Satz darunter.",
+                en: "Beaker with substance X, rods, lamp and burner. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+            brennerAn: { de: Brenner an, en: Burner on }
+            brennerAus: { de: Brenner aus, en: Burner off }
+          schritte:
+            - satz:
+                {
+                  de: "Alex schlägt mit Schutzbrille auf einen Kristall von X. Was passiert?",
+                  en: "Wearing goggles, Alex hits a crystal of X. What happens?",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz: { de: "Er zerspringt.", en: "It shatters." }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz:
+                {
+                  de: "Die Stäbe stecken im trockenen Pulver. Leuchtet die Lampe?",
+                  en: "The rods are in the dry powder. Does the lamp light up?",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz: { de: "Die Lampe bleibt aus.", en: "The lamp stays off." }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz:
+                { de: "Jetzt heizt der Brenner. Schmilzt X bald?", en: "Now the burner heats it. Will X melt soon?" }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz: { de: "X bleibt weiß und fest.", en: "X stays white and solid." }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: true }
+            - satz:
+                {
+                  de: "X kommt in Wasser. Was passiert mit X und der Lampe?",
+                  en: "X goes into water. What happens to X and the lamp?",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { lampe: false, brenner: false }
+            - satz:
+                {
+                  de: "X ist bald nicht mehr zu sehen, die Lampe leuchtet. X war Kaliumchlorid (Schmelztemperatur 773 °C).",
+                  en: "X soon can no longer be seen and the lamp lights up. X was potassium chloride (melting temperature 773 °C).",
+                }
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: true, brenner: false }
+        nojs:
+          de: "Versuch: X zerspringt beim Schlag, leitet trocken nicht, bleibt über dem Brenner fest, löst sich in Wasser und leitet dann."
+          en: "Experiment: X shatters when hit, does not conduct when dry, stays solid over the burner, dissolves in water and then conducts."
+      - type: multiple-choice
+        id: vorhersage-x
+        text:
+          de: "Stoff Y wurde nicht getestet. Er ist ein Gitter aus Na⁺- und I⁻-Ionen. Was sagst du für Y voraus?"
+          en: "Substance Y has not been tested. It is a lattice of Na⁺ and I⁻ ions. What do you predict for Y?"
+        options:
+          - text: { de: "Er zerspringt bei einem Schlag.", en: "It shatters when hit." }
+            correct: true
+            info:
+              {
+                de: "Verschobene Schichten bringen gleiche Ladungen zusammen.",
+                en: "Shifted layers bring equal charges together.",
+              }
+          - text: { de: "Er leitet schon als trockener Feststoff.", en: "It conducts even as a dry solid." }
+            correct: false
+            info:
+              {
+                de: "Überlege, ob die Ionen im Gitter wandern können.",
+                en: "Think about whether the ions can move in the lattice.",
+              }
+          - text: { de: "Geschmolzen leitet er Strom.", en: "When molten it conducts electricity." }
+            correct: true
+            info: { de: "In der Schmelze sind die Ionen beweglich.", en: "In the melt the ions can move." }
+          - text: { de: "Er schmilzt schon in warmem Wasser.", en: "It melts even in warm water." }
+            correct: false
+            info:
+              {
+                de: "Vergleiche, wie stark sich Ionen und wie stark sich Moleküle anziehen.",
+                en: "Compare how strongly ions and how strongly molecules attract each other.",
+              }
+          - text:
+              { de: "Er ist ein Metall, weil Natrium ein Metall ist.", en: "It is a metal because sodium is a metal." }
+            correct: false
+            info:
+              {
+                de: "Im Gitter liegt Natrium als Ion Na⁺ vor, nicht als Metall.",
+                en: "In the lattice sodium is an ion Na⁺, not a metal.",
+              }
+        explanation:
+          de: "Aus dem Bau (Ionengitter) folgen Sprödigkeit, hohe Schmelztemperatur und Leitfähigkeit nur mit beweglichen Ionen."
+          en: "From the structure (ionic lattice) follow brittleness, a high melting temperature and conduction only with mobile ions."
+      - type: multiple-choice
+        id: loeslich-vorhersagen
+        text:
+          de: Welche dieser Stoffe lösen sich nach ihrem Bau gut in Wasser?
+          en: Judging by their structure, which of these substances dissolve well in water?
+        options:
+          - text:
+              {
+                de: "Ethanol: kleine Moleküle mit einer O-H-Gruppe.",
+                en: "Ethanol: small molecules with an O-H group.",
+              }
+            correct: true
+            info: { de: "Die O-H-Gruppe wird vom Wasser angezogen.", en: "The O-H group is attracted by water." }
+          - text:
+              {
+                de: "Ein Stoff aus langen Ketten, die nur C- und H-Atome enthalten.",
+                en: "A substance of long chains that contain only C and H atoms.",
+              }
+            correct: false
+            info:
+              {
+                de: "Suche nach Stellen mit Teilladungen, an denen sich Wasser-Moleküle anlagern können.",
+                en: "Look for places with partial charges where water molecules can attach.",
+              }
+          - text: { de: "Kaliumbromid: ein Gitter aus K⁺ und Br⁻.", en: "Potassium bromide: a lattice of K⁺ and Br⁻." }
+            correct: true
+            info:
+              {
+                de: "Wasser-Moleküle ziehen die Ionen an und umgeben sie.",
+                en: "Water molecules attract the ions and surround them.",
+              }
+          - text: { de: "Ein Silberlöffel: ein Metallgitter.", en: "A silver spoon: a metal lattice." }
+            correct: false
+            info:
+              {
+                de: "Überlege, ob Wasser das Elektronengas und die Atomrümpfe trennt.",
+                en: "Think about whether water separates the sea of electrons from the atomic cores.",
+              }
+        explanation:
+          de: Gut löslich sind oft Stoffe mit Ionen oder vielen polaren Gruppen. Sicher wird es erst durch einen Versuch, denn auch manche Salze lösen sich kaum.
+          en: Substances with ions or many polar groups often dissolve well. Only an experiment makes sure, because some salts hardly dissolve.
+        links:
+          - title: { de: "Ionen und Salze (Wikibooks)", en: "Ions and salts (German Wikibooks)" }
+            url: https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Ionen,_Salze,_F%C3%A4llungsreaktionen_und_Ionenbindung
+          - title: { de: "Intermolekulare Kräfte (Serlo)", en: "Intermolecular forces (Serlo, German)" }
+            url: https://de.serlo.org/chemie/128636/intermolekulare-kraefte
+      - type: matching
+        id: bau-profil
+        text:
+          de: Vier neue Stoffe, von denen du nur den Bau kennst. Welches Eigenschaftsprofil passt zu welchem?
+          en: Four new substances of which you know only the structure. Which set of properties fits which?
+        pairs:
+          - left: { de: "Gitter aus Mg²⁺ und O²⁻", en: "Lattice of Mg²⁺ and O²⁻" }
+            right: { de: "schmilzt heiß, spröde, kaum löslich", en: "melts hot, brittle, barely dissolves" }
+          - left: { de: "Kleine Moleküle mit O-H-Gruppe", en: "Small molecules with an O-H group" }
+            right: { de: "flüssig, mischbar, leitet kaum", en: "liquid, mixes, barely conducts" }
+          - left: { de: "Lange Ketten nur aus C und H", en: "Long chains of C and H only" }
+            right: { de: "weich, unlöslich, nie Strom", en: "soft, insoluble, no current" }
+          - left: { de: "Atomrümpfe in einem Elektronengas", en: "Atomic cores in a sea of electrons" }
+            right: { de: "leitet fest, lässt sich walzen", en: "conducts solid, can be rolled" }
+        distractors:
+          - { de: "löslich, Lösung leitet gut", en: "dissolves, solution conducts" }
+          - { de: "leitet fest, zerspringt", en: "conducts solid, shatters" }
+        hint:
+          de: "Frage bei jedem Stoff: Welche Teilchen sind es, wie stark halten sie zusammen, was kann wandern, und können sich Wasser-Moleküle anlagern?"
+          en: "Ask for each substance: which particles are they, how strongly do they hold, what can move, and can water get hold?"
+        explanation:
+          de: "Was sich löst, leitet noch nicht: Dafür braucht es Ionen. Nicht jedes Salz löst sich gut. Was fest leitet, hat freie Elektronen, und ein solches Metall zerspringt nicht."
+          en: "Dissolving does not mean conducting: that needs ions. Not every salt dissolves well. What conducts as a solid has free electrons, and such a metal does not shatter."
+        links:
+          - title:
+              {
+                de: "Chemische Bindung (Wikipedia, CC BY-SA 4.0)",
+                en: "Chemical bond (German Wikipedia, CC BY-SA 4.0)",
+              }
+            url: https://de.wikipedia.org/wiki/Chemische_Bindung
+          - title:
+              { de: "Magnesiumoxid (Wikipedia, CC BY-SA 4.0)", en: "Magnesium oxide (German Wikipedia, CC BY-SA 4.0)" }
+            url: https://de.wikipedia.org/wiki/Magnesiumoxid
+      - type: single-choice
+        id: pulver-plan
+        text:
+          de: "Drei weiße Pulver ohne Etikett: Kochsalz, Zucker und Magnesiumoxid. Welcher Plan ordnet alle drei sicher zu?"
+          en: "Three white powders without labels: table salt, sugar and magnesium oxide. Which plan identifies all three for sure?"
+        options:
+          - text:
+              {
+                de: "Erst jedes stark erhitzen, dann jedes trocken an der Lampe prüfen.",
+                en: "First heat each strongly, then test each one dry at the lamp.",
+              }
+            correct: false
+            info: { de: "Leitet einer davon trocken?", en: "Does any of them conduct when dry?" }
+          - text:
+              {
+                de: "Erst jedes in Wasser geben, dann jede Mischung an der Lampe prüfen.",
+                en: "First put each into water, then test each mixture at the lamp.",
+              }
+            correct: true
+            info: { de: "Zwei Befunde trennen drei Stoffe.", en: "Two findings separate three substances." }
+          - text:
+              {
+                de: "Erst auf jedes mit dem Hammer schlagen, dann jedes stark erhitzen.",
+                en: "First hit each with a hammer, then heat each strongly.",
+              }
+            correct: false
+            info: { de: "Was zerspringt, und was bleibt fest?", en: "What shatters, and what stays solid?" }
+          - text:
+              {
+                de: "Erst jedes trocken an der Lampe prüfen, dann jedes in Wasser geben und nur hinschauen.",
+                en: "First test each dry at the lamp, then put each into water and just look.",
+              }
+            correct: false
+            info: { de: "Was verschwindet beides im Wasser?", en: "Which two disappear in water?" }
+        explanation:
+          de: "Löslichkeit und Leitfähigkeit ergeben drei verschiedene Befunde."
+          en: "Solubility and conductivity give three different findings."
+      - type: text
+        text:
+          de: |
+            Jetzt kannst du die drei Anfangsfragen beantworten: Salz ist spröde, weil verschobene Ionen sich abstoßen. Metall
+            ist verformbar, weil das Elektronengas auch verschobene Atomrümpfe zusammenhält. Wasser ist bei Raumtemperatur
+            flüssig, weil Wasserstoffbrücken die Moleküle zusammenhalten, ohne sie fest an ihren Platz zu binden.
+          en: |
+            Now you can answer the three opening questions: salt is brittle because shifted ions repel each other. Metal can
+            be shaped because the sea of electrons still holds shifted atomic cores together. Water is liquid at room
+            temperature because hydrogen bonds hold the molecules together without fixing them in place.

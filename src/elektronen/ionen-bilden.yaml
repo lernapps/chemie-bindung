@@ -1,0 +1,297 @@
+# Versuch Natrium + Chlor: nur zeigen, keine Mengen, keine Anleitung. Gefahren belegt (geöffnet 2026-12-23):
+# Natrium H260, H314, EUH014 (SDB Carl Roth, bl.physik.uni-muenchen.de/tandem/asi/sdb/natrium.pdf);
+# Chlor H270, H280, H315, H319, H330, H335, H400, H410, Zeichen GHS03, 04, 06, 09 (SDB Air Liquide Chlor, Rev. 5.01,
+# de.airliquide.com/statics/2026-05/air-liquide-de-sicherheitsdatenblatt-chlor-gasflasche-p1722.pdf).
+# Beobachtung (gelbe Flamme, weiches Metall): de.wikipedia.org/wiki/Natrium.
+title: { de: Ionen bilden, en: Forming ions }
+description:
+  de: Wie aus Atomen Ionen werden, wenn Elektronen den Besitzer wechseln.
+  en: How atoms turn into ions when electrons change owners.
+competencies: [ionen-bilden]
+blocks:
+  - type: text
+    text:
+      de: |
+        Das Kochsalz aus der Küche besteht aus geladenen Teilchen. Woher haben sie ihre Ladung?
+
+        Am Ende kannst du erklären, wie solche Teilchen aus Atomen entstehen. Sie heißen **Ionen**.
+      en: |
+        The table salt in your kitchen is made of charged particles. Where does their charge come from?
+
+        By the end you can explain how such particles form from atoms. They are called **ions**.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Du darfst im Labor zuschauen: Die Lehrkraft bringt im Abzug Natrium und Chlor zusammen. Chlor einzuatmen ist
+            lebensgefährlich, und es reizt Haut, Augen und Atemwege. Natrium ätzt und entzündet sich mit Wasser. Das
+            macht nur eine Fachkraft, nie du selbst.
+          en: |
+            You may watch in the lab: in the fume cupboard the teacher brings sodium and chlorine together. Breathing in chlorine
+            can kill, and it irritates skin, eyes and airways. Sodium is corrosive and catches fire with water. Only a
+            trained person does this, never you.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: [brenner]
+          sicherheit: [abzug, schutzbrille, ghs02, ghs05, ghs03, ghs04, ghs06, ghs09]
+          texte:
+            bild:
+              de: Reagenzglas über einem Brenner. Was man sieht, steht im Satz darunter.
+              en: Test tube above a burner. The sentence below says what you see.
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              abzug: { de: Abzug benutzen, en: Use a fume cupboard }
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs02: { de: "Natrium: entzündbar mit Wasser", en: "Sodium: flammable with water" }
+              ghs05: { de: "Natrium: ätzend", en: "Sodium: corrosive" }
+              ghs03:
+                { de: "Chlor: kann Brand verursachen oder verstärken", en: "Chlorine: may cause or intensify fire" }
+              ghs04:
+                {
+                  de: "Chlor: Gas unter Druck, kann beim Erwärmen explodieren",
+                  en: "Chlorine: gas under pressure, may explode if heated",
+                }
+              ghs06: { de: "Chlor: Lebensgefahr beim Einatmen", en: "Chlorine: fatal if inhaled" }
+              ghs09:
+                {
+                  de: "Chlor: sehr giftig für Wasserlebewesen, mit langer Wirkung",
+                  en: "Chlorine: very toxic to aquatic life with long lasting effects",
+                }
+            brennerAn: { de: Brenner an, en: Burner on }
+            brennerAus: { de: Brenner aus, en: Burner off }
+          schritte:
+            - satz:
+                de: "Natrium: ein silbriges Metall, so weich, dass man es schneiden kann. Gleich kommt Chlor dazu. Rate, was passiert."
+                en: "Sodium: a silvery metal, soft enough to cut. Chlorine is about to be added. Guess what happens."
+              inhalt: { feststoff: grau }
+              stand: { brenner: false }
+            - satz:
+                de: "Das Glas füllt sich mit Chlor, einem gelbgrünen Gas. Das Natrium wird erhitzt."
+                en: "The tube fills with chlorine, a yellow-green gas. The sodium is heated."
+              inhalt: { feststoff: grau }
+              stand: { brenner: true }
+            - satz:
+                de: "Das Natrium verbrennt mit leuchtend gelber Flamme."
+                en: "The sodium burns with a bright yellow flame."
+              inhalt: { feststoff: grau }
+              stand: { brenner: true }
+            - satz:
+                de: "Ein weißer Feststoff ist entstanden: Kochsalz (Natriumchlorid)."
+                en: "A white solid has formed: table salt (sodium chloride)."
+              inhalt: { feststoff: weiss }
+              stand: { brenner: false }
+        nojs:
+          de: "Versuch: Erhitztes Natrium, ein weiches Metall, verbrennt in gelbgrünem Chlor mit gelber Flamme. Es entsteht weißes Kochsalz."
+          en: "Experiment: heated sodium, a soft metal, burns in yellow-green chlorine with a yellow flame. White table salt forms."
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Salz besteht aus Ionen, die Ausgangsstoffe aber aus ungeladenen Teilchen. Woher kommt die Ladung?
+            Schau auf die Außenelektronen. Das sind die Elektronen in der äußersten Schale eines Atoms.
+          en: |
+            Salt is made of ions, but the starting substances are made of particles without charge. Where does
+            the charge come from? Look at the outer electrons. These are the electrons in the outermost shell
+            of an atom.
+      - type: definition
+        term: { de: Edelgasregel, en: Noble gas rule }
+        explanation:
+          de: Atome geben Elektronen ab, nehmen welche auf oder teilen sie, bis ihre äußerste Schale so voll ist wie bei einem Edelgas, meist mit acht Elektronen.
+          en: Atoms give away, take in or share electrons until their outermost shell is as full as a noble gas has it, mostly with eight electrons.
+      - type: text
+        text:
+          de: |
+            **Das siehst du:** ein Natrium-Atom und ein Chlor-Atom mit ihren Außenelektronen als Punkte. Chlor-Gas
+            besteht aus Cl₂, hier siehst du eines der beiden Atome. **Das bedienst du:** *Elektron abgeben*, dann
+            *Anziehen*. Achte auf den Punkt mit dem Ring.
+          en: |
+            **What you see:** a sodium atom and a chlorine atom with their outer electrons as dots. Chlorine gas is
+            made of Cl₂; here you see one of the two atoms. **What you use:** *Pass the electron*, then *Attract*. Watch
+            the dot with the ring.
+      - type: vue-component
+        component: IonengitterAnzeige
+        props:
+          ansicht: uebergabe
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            de: Ein Natrium-Atom und ein Chlor-Atom mit ihren Außenelektronen.
+            en: A sodium atom and a chlorine atom with their outer electrons.
+          saetze:
+            - de: Natrium hat ein Außenelektron, Chlor hat sieben.
+              en: Sodium has one outer electron, chlorine has seven.
+            - de: Das Elektron ist gewandert. Na⁺ ist positiv, Cl⁻ ist negativ.
+              en: The electron has moved. Na⁺ is positive, Cl⁻ is negative.
+            - de: Die beiden Ionen ziehen sich an.
+              en: The two ions attract each other.
+          knoepfe:
+            - { de: Elektron abgeben, en: Pass the electron }
+            - { de: Anziehen, en: Attract }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Das eine Außenelektron des Natriums wechselt zum Chlor. Na⁺ und Cl⁻ ziehen sich an."
+          en: "Picture: the single outer electron of sodium moves to chlorine. Na⁺ and Cl⁻ attract each other."
+      - type: text
+        text:
+          de: |
+            Natrium hat 11 Protonen und 11 Elektronen. Gibt es eines ab, bleiben 10: ein Proton mehr als Elektronen,
+            also **Na⁺**. Darunter liegt eine volle Schale mit acht. Chlor hat 17 Protonen, nimmt ein Elektron auf und
+            hat dann 18: **Cl⁻**, das Chlorid-Ion.
+          en: |
+            Sodium has 11 protons and 11 electrons. If it gives one away, 10 are left: one proton more than electrons,
+            so **Na⁺**. Underneath lies a full shell of eight. Chlorine has 17 protons, takes in one electron and then
+            has 18: **Cl⁻**, the chloride ion.
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Metall-Atome geben Außenelektronen ab, Nichtmetall-Atome nehmen welche auf. Die Ladung entsteht, weil
+                sich nur die Zahl der Elektronen ändert. Die Protonen bleiben.
+              en: |
+                Metal atoms give away outer electrons, non-metal atoms take them in. The charge appears because only the
+                number of electrons changes. The protons stay.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: magnesium-chlor
+        text:
+          de: Ein Magnesium-Atom hat zwei Außenelektronen. Es reagiert mit Chlor-Atomen, die je sieben haben. Was passiert?
+          en: A magnesium atom has two outer electrons. It reacts with chlorine atoms, which have seven each. What happens?
+        options:
+          - text:
+              de: Ein Chlor-Atom bekommt beide Elektronen. Es entstehen Mg²⁺ und Cl²⁻.
+              en: One chlorine atom gets both electrons. Mg²⁺ and Cl²⁻ form.
+            correct: false
+            info:
+              de: Wie viele Elektronen fehlen einem Chlor-Atom bis acht?
+              en: How many electrons is a chlorine atom short of eight?
+          - text:
+              de: Magnesium nimmt von zwei Chlor-Atomen je eines. Es entsteht Mg²⁻.
+              en: Magnesium takes one from each of two chlorine atoms. Mg²⁻ forms.
+            correct: false
+            info:
+              de: Ein Metall-Atom müsste dafür sechs Elektronen holen. Was geht einfacher?
+              en: A metal atom would have to collect six electrons that way. What is easier?
+          - text:
+              de: Zwei Chlor-Atome bekommen je ein Elektron. Es entstehen ein Mg²⁺ und zwei Cl⁻.
+              en: Two chlorine atoms get one electron each. One Mg²⁺ and two Cl⁻ form.
+            correct: true
+            info:
+              de: Jedem Chlor-Atom fehlt nur eines.
+              en: Each chlorine atom is only one short.
+          - text:
+              de: Magnesium gibt ein Elektron an ein Chlor-Atom. Es entstehen Mg⁺ und Cl⁻.
+              en: Magnesium gives one electron to one chlorine atom. Mg⁺ and Cl⁻ form.
+            correct: false
+            info:
+              de: Dann bliebe Magnesium ein Außenelektron. Ist seine äußerste Schale dann voll?
+              en: Magnesium would keep one outer electron. Would its outermost shell be full then?
+        explanation:
+          de: Abgegebene und aufgenommene Elektronen müssen gleich viele sein.
+          en: As many electrons are taken in as are given away.
+        links:
+          - title: { de: "Ionenbindung (Serlo)", en: "Ionic bonding (Serlo, German)" }
+            url: https://de.serlo.org/chemie/157270/ionenbindung
+      - type: number
+        id: schwefel-ladung
+        text:
+          de: Ein Schwefel-Atom hat 6 Außenelektronen. Welche Ladung hat das Ion, das aus ihm wird? Gib die Zahl an, das Vorzeichen zuerst, zum Beispiel +1.
+          en: A sulfur atom has 6 outer electrons. What charge does its ion have? Give the number, sign first, for example +1.
+        answer: -2
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message:
+              de: Prüfe das Vorzeichen. Elektronen sind negativ. Kommen welche dazu oder gehen welche weg?
+              en: Check the sign. Electrons are negative. Are some added or taken away?
+          - answer: 6
+            message:
+              de: Sechs Elektronen abzugeben ist viel mehr Aufwand als der andere Weg.
+              en: Giving away six electrons takes much more than the other way.
+          - answer: -6
+            message:
+              de: Sechs hat das Atom schon. Wie viele kommen dazu?
+              en: The atom already has six. How many are added?
+        hint:
+          de: Wie weit ist es von sechs bis acht?
+          en: How far is it from six to eight?
+        explanation:
+          de: Jedes zusätzliche Elektron bringt eine negative Ladung.
+          en: Each extra electron brings one negative charge.
+      - type: number
+        id: sauerstoff-elektronen
+        text:
+          de: Ein Sauerstoff-Atom hat 8 Protonen und 6 Außenelektronen. Wie viele Elektronen hat sein Ion insgesamt?
+          en: An oxygen atom has 8 protons and 6 outer electrons. How many electrons does its ion have altogether?
+        answer: 10
+        tolerance: 0
+        mistakes:
+          - answer: 8
+            message:
+              de: So viele hat das ungeladene Atom. Beim Ion kommt etwas dazu oder geht weg.
+              en: That is what the neutral atom has. In the ion something is added or removed.
+          - answer: 2
+            message:
+              de: Du hast die Elektronen, die wechseln. Gefragt sind alle Elektronen des Ions.
+              en: That is the number of electrons that move. The question asks for all electrons of the ion.
+          - answer: 6
+            message:
+              de: Zu den Außenelektronen kommen die inneren. Und das Atom nimmt noch welche auf.
+              en: There are inner electrons besides the outer ones. And the atom takes in more.
+        hint:
+          de: Gibt ein Atom mit sechs Außenelektronen ab oder nimmt es auf?
+          en: Does an atom with six outer electrons give away or take in?
+        explanation:
+          de: Ein Nichtmetall-Atom füllt seine Schale auf. Die Protonenzahl bleibt.
+          en: A non-metal atom fills up its shell. The number of protons stays.
+      - type: multiple-choice
+        id: natrium-ion
+        text:
+          de: "Ein Magnesium-Atom hat 12 Protonen und zwei Außenelektronen. Welche Aussagen über das Mg²⁺-Ion stimmen?"
+          en: "A magnesium atom has 12 protons and two outer electrons. Which statements about the Mg²⁺ ion are true?"
+        options:
+          - text: { de: "Es reagiert genauso wie das Metall Magnesium.", en: "It reacts just like magnesium metal." }
+            correct: false
+            info:
+              {
+                de: "Teilchen mit anderer Elektronenzahl verhalten sich anders.",
+                en: "A particle with a different number of electrons behaves differently.",
+              }
+          - text: { de: "Es hat 10 Elektronen.", en: "It has 10 electrons." }
+            correct: true
+            info: { de: "Zwei von zwölf sind abgegeben.", en: "Two of twelve have been given away." }
+          - text: { de: "Es hat 10 Protonen.", en: "It has 10 protons." }
+            correct: false
+            info:
+              {
+                de: "Beim Reagieren ändert sich nur die Elektronenhülle.",
+                en: "A reaction changes only the electrons.",
+              }
+          - text: { de: "Seine äußerste Schale hat acht Elektronen.", en: "Its outermost shell has eight electrons." }
+            correct: true
+            info:
+              {
+                de: "Die alte äußerste Schale ist leer, darunter liegt eine volle.",
+                en: "The former outermost shell is empty, a full one lies underneath.",
+              }
+        explanation:
+          de: "Ion und Atom haben denselben Kern, aber verschiedene Elektronenzahlen."
+          en: "An ion and its atom have the same nucleus but different numbers of electrons."
+      - type: text
+        text:
+          de: Nichtmetall-Atome nehmen oft Elektronen auf. Was aber, wenn zwei Nichtmetall-Atome sich treffen und keines abgibt? Das klärt die nächste Seite.
+          en: Non-metal atoms often take in electrons. But what if two non-metal atoms meet and neither gives any away? The next page answers that.

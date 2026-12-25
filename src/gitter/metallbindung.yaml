@@ -1,0 +1,406 @@
+title:
+  de: "Metallbindung"
+  en: "Metallic bonding"
+description:
+  de: "Was Metalle zusammenhält und was sie von Salz unterscheidet."
+  en: "What holds metals together and how they differ from salt."
+competencies: ["metallbindung"]
+blocks:
+  - type: text
+    text:
+      de: |
+        Ein Kupferdraht lässt sich mit den Fingern biegen. Er bricht dabei nicht gleich. Kupfer ist ein
+        Metall. Was hält ein Metall zusammen?
+
+        Am Ende kannst du erklären, ob Metalle Strom leiten und was ein Hammerschlag bewirkt. Du erklärst
+        auch, warum.
+      en: |
+        You can bend a copper wire with your fingers. It does not break straight away. Copper is a metal. What
+        holds a metal together?
+
+        By the end you can explain whether metals conduct electricity and what a hammer blow does. You can
+        also explain why.
+  - type: "section"
+    id: "beobachten"
+    title:
+      de: "Das beobachtest du"
+      en: "What you observe"
+    blocks:
+      - type: "text"
+        text:
+          de: "Alex aus deiner Laborgruppe prüft, ob Strom durch feste Stoffe fließt. Dazu dienen zwei Metallstäbe an einer ungefährlichen Stromquelle (6 V ~) und eine Lampe. Rate, dann tippe auf **Nächster Schritt**."
+          en: "Alex from your lab group tests whether electricity flows through solids, using two metal rods on a safe power supply (6 V ~) and a lamp. Guess, then press **Next step**."
+      - type: "vue-component"
+        component: "VersuchAnzeige"
+        props:
+          gefaess: "becherglas"
+          geraete: ["leitfaehigkeit"]
+          sicherheit: ["schutzbrille"]
+          texte:
+            bild:
+              de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter."
+              en: "Set-up of the experiment. The sentence below says what you see."
+            ebene:
+              de: "Stoff"
+              en: "Substance"
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: "Zurück"
+              en: "Back"
+            weiter:
+              de: "Nächster Schritt"
+              en: "Next step"
+            sicherheit:
+              schutzbrille:
+                de: "Schutzbrille tragen"
+                en: "Wear safety goggles"
+            lampeAn:
+              de: "Lampe an"
+              en: "Lamp on"
+            lampeAus:
+              de: "Lampe aus"
+              en: "Lamp off"
+          schritte:
+            - satz:
+                de: "Trockene Salzkristalle, der Strom ist aus. Leuchtet die Lampe gleich? Rate."
+                en: "Dry salt crystals, the power is off. Will the lamp light up? Guess."
+              inhalt:
+                feststoff: "weiss"
+              stand:
+                lampe: false
+            - satz:
+                de: "Strom an: Die Lampe bleibt aus."
+                en: "Power on: the lamp stays off."
+              inhalt:
+                feststoff: "weiss"
+              stand:
+                lampe: false
+            - satz:
+                de: "Kupferstücke, in denen beide Stäbe stecken. Der Strom ist aus. Und jetzt? Rate."
+                en: "Pieces of copper with both rods stuck in them. The power is off. And now? Guess."
+              inhalt:
+                feststoff: "braun"
+              stand:
+                lampe: false
+            - satz:
+                de: "Strom an: Die Lampe leuchtet."
+                en: "Power on: the lamp lights up."
+              inhalt:
+                feststoff: "braun"
+              stand:
+                lampe: true
+        nojs:
+          de: "Versuch: Mit festem Salz bleibt die Lampe aus. Mit festem Kupfer leuchtet sie."
+          en: "Experiment: with solid salt the lamp stays off. With solid copper it lights up."
+      - type: "text"
+        text:
+          de: "**Stoff:** Dann schlägt Alex mit dem Hammer auf ein Stück Kupfer. Es wird flacher und breiter, aber es zerspringt nicht. Kupfer ist **verformbar**."
+          en: "**Substance:** then Alex hits a piece of copper with a hammer. It gets flatter and wider, but it does not shatter. Copper is **malleable**: it can be shaped."
+  - type: "section"
+    id: "erklaeren"
+    title:
+      de: "So erklärst du es"
+      en: "How to explain it"
+    blocks:
+      - type: "definition"
+        term:
+          de: "Metallbindung"
+          en: "Metallic bonding"
+        explanation:
+          de: "Der Zusammenhalt zwischen positiven Atomrümpfen und dem Elektronengas, den frei beweglichen Außenelektronen."
+          en: "Holding together between positive atomic cores and the sea of electrons, the outer electrons that move freely."
+      - type: "text"
+        text:
+          de: |
+            Ein Metall besteht aus **Atomen** eines Metall-Elements. **Außenelektronen** sind die Elektronen
+            in der äußersten Schale. Im Metall geben die Atome ihre Außenelektronen ab. Zurück bleiben
+            positive **Atomrümpfe** (Atome ohne Außenelektronen). Die Elektronen gehören dann zu keinem Atom
+            mehr. Sie bewegen sich zwischen allen Rümpfen: das **Elektronengas**.
+
+            Magnesium gibt je Atom zwei Elektronen ab, Aluminium drei. Das Bild zeigt ein Metall mit einem Außenelektron je Atom.
+
+            **Das siehst du:** große Kugeln und kleine Elektronen (−). **Das bedienst du:** *Elektronen lösen*, dann *Zurücksetzen*.
+          en: |
+            A metal is made of **atoms** of a metal element. **Outer electrons** are the electrons in the
+            outermost shell. In a metal the atoms give up their outer electrons. What remains are positive
+            **atomic cores** (atoms without outer electrons). The electrons then belong to no single atom.
+            They move between all the cores: the **sea of electrons**.
+
+            Magnesium gives two electrons per atom, aluminium three. The picture shows a metal with one outer electron per atom.
+
+            **What you see:** large balls and small electrons (−). **What you use:** *Release the electrons*, then *Reset*.
+      - type: "vue-component"
+        component: "MetallgitterAnzeige"
+        props:
+          ansicht: "gitter"
+          marke:
+            de: "Teilchen"
+            en: "Particles"
+          bild:
+            de: "Metallatome geben ihre Außenelektronen in ein Elektronengas."
+            en: "Metal atoms release their outer electrons into a sea of electrons."
+          saetze:
+            - de: "Metallatome mit je einem Außenelektron."
+              en: "Metal atoms with one outer electron each."
+            - de: "Die Elektronen (−) bewegen sich frei zwischen den Atomrümpfen (+): das Elektronengas. Es hält sie zusammen."
+              en: "The electrons (−) move freely between the atomic cores (+): the sea of electrons. It holds them together."
+          knoepfe:
+            - de: "Elektronen lösen"
+              en: "Release the electrons"
+          zurueck:
+            de: "Zurücksetzen"
+            en: "Reset"
+        nojs:
+          de: "Bild: Regelmäßig angeordnete Atomrümpfe (+), dazwischen frei bewegliche Elektronen (−)."
+          en: "Picture: atomic cores (+) in a regular pattern, with freely moving electrons (−) between them."
+      - type: "text"
+        text:
+          de: "Legt man eine Spannung an, wandern die freien Elektronen durch das Stück: Strom fließt. Auch im geschmolzenen Metall bleiben die Elektronen frei. Jetzt der Hammer. Tippe auf *Zuschlagen* und achte auf die oberen Schichten. Vergleiche mit dem Salz: Was liegt nach dem Verschieben nebeneinander?"
+          en: "If you apply a voltage, the free electrons move through the piece: a current flows. In molten metal the electrons stay free too. Now the hammer. Press *Strike* and watch the upper layers. Compare with salt: what lies next to what after the shift?"
+      - type: "vue-component"
+        component: "MetallgitterAnzeige"
+        props:
+          ansicht: "schlag"
+          marke:
+            de: "Teilchen"
+            en: "Particles"
+          bild:
+            de: "Ein Hammer trifft die oberen Schichten eines Metallgitters."
+            en: "A hammer hits the upper layers of a metal lattice."
+          saetze:
+            - de: "Ein Metallgitter. Gleich trifft der Hammer die oberen Schichten."
+              en: "A metal lattice. The hammer is about to hit the upper layers."
+            - de: "Die Schichten sind verschoben. Das Elektronengas ist noch überall: Das Metall hält."
+              en: "The layers have shifted. The sea of electrons is still everywhere: the metal holds."
+          knoepfe:
+            - de: "Zuschlagen"
+              en: "Strike"
+          zurueck:
+            de: "Zurücksetzen"
+            en: "Reset"
+        nojs:
+          de: "Bild: Die oberen Schichten verschieben sich. Das Elektronengas umgibt weiter alle Rümpfe, nichts bricht."
+          en: "Picture: the upper layers shift. The sea of electrons still surrounds all the cores, nothing breaks."
+      - type: "note"
+        title:
+          de: "Merke"
+          en: "Remember"
+        blocks:
+          - type: "text"
+            text:
+              de: "Metall ist verformbar, weil jeder Atomrumpf nach dem Verschieben wieder dieselbe Umgebung hat: Elektronengas rundherum. Salz ist spröde, weil nach dem Verschieben gleiche Ladungen aufeinandertreffen und sich abstoßen."
+              en: "A metal can be shaped because each atomic core has the same surroundings again after the shift: the sea of electrons all around. Salt is brittle because after the shift equal charges meet and repel."
+  - type: "section"
+    id: "uebung"
+    title:
+      de: "Übung"
+      en: "Practice"
+    blocks:
+      - type: "multiple-choice"
+        id: "metall-leitet"
+        text:
+          de: "In welchen Proben leuchtet die Lampe?"
+          en: "In which samples does the lamp light up?"
+        options:
+          - text:
+              de: "Zinn, so stark erhitzt, dass es flüssig ist"
+              en: "Tin heated so strongly that it is liquid"
+            correct: true
+            info:
+              de: "Auch im flüssigen Metall sind die Elektronen frei."
+              en: "In the liquid metal the electrons are free too."
+          - text:
+              de: "Ein festes Stück Zink"
+              en: "A solid piece of zinc"
+            correct: true
+            info:
+              de: "Zink ist ein Metall mit Elektronengas."
+              en: "Zinc is a metal with a sea of electrons."
+          - text:
+              de: "Ein festes Stück Schwefel"
+              en: "A solid piece of sulfur"
+            correct: false
+            info:
+              de: "Schwefel ist kein Metall. Hat er freie Elektronen?"
+              en: "Sulfur is not a metal. Does it have free electrons?"
+          - text:
+              de: "Ein großer fester Salzkristall"
+              en: "A large solid salt crystal"
+            correct: false
+            info:
+              de: "Die Ionen sitzen an ihren Plätzen. Wandert dort etwas?"
+              en: "The ions stay in their places. Does anything move there?"
+          - text:
+              de: "Eine dünne Folie aus Aluminium"
+              en: "A thin sheet of aluminium foil"
+            correct: true
+            info:
+              de: "Dünn oder dick: Das Elektronengas ist da."
+              en: "Thin or thick: the sea of electrons is there."
+        explanation:
+          de: "Für Strom müssen geladene Teilchen wandern können. Im Metall sind das Elektronen."
+          en: "For a current, charged particles must be able to move. In a metal these are electrons."
+      - type: "number"
+        id: "rumpf-zahl"
+        text:
+          de: "In einem Stück Aluminium besteht das Elektronengas aus 1200 Elektronen. Jedes Atom hat drei abgegeben. Wie viele Atomrümpfe sind es?"
+          en: "In a piece of aluminium the sea of electrons consists of 1200 electrons. Each atom has given up three. How many atomic cores are there?"
+        answer: 400
+        tolerance: 0
+        mistakes:
+          - answer: 3600
+            message:
+              de: "Du hast malgenommen. Ein Rumpf steht für mehrere Elektronen."
+              en: "You multiplied. One core stands for several electrons."
+          - answer: 1200
+            message:
+              de: "Das sind die Elektronen. Jeder Rumpf hat mehr als eines abgegeben."
+              en: "These are the electrons. Each core gave up more than one."
+        hint:
+          de: "Wie viele Elektronen gehören zu jedem Rumpf?"
+          en: "How many electrons come from each core?"
+        explanation:
+          de: "Ein Rumpf je Atom, drei Elektronen je Rumpf."
+          en: "One core per atom, three electrons per core."
+      - type: single-choice
+        id: blech-kette
+        text:
+          de: "Gedankenversuch: Nimm im Modell alle freien Elektronen aus einem Stück Kupfer heraus. Was erwartest du?"
+          en: "Thought experiment: in the model, take all free electrons out of a piece of copper. What do you expect?"
+        options:
+          - text:
+              {
+                de: "Das Stück bleibt fest, weil sich die Atomrümpfe weiter anziehen.",
+                en: "The piece stays solid because the atomic cores still attract each other.",
+              }
+            correct: false
+            info:
+              {
+                de: "Welche Ladung haben alle Rümpfe? Was tun gleiche Ladungen?",
+                en: "What charge do all the cores have? What do equal charges do?",
+              }
+          - text:
+              {
+                de: "Das Stück fällt auseinander, weil sich die Atomrümpfe nur noch abstoßen.",
+                en: "The piece falls apart because the atomic cores now only repel each other.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Elektronen dazwischen waren der Zusammenhalt.",
+                en: "The electrons in between were what held it together.",
+              }
+          - text:
+              {
+                de: "Das Stück wird weicher, weil jedes Atom jetzt weniger wiegt.",
+                en: "The piece gets softer because each atom now weighs less.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Gewicht hält nichts zusammen. Achte auf die Ladungen.",
+                en: "Weight does not hold anything together. Look at the charges.",
+              }
+          - text:
+              {
+                de: "Das Stück bleibt fest, weil jeder Atomrumpf an seinem Platz sitzt.",
+                en: "The piece stays solid because each atomic core sits in its place.",
+              }
+            correct: false
+            info:
+              {
+                de: "Was hält einen Rumpf an seinem Platz, wenn nur noch positive Ladungen da sind?",
+                en: "What keeps a core in place if only positive charges are left?",
+              }
+        explanation:
+          de: "Das Elektronengas hält die positiven Rümpfe zusammen, auch wenn sie sich verschieben."
+          en: "The sea of electrons holds the positive cores together, even when they move."
+        links:
+          - title: { de: "Metalle (Serlo)", en: "Metals (Serlo, German)" }
+            url: https://de.serlo.org/chemie/151914/metallbindung
+      - type: "matching"
+        id: "metall-beobachtung"
+        text:
+          de: "Stoff und Teilchen. Welche Erklärung gehört zu welcher Beobachtung?"
+          en: "Substance and particles. Which explanation belongs to which observation?"
+        pairs:
+          - left:
+              de: "Festes Kupfer leitet Strom."
+              en: "Solid copper conducts electricity."
+            right:
+              de: "Negative Teilchen sind im ganzen Stück beweglich."
+              en: "Negative particles can move through the whole piece."
+          - left:
+              de: "Ein Streifen Alublech lässt sich biegen."
+              en: "A strip of aluminium can be bent."
+            right:
+              de: "Nach dem Rutschen ist die Umgebung wie vorher."
+              en: "After sliding, the surroundings are as before."
+          - left:
+              de: "Ein Salzkristall zerspringt."
+              en: "A salt crystal shatters."
+            right:
+              de: "Nach dem Rutschen drängen Nachbarn auseinander."
+              en: "After sliding, neighbours push apart."
+          - left:
+              de: "Ein Eisennagel ist nach außen ungeladen."
+              en: "An iron nail has no overall charge."
+            right:
+              de: "Plus und Minus sind in gleicher Menge da."
+              en: "Plus and minus are there in equal amounts."
+        distractors:
+          - de: "Die Atome sind weich und lassen sich zerdrücken."
+            en: "The atoms are soft and can be squashed."
+          - de: "Jedes Elektron bleibt fest bei seinem Atom."
+            en: "Each electron stays fixed with its atom."
+          - de: "Die Atomrümpfe wandern durch das Stück."
+            en: "The atomic cores travel through the piece."
+        hint:
+          de: "Prüfe: Ist der Stoff weich oder das Atom? Gehört ein Außenelektron noch zu einem Atom? Welche Teilchen wandern bei Strom?"
+          en: "Check: is it the substance that is soft, or the atom? Does an outer electron still belong to one atom? Which particles move in a current?"
+        explanation:
+          de: "Verformbar ist der Stoff, nicht das Atom. Die Außenelektronen gehören keinem Atom mehr. Bei Strom wandern sie, die Atomrümpfe bleiben an ihren Plätzen."
+          en: "It is the substance that can be shaped, not the atom. Outer electrons belong to no single atom. In a current they move; the atomic cores stay in place."
+      - type: "single-choice"
+        id: "zwei-unbekannte"
+        text:
+          de: "Zwei unbekannte feste Stoffe. A leitet fest und geschmolzen und wird unter dem Hammer flacher. B leitet fest nicht, aber geschmolzen, und zerspringt. Welche Erklärung passt zu beiden?"
+          en: "Two unknown solids. A conducts when solid and when molten, and gets flatter under the hammer. B does not conduct when solid, but does when molten, and shatters. Which explanation fits both?"
+        options:
+          - text:
+              de: "Beide leiten geschmolzen, also sind beide aus Ionen. In A halten die Ionen fester, darum zerspringt A nicht."
+              en: "Both conduct when molten, so both are made of ions. In A the ions hold more tightly, so A does not shatter."
+            correct: false
+            info:
+              de: "A leitet schon fest. Können Ionen in einem festen Gitter wandern?"
+              en: "A already conducts as a solid. Can ions move in a solid lattice?"
+          - text:
+              de: "In A sind Elektronen frei und halten auch nach dem Verschieben zusammen. In B wandern Ionen erst in der Schmelze, verschoben stoßen sie sich ab."
+              en: "In A electrons are free and still hold it together after a shift. In B ions can move only in the melt; when shifted they repel."
+            correct: true
+            info:
+              de: "Jeder Befund hat so seinen Grund."
+              en: "This gives a reason for every finding."
+          - text:
+              de: "In A und in B sind Elektronen frei. In B verlassen sie beim Schlag ihre Plätze, darum zerspringt nur B."
+              en: "Electrons are free in A and in B. In B they leave their places when hit, so only B shatters."
+            correct: false
+            info:
+              de: "Wären in B Elektronen frei, was müsste die Lampe beim festen Stoff zeigen?"
+              en: "If electrons were free in B, what would the lamp show for the solid?"
+          - text:
+              de: "In A wandern beim Strom die Atomrümpfe, darum wird A flach. In B werden erst beim Schmelzen Elektronen frei."
+              en: "In A the atomic cores travel when a current flows, so A gets flat. In B electrons come free only on melting."
+            correct: false
+            info:
+              de: "Prüfe, welche Teilchen im Metall wandern und welche in einer Salzschmelze."
+              en: "Check which particles move in a metal and which in a molten salt."
+        explanation:
+          de: "Frage bei jedem Befund: Welche geladenen Teilchen können wandern, und was liegt nach dem Verschieben nebeneinander?"
+          en: "Ask for every finding: which charged particles can move, and what lies next to what after the shift?"
+      - type: "text"
+        text:
+          de: "Zurück zum Stoff: Salz ist spröde, Metall verformbar, weil sich ihre Teilchen beim Verschieben verschieden verhalten. Wie entstehen Ionen überhaupt, und was tun Atome, die keine Ionen bilden? Das klärt das nächste Kapitel."
+          en: "Back to the substance: salt is brittle and metal can be shaped because their particles behave differently when shifted. How do ions form in the first place, and what do atoms do that form no ions? The next chapter answers that."

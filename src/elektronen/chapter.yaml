@@ -1,0 +1,14 @@
+title:
+  de: Elektronen abgeben oder teilen
+  en: Giving or sharing electrons
+pages: [brauchst-du, ionen-bilden, elektronenpaarbindung, lewis-formeln]
+selfAssessment:
+  pages:
+    - exercises:
+        - /elektronen/ionen-bilden/#magnesium-chlor
+        - /elektronen/ionen-bilden/#sauerstoff-elektronen
+        - /elektronen/elektronenpaarbindung/#phosphor-bindungen
+    - exercises:
+        - /elektronen/elektronenpaarbindung/#stickstoff-paare
+        - /elektronen/lewis-formeln/#kohlenstoffdioxid
+        - /elektronen/lewis-formeln/#striche-chlor

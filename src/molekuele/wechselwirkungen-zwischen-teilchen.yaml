@@ -1,0 +1,415 @@
+title: { de: Zwischenmolekulare Wechselwirkungen, en: Intermolecular forces }
+description:
+  de: Wasserstoffbrücken und andere Kräfte zwischen Molekülen, und warum Wasser flüssig ist.
+  en: Hydrogen bonds and other forces between molecules, and why water is a liquid.
+competencies: [wechselwirkungen-zwischen-teilchen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Ein Glas Wasser steht auf dem Tisch. Das Wasser darin ist flüssig. Es besteht aus sehr vielen
+        **Molekülen**. Das sind Teilchen aus fest verbundenen Atomen. Was hält sie beieinander?
+
+        Am Ende kannst du erklären, warum Wasser bei Raumtemperatur flüssig ist.
+      en: |
+        A glass of water stands on the table. The water in it is liquid. It is made of very many
+        **molecules**. These are particles of firmly joined atoms. What keeps them together?
+
+        By the end you can explain why water is a liquid at room temperature.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Stoff:** Alex aus deiner Laborgruppe tropft Wasser auf eine Münze. Die Tropfen bilden einen hohen Hügel, bevor etwas
+            herunterläuft. Wasser hält zusammen.
+
+            Und wann siedet es? Diese drei Stoffe haben fast gleich schwere Moleküle:
+          en: |
+            **Substance:** Alex from your lab group drips water onto a coin. The drops form a high dome before anything runs off. Water holds
+            together.
+
+            And when does it boil? These three substances have molecules of almost the same mass:
+      - type: table
+        caption:
+          {
+            de: "Stoff: Drei Stoffe mit fast gleich schweren Molekülen.",
+            en: "Substance: three substances with molecules of almost the same mass.",
+          }
+        header:
+          - { de: Stoff, en: Substance }
+          - { de: Siedetemperatur, en: Boiling temperature }
+        rows:
+          - [{ de: Methan CH₄, en: Methane CH₄ }, { de: −162 °C, en: −162 °C }]
+          - [{ de: Ammoniak NH₃, en: Ammonia NH₃ }, { de: −33 °C, en: −33 °C }]
+          - [{ de: Wasser H₂O, en: Water H₂O }, { de: 100 °C, en: 100 °C }]
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: definition
+        term: { de: Wasserstoffbrücke, en: Hydrogen bond }
+        explanation:
+          de: Anziehung zwischen einem δ+-H-Atom, das an O, N oder F gebunden ist, und einem freien Elektronenpaar an O, N oder F eines anderen Moleküls.
+          en: Attraction between a δ+ H atom bonded to O, N or F and a lone pair on O, N or F of another molecule.
+      - type: text
+        text:
+          de: |
+            Du brauchst **Dipole**. Das sind Moleküle mit einer Plusseite und einer Minusseite. Moleküle
+            ziehen sich gegenseitig an. **Das siehst du:** zwei Wasser-Moleküle mit Teilladungen. **Das
+            bedienst du:** *Annähern* rückt sie zusammen.
+          en: |
+            You need **dipoles**. These are molecules with a plus side and a minus side. Molecules attract
+            each other. **What you see:** two water molecules with partial charges. **What you use:** *Bring
+            closer* moves them together.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          ansicht: bruecke
+          molekuel: h2o
+          marke: { de: Teilchen, en: Particles }
+          bild: { de: Zwei Wasser-Moleküle nähern sich., en: Two water molecules come closer. }
+          saetze:
+            - { de: Zwei Wasser-Moleküle mit Teilladungen., en: Two water molecules with partial charges. }
+            - de: "Ein δ+-H-Atom zieht ein freies Elektronenpaar des anderen Sauerstoffs an: die gestrichelte Wasserstoffbrücke."
+              en: "A δ+ H atom attracts a lone pair of the other oxygen: the dashed hydrogen bond."
+          knoepfe:
+            - { de: Annähern, en: Bring closer }
+          zurueck: { de: Zurücksetzen, en: Reset }
+          brueckenName: { de: Wasserstoffbrücke, en: hydrogen bond }
+        nojs:
+          de: "Bild: Zwei Wasser-Moleküle. Ein δ+-H-Atom zieht ein freies Elektronenpaar des anderen O an (Wasserstoffbrücke, gestrichelt)."
+          en: "Picture: two water molecules. A δ+ H atom attracts a lone pair of the other O (hydrogen bond, dashed)."
+      - type: text
+        text:
+          de: |
+            Drei Arten von Anziehung zwischen Molekülen. Bei ähnlich großen Molekülen sind sie hier von schwach nach stark
+            geordnet. Van-der-Waals-Kräfte wachsen mit der Größe.
+
+            1. **Van-der-Waals-Kräfte:** bei allen Molekülen, weil sich ihre Elektronen kurz ungleich verteilen können.
+            2. **Dipol-Dipol-Kräfte:** zusätzlich bei Dipolen.
+            3. **Wasserstoffbrücken:** ein besonders starker Fall davon.
+
+            Ein Wasser-Molekül kann bis zu vier Wasserstoffbrücken bilden, weil es zwei H-Atome und zwei freie Paare hat.
+
+            Alle sind viel schwächer als eine Elektronenpaarbindung **im** Molekül.
+          en: |
+            Three kinds of attraction between molecules. For molecules of similar size they are listed here from weak to
+            strong. Van der Waals forces grow with size.
+
+            1. **Van der Waals forces:** in all molecules, because their electrons can be unevenly spread for a moment.
+            2. **Dipole-dipole forces:** in addition, between dipoles.
+            3. **Hydrogen bonds:** an especially strong case of these.
+
+            A water molecule can form up to four hydrogen bonds, because it has two H atoms and two lone pairs.
+
+            All are much weaker than a covalent bond **inside** a molecule.
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Je stärker sich Moleküle anziehen, desto höher ist die Siedetemperatur, weil mehr Energie nötig ist, um
+                sie zu trennen.
+              en: |
+                The more strongly molecules attract each other, the higher the boiling temperature, because more energy
+                is needed to part them.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: bruecke-bild
+        text:
+          de: Die gestrichelte Linie verbindet je zwei Moleküle. In welchen Bildern kann sie eine Wasserstoffbrücke sein?
+          en: The dashed line joins two molecules in each picture. In which pictures can it be a hydrogen bond?
+        material:
+          - type: figure
+            image: images/molekuele-bruecken.svg
+            alt:
+              de: "Vier Bilder A bis D mit je zwei Molekülen und einer gestrichelten Linie. A: von H eines Wasser-Moleküls zum O eines zweiten. B: von O zu O. C: von H eines Methan-Moleküls zum O eines Wasser-Moleküls. D: von H eines Wasser-Moleküls zum N eines Ammoniak-Moleküls."
+              en: "Four pictures A to D, each with two molecules and a dashed line. A: from an H of one water molecule to the O of another. B: from O to O. C: from an H of a methane molecule to the O of a water molecule. D: from an H of a water molecule to the N of an ammonia molecule."
+            caption:
+              de: "**Teilchen:** Vier Molekülpaare. Schwarz ist C, rot O, blau N."
+              en: "**Particles:** four pairs of molecules. Black is C, red O, blue N."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        options:
+          - text: { de: Bild A, en: Picture A }
+            correct: true
+            info:
+              de: Ein H an O trifft auf ein freies Paar an O.
+              en: An H bonded to O meets a lone pair on O.
+          - text: { de: Bild B, en: Picture B }
+            correct: false
+            info:
+              de: Beide Atome sind δ−. Welches Atom fehlt für eine Brücke?
+              en: Both atoms are δ−. Which atom is missing for a bridge?
+          - text: { de: Bild C, en: Picture C }
+            correct: false
+            info:
+              de: An welches Atom ist dieses H gebunden? Ist es dadurch stark δ+?
+              en: Which atom is this H bonded to? Is it strongly δ+ because of that?
+          - text: { de: Bild D, en: Picture D }
+            correct: true
+            info:
+              de: N hat ein freies Paar und zieht das H von Wasser an.
+              en: N has a lone pair and attracts the H of water.
+        explanation:
+          de: "Nötig: H an O, N oder F, gegenüber ein freies Paar."
+          en: "Needed: H on O, N or F, facing a lone pair."
+      - type: single-choice
+        id: sieden-was-trennt
+        text:
+          de: In einem Topf siedet Wasser. Was passiert mit den Teilchen?
+          en: Water boils in a pot. What happens to the particles?
+        options:
+          - text:
+              {
+                de: "Die O–H-Bindungen brechen, es entstehen Wasserstoff und Sauerstoff.",
+                en: "The O–H bonds break and hydrogen and oxygen form.",
+              }
+            correct: false
+            info:
+              de: Dampf wird wieder Wasser. Was blieb ganz?
+              en: Steam turns back into water. What stayed whole?
+          - text:
+              {
+                de: "Die Wasser-Moleküle dehnen sich aus und werden leichter.",
+                en: "The water molecules expand and get lighter.",
+              }
+            correct: false
+            info:
+              de: Ändert sich ihre Größe oder ihr Abstand?
+              en: Does their size change, or their distance?
+          - text:
+              {
+                de: "Die Moleküle reißen sich voneinander los und bleiben selbst ganz.",
+                en: "The molecules tear free from each other and stay whole.",
+              }
+            correct: true
+            info:
+              de: Nur die Kräfte zwischen den Molekülen werden überwunden.
+              en: Only the forces between the molecules are overcome.
+          - text:
+              { de: "Die Ionen Wasserstoff und Sauerstoff trennen sich.", en: "The hydrogen and oxygen ions separate." }
+            correct: false
+            info:
+              de: Wasser besteht aus Molekülen, nicht aus Ionen.
+              en: Water consists of molecules, not of ions.
+        explanation:
+          de: Sieden betrifft die Anziehung zwischen den Teilchen.
+          en: Boiling concerns the attraction between particles.
+        links:
+          - title: { de: "Intermolekulare Kräfte (Serlo)", en: "Intermolecular forces (Serlo, German)" }
+            url: https://de.serlo.org/chemie/128636/intermolekulare-kraefte
+      - type: matching
+        id: kraft-zuordnen
+        text:
+          de: Stoff und Teilchen. Welche Erklärung passt zu welcher Beobachtung?
+          en: Substance and particles. Which explanation fits which observation?
+        pairs:
+          - left: { de: "Methan ist schon bei −162 °C gasförmig.", en: "Methane is already a gas at −162 °C." }
+            right:
+              {
+                de: "Zwischen den unpolaren Teilchen wirken nur sehr schwache Kräfte.",
+                en: "Only very weak forces act between the non-polar particles.",
+              }
+          - left: { de: "Wasser ist flüssig.", en: "Water is a liquid." }
+            right:
+              {
+                de: "Jedes Teilchen kann mehrere Brücken zu Nachbarn knüpfen.",
+                en: "Each particle can form several bridges to its neighbours.",
+              }
+          - left: { de: "Wasserdampf kondensiert zu Wasser.", en: "Steam condenses to water." }
+            right:
+              {
+                de: "Teilchen, die ganz geblieben sind, finden wieder zueinander.",
+                en: "Particles that stayed whole come together again.",
+              }
+          - left: { de: "Ammoniak siedet viel höher als Methan.", en: "Ammonia boils much higher than methane." }
+            right:
+              {
+                de: "Am N sitzt ein freies Paar: Auch hier entstehen Wasserstoffbrücken.",
+                en: "The N has a lone pair: hydrogen bonds form here too.",
+              }
+        distractors:
+          - {
+              de: "Die Atome im Teilchen ziehen sich stärker an.",
+              en: "The atoms inside the particle attract more strongly.",
+            }
+          - { de: "Die Teilchen selbst werden flüssig.", en: "The particles themselves become liquid." }
+        hint:
+          de: "Ändert sich beim Sieden etwas in oder zwischen den Molekülen?"
+          en: "On boiling, does something change inside or between the molecules?"
+        explanation:
+          de: "Sieden trennt Moleküle voneinander, keine Bindungen. Flüssig ist nur der Stoff, nie das Molekül."
+          en: "Boiling separates molecules from each other; it breaks no bonds. Only the substance is liquid, never a molecule."
+        links:
+          - title: { de: "Methan (Wikipedia)", en: "Methane (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Methan
+          - title: { de: "Ammoniak (Wikipedia)", en: "Ammonia (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Ammoniak
+      - type: single-choice
+        id: schwefelwasserstoff-kette
+        text:
+          de: "Schwefelwasserstoff H₂S ist wie Wasser gewinkelt, siedet aber schon bei −60 °C (Elektronegativität: S 2,58; H 2,20). Welche Kette erklärt das?"
+          en: "Hydrogen sulfide H₂S is bent like water but boils at −60 °C (electronegativity: S 2.58; H 2.20). Which chain explains this?"
+        options:
+          - text:
+              {
+                de: "Die S–H-Bindungen sind schwächer als O–H → sie brechen schon bei wenig Wärme → einzelne Atome entweichen als Gas → niedrige Siedetemperatur.",
+                en: "The S–H bonds are weaker than O–H → they break with little heat → single atoms escape as a gas → low boiling temperature.",
+              }
+            correct: false
+            info:
+              de: Welche Kräfte überwindet Sieden?
+              en: Which forces does boiling overcome?
+          - text:
+              {
+                de: "S zieht kaum stärker als H → kaum Teilladungen, keine Wasserstoffbrücken → schwache Anziehung zwischen den Molekülen → niedrige Siedetemperatur.",
+                en: "S pulls hardly more than H → hardly any partial charges, no hydrogen bonds → weak attraction between molecules → low boiling temperature.",
+              }
+            correct: true
+            info:
+              de: Die Elektronegativität von S liegt nahe bei der von H.
+              en: The electronegativity of S is close to that of H.
+          - text:
+              {
+                de: "H₂S-Moleküle sind schwerer als Wasser-Moleküle → sie haben beim Stoßen mehr Schwung → sie reißen sich leichter los → niedrige Siedetemperatur.",
+                en: "H₂S molecules are heavier than water molecules → they have more momentum in collisions → they break loose more easily → low boiling temperature.",
+              }
+            correct: false
+            info:
+              de: Vergleiche die Anziehung.
+              en: Compare the attraction.
+          - text:
+              {
+                de: "H₂S ist gewinkelt, deshalb heben sich die Teilladungen auf → es ist kein Dipol → zwischen den Molekülen wirken keine Kräfte → niedrige Siedetemperatur.",
+                en: "H₂S is bent, so the partial charges cancel → it is not a dipole → no forces act between the molecules → low boiling temperature.",
+              }
+            correct: false
+            info:
+              de: Gewinkelt hebt sich nichts auf. Auch unpolare Moleküle ziehen sich an.
+              en: Bent, nothing cancels. Even non-polar molecules attract each other.
+        explanation:
+          de: Vergleiche zuerst die Teilladungen, dann die Art der Anziehung.
+          en: Compare the partial charges first, then the kind of attraction.
+        links:
+          - title: { de: "Schwefelwasserstoff (Wikipedia)", en: "Hydrogen sulfide (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Schwefelwasserstoff
+      - type: single-choice
+        id: gleiche-formel
+        text:
+          de: "Ethanol (CH₃–CH₂–O–H) und Dimethylether (CH₃–O–CH₃) haben beide die Formel C₂H₆O. Ethanol siedet bei 78 °C, Dimethylether schon bei −25 °C. Welche Erklärung stimmt?"
+          en: "Ethanol (CH₃–CH₂–O–H) and dimethyl ether (CH₃–O–CH₃) both have the formula C₂H₆O. Ethanol boils at 78 °C, dimethyl ether already at −25 °C. Which explanation is correct?"
+        options:
+          - text:
+              {
+                de: "Nur beim Ether fehlen am O die freien Paare. Darum ziehen sich seine Moleküle kaum an.",
+                en: "Only the ether has no lone pairs on O. So its molecules hardly attract each other.",
+              }
+            correct: false
+            info:
+              {
+                de: "Zeichne die Lewis-Formel: Wie viele Bindungen und Paare hat O in beiden?",
+                en: "Draw the Lewis structure: how many bonds and lone pairs does O have in each?",
+              }
+          - text:
+              {
+                de: "Nur bei Ethanol hängt ein H am O. Darum bilden seine Moleküle untereinander Wasserstoffbrücken.",
+                en: "Only ethanol has an H on the O. So its molecules form hydrogen bonds with each other.",
+              }
+            correct: true
+            info:
+              {
+                de: "Für eine Brücke braucht es ein H an O, N oder F und ein freies Paar.",
+                en: "A bridge needs an H on O, N or F and a lone pair.",
+              }
+          - text:
+              {
+                de: "Ethanol hat die schwereren Moleküle. Darum wirken bei ihm viel stärkere Van-der-Waals-Kräfte.",
+                en: "Ethanol has the heavier molecules. So much stronger Van der Waals forces act in it.",
+              }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Formeln: Unterscheiden sich die Moleküle im Gewicht?",
+                en: "Compare the formulas: do the molecules differ in mass?",
+              }
+          - text:
+              {
+                de: "Bei Ethanol sind die Bindungen im Molekül fester. Darum braucht sein Sieden mehr Wärme.",
+                en: "In ethanol the bonds inside the molecule are stronger. So boiling it needs more heat.",
+              }
+            correct: false
+            info:
+              {
+                de: "Was trennt sich beim Sieden: Atome oder ganze Moleküle?",
+                en: "What comes apart on boiling: atoms or whole molecules?",
+              }
+        explanation:
+          de: "Wo das H sitzt, entscheidet über die Kräfte."
+          en: "Where the H sits decides the forces."
+        links:
+          - title: { de: "Dimethylether (Wikipedia)", en: "Dimethyl ether (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Dimethylether
+      - type: multiple-choice
+        id: kraefte-ohne-bruecke
+        text:
+          de: "Chlor Cl₂ siedet bei −35 °C, Brom Br₂ bei 59 °C. Propan CH₃–CH₂–CH₃ siedet bei −42 °C, das gleich schwere Ethanal CH₃–CH=O bei 20 °C. Was stimmt?"
+          en: "Chlorine Cl₂ boils at −35 °C, bromine Br₂ at 59 °C. Propane CH₃–CH₂–CH₃ boils at −42 °C, ethanal CH₃–CH=O, of the same mass, at 20 °C. What is correct?"
+        options:
+          - text:
+              {
+                de: "Br₂ ist größer: stärkere Van-der-Waals-Kräfte.",
+                en: "Br₂ is larger: stronger Van der Waals forces.",
+              }
+            correct: true
+            info:
+              {
+                de: "Große Elektronenhüllen verschieben sich leichter.",
+                en: "Large electron clouds shift more easily.",
+              }
+          - text: { de: "Die Br–Br-Bindung ist fester als Cl–Cl.", en: "The Br–Br bond is stronger than Cl–Cl." }
+            correct: false
+            info: { de: "Was trennt sich beim Sieden?", en: "What comes apart on boiling?" }
+          - text:
+              {
+                de: "Bei Ethanal wirken zusätzlich Dipol-Dipol-Kräfte.",
+                en: "In ethanal, dipole-dipole forces act in addition.",
+              }
+            correct: true
+            info: { de: "Plus- und Minusseiten ziehen sich an.", en: "Plus and minus sides attract." }
+          - text:
+              {
+                de: "Ethanal bildet untereinander Wasserstoffbrücken.",
+                en: "Ethanal molecules form hydrogen bonds with each other.",
+              }
+            correct: false
+            info: { de: "Woran hängen seine H?", en: "What are its H atoms bonded to?" }
+        explanation:
+          {
+            de: "Größere Moleküle: stärkere Van-der-Waals-Kräfte. Dipole: zusätzlich Dipol-Dipol-Kräfte.",
+            en: "Larger molecules: stronger Van der Waals forces. Dipoles: dipole-dipole forces in addition.",
+          }
+        links:
+          - title: { de: "Propan (Wikipedia)", en: "Propane (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Propan
+          - title: { de: "Acetaldehyd (Wikipedia)", en: "Acetaldehyde (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Acetaldehyd
+          - title: { de: "Brom (Wikipedia)", en: "Bromine (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Brom
+          - title: { de: "Chlor (Wikipedia)", en: "Chlorine (Wikipedia, German)" }
+            url: https://de.wikipedia.org/wiki/Chlor
+      - type: text
+        text:
+          de: |
+            **Warum ist Wasser flüssig?** Bei Raumtemperatur reichen die Stöße nicht, um alle Wasserstoffbrücken zwischen
+            den Molekülen zu trennen. Die Moleküle bleiben nah beieinander und gleiten aneinander vorbei.
+          en: |
+            **Why is water a liquid?** At room temperature the collisions are not enough to break all hydrogen bonds between
+            the molecules. The molecules stay close and slide past one another.

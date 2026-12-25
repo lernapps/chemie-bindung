@@ -1,0 +1,283 @@
+title: { de: Elektronenpaarbindung, en: Covalent bonding }
+description:
+  de: Wie Nichtmetall-Atome Elektronenpaare teilen und Moleküle bilden.
+  en: How non-metal atoms share pairs of electrons and form molecules.
+competencies: [elektronenpaarbindung]
+blocks:
+  - type: text
+    text:
+      de: |
+        Ein Löffel Zucker sieht fast aus wie ein Löffel Salz. Was hält die kleinsten Teile von Zucker
+        zusammen?
+
+        Am Ende kannst du erklären, wie sich Atome Elektronen teilen.
+      en: |
+        A spoonful of sugar looks almost like a spoonful of salt. What holds the tiniest parts of sugar
+        together?
+
+        By the end you can explain how atoms share electrons.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Alex aus deiner Laborgruppe löst Zucker in reinem Wasser. Fließt jetzt Strom hindurch? Rate vor jedem Schritt.
+          en: |
+            Alex from your lab group dissolves sugar in pure water. Does electricity flow through it now? Guess before each step.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                de: "Zucker ist im Wasser gelöst, der Strom ist aus. Leuchtet die Lampe gleich? Rate."
+                en: "Sugar is dissolved in water, the power is off. Will the lamp light up? Guess."
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: false }
+            - satz:
+                de: "Strom an: Die Lampe bleibt aus."
+                en: "Power on: the lamp stays off."
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: false }
+            - satz:
+                de: "Zum Vergleich Salzwasser: Die Lampe leuchtet."
+                en: "Salt water for comparison: the lamp lights up."
+              inhalt: { fluessig: 0.8, farbe: wasser }
+              stand: { lampe: true }
+        nojs:
+          de: "Versuch: In Zuckerwasser bleibt die Lampe aus. In Salzwasser leuchtet sie."
+          en: "Experiment: in sugar water the lamp stays off. In salt water it lights up."
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Zuckerwasser enthält fast keine Ionen. Zucker und Wasser bestehen aus **Molekülen**: ungeladenen
+            Teilchen aus mehreren Atomen. Du weißt schon: Atome sind besonders stabil, wenn ihre Schale wie bei
+            einem **Edelgas** besetzt ist. Das sind acht Außenelektronen, bei Wasserstoff zwei. Beim Salz wandern dafür Elektronen. Was hält die
+            Atome in einem Molekül zusammen?
+          en: |
+            Sugar water contains hardly any ions. Sugar and water are made of **molecules**: particles without
+            charge, made of several atoms. You know already: atoms are especially stable when their shell is filled
+            like that of a **noble gas**. That means eight outer electrons, two for hydrogen. In salt, electrons move across for that. What
+            holds the atoms in a molecule together?
+      - type: definition
+        term: { de: Elektronenpaarbindung, en: Covalent bond }
+        explanation:
+          de: Zwei Atome teilen ein oder mehrere Elektronenpaare. Jedes geteilte Paar zählt bei beiden Atomen mit und hält sie zusammen.
+          en: Two atoms share one or more pairs of electrons. Each shared pair counts for both atoms and holds them together.
+      - type: text
+        text:
+          de: |
+            Ein Chlor-Atom hat sieben Außenelektronen. Treffen zwei, fehlt jedem eines, und keines gibt ab.
+
+            **Das siehst du:** zwei Chlor-Atome, jeder Punkt ein Außenelektron. **Das bedienst du:** *Teilen* schiebt
+            die Atome zusammen. Zähle danach, was bei jedem Atom liegt, die zwei in der Mitte mit.
+          en: |
+            A chlorine atom has seven outer electrons. When two meet, each is one short and neither gives one away.
+
+            **What you see:** two chlorine atoms, each dot an outer electron. **What you use:** *Share* pushes the atoms
+            together. Then count what each atom has, including the two in the middle.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          molekuel: cl2
+          ansicht: teilen
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            de: Zwei Chlor-Atome teilen ein Elektronenpaar.
+            en: Two chlorine atoms share a pair of electrons.
+          saetze:
+            - de: Jedes Chlor-Atom hat sieben Außenelektronen. Jedem fehlt eines.
+              en: Each chlorine atom has seven outer electrons. Each is one short.
+            - de: Sie teilen ein Elektronenpaar. Jetzt zählt jedes Atom acht.
+              en: They share one pair of electrons. Now each atom counts eight.
+          knoepfe:
+            - { de: Teilen, en: Share }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Zwei Chlor-Atome teilen ein Elektronenpaar. Jedes zählt acht Außenelektronen. Das Molekül heißt Cl₂."
+          en: "Picture: two chlorine atoms share one pair of electrons. Each counts eight outer electrons. The molecule is Cl₂."
+      - type: text
+        text:
+          de: |
+            Sauerstoff-Atome haben sechs. Jedem fehlen zwei. Tippe auf *Teilen* und zähle die Paare in der Mitte.
+          en: |
+            Oxygen atoms have six. Each is two short. Press *Share* and count the pairs in the middle.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          molekuel: o2
+          ansicht: teilen
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            de: Zwei Sauerstoff-Atome teilen Elektronenpaare.
+            en: Two oxygen atoms share pairs of electrons.
+          saetze:
+            - de: Jedes Sauerstoff-Atom hat sechs Außenelektronen. Jedem fehlen zwei.
+              en: Each oxygen atom has six outer electrons. Each is two short.
+            - de: "Sie teilen zwei Paare: eine Doppelbindung. Jedes Atom zählt acht."
+              en: "They share two pairs: a double bond. Each atom counts eight."
+          knoepfe:
+            - { de: Teilen, en: Share }
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Zwei Sauerstoff-Atome teilen zwei Elektronenpaare, eine Doppelbindung."
+          en: "Picture: two oxygen atoms share two pairs of electrons, a double bond."
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Nichtmetall-Atome teilen Elektronen, weil allen welche fehlen: Geteilte Paare füllen beide Schalen. Kein
+                Elektron wechselt ganz, deshalb entstehen keine Ionen.
+              en: |
+                Non-metal atoms share electrons because all of them are short of some: shared pairs fill both shells. No
+                electron moves over completely, so no ions form.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: wer-teilt
+        text:
+          de: Welche Atome verbinden sich, indem sie Elektronenpaare teilen?
+          en: Which atoms join by sharing pairs of electrons?
+        options:
+          - text: { de: Natrium und Fluor, en: Sodium and fluorine }
+            correct: false
+            info:
+              de: Natrium ist ein Metall. Was tut ein Metall-Atom mit seinem Außenelektron?
+              en: Sodium is a metal. What does a metal atom do with its outer electron?
+          - text: { de: Magnesium und Sauerstoff, en: Magnesium and oxygen }
+            correct: false
+            info:
+              de: Sauerstoff kann teilen, aber was ist Magnesium für ein Element?
+              en: Oxygen can share, but what kind of element is magnesium?
+          - text: { de: Stickstoff und Wasserstoff, en: Nitrogen and hydrogen }
+            correct: true
+            info:
+              de: Beide sind Nichtmetalle, beiden fehlen Elektronen.
+              en: Both are non-metals and both are short of electrons.
+          - text: { de: Kalium und Chlor, en: Potassium and chlorine }
+            correct: false
+            info:
+              de: Chlor teilt mit Chlor. Ist Kalium auch ein Nichtmetall?
+              en: Chlorine shares with chlorine. Is potassium a non-metal too?
+        explanation:
+          de: Die Art der Elemente entscheidet, ob Elektronen wechseln oder geteilt werden.
+          en: The kind of elements decides whether electrons move or are shared.
+        links:
+          - title:
+              {
+                de: "Kovalente Bindung (Wikipedia, CC BY-SA 4.0)",
+                en: "Covalent bond (German Wikipedia, CC BY-SA 4.0)",
+              }
+            url: https://de.wikipedia.org/wiki/Kovalente_Bindung
+      - type: number
+        id: phosphor-bindungen
+        text:
+          de: Ein Phosphor-Atom hat 5 Außenelektronen. Ein Wasserstoff-Atom hat 1. Wie viele H-Atome bindet ein P-Atom, damit alle genug haben?
+          en: A phosphorus atom has 5 outer electrons. A hydrogen atom has 1. How many H atoms does one P atom bind so that all have enough?
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 5
+            message:
+              de: Nicht jedes Außenelektron muss geteilt werden. Wie viele fehlen dem Phosphor?
+              en: Not every outer electron has to be shared. How many is phosphorus short?
+          - answer: 8
+            message:
+              de: Mit acht ist die Schale voll. Fünf hat das P-Atom schon.
+              en: Eight fills the shell. The P atom already has five.
+          - answer: 1
+            message:
+              de: Nach einem geteilten Paar zählt das P-Atom erst sechs.
+              en: After one shared pair the P atom counts only six.
+        hint:
+          de: Jedes H-Atom bringt dem P-Atom ein Elektron dazu.
+          en: Each H atom adds one electron for the P atom.
+        explanation:
+          de: So viele Elektronen fehlen, so viele Einfachbindungen entstehen.
+          en: As many electrons as are missing, so many single bonds form.
+      - type: number
+        id: stickstoff-paare
+        text:
+          de: Ein Stickstoff-Atom hat 5 Außenelektronen. Wie viele Elektronenpaare teilen zwei Stickstoff-Atome?
+          en: A nitrogen atom has 5 outer electrons. How many pairs of electrons do two nitrogen atoms share?
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message:
+              de: Zähle nach einem Paar, was jedes Atom hat. Reicht das?
+              en: Count what each atom has after one pair. Is that enough?
+          - answer: 6
+            message:
+              de: Du zählst einzelne Elektronen. Gefragt sind Paare.
+              en: You are counting single electrons. The question asks for pairs.
+          - answer: 5
+            message:
+              de: Nicht alle Außenelektronen werden geteilt. Wie viele fehlen jedem Atom?
+              en: Not all outer electrons are shared. How many is each atom short?
+        hint:
+          de: Vergleiche mit Chlor (eines fehlt) und Sauerstoff (zwei fehlen).
+          en: Compare with chlorine (one short) and oxygen (two short).
+        explanation:
+          de: Jedes geteilte Paar bringt jedem Atom ein weiteres Elektron.
+          en: Each shared pair brings each atom one more electron.
+      - type: multiple-choice
+        id: chlorwasserstoff
+        text:
+          de: Im Molekül HCl sind ein H-Atom (1 Außenelektron) und ein Cl-Atom (7) verbunden. Was stimmt?
+          en: In the molecule HCl an H atom (1 outer electron) and a Cl atom (7) are joined. What is true?
+        options:
+          - text:
+              {
+                de: Das H-Atom gibt sein Elektron ab. Es entstehen H⁺ und Cl⁻.,
+                en: "The H atom gives its electron away. H⁺ and Cl⁻ form.",
+              }
+            correct: false
+            info:
+              de: So läuft es zwischen Metall und Nichtmetall. Sind H und Cl so ein Paar?
+              en: That happens between a metal and a non-metal. Are H and Cl such a pair?
+          - text: { de: Das H-Atom zählt zwei Elektronen., en: The H atom counts two electrons. }
+            correct: true
+            info:
+              de: Sein eigenes und eines vom Chlor, als geteiltes Paar.
+              en: Its own and one from chlorine, as a shared pair.
+          - text: { de: Das Cl-Atom zählt acht Elektronen., en: The Cl atom counts eight electrons. }
+            correct: true
+            info:
+              de: Sechs hat es allein, zwei teilt es.
+              en: It has six of its own and shares two.
+          - text: { de: Die beiden Atome teilen acht Elektronen., en: The two atoms share eight electrons. }
+            correct: false
+            info:
+              de: Wie viele Elektronen fehlen jedem der beiden? So viele Paare werden geteilt.
+              en: How many electrons is each of them short? That many pairs are shared.
+        explanation:
+          de: Ein geteiltes Paar zählt für beide Atome.
+          en: A shared pair counts for both atoms.
+      - type: text
+        text:
+          de: Punkte zu zählen wird schnell unübersichtlich. Chemikerinnen und Chemiker zeichnen kürzer. Wie, zeigt die Lewis-Formel.
+          en: Counting dots soon gets confusing. Chemists draw it in a shorter way. The Lewis structure shows how.

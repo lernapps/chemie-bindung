@@ -1,0 +1,520 @@
+title: { de: Bindungstypen vergleichen, en: Comparing types of bonding }
+description:
+  de: Kochsalz, Kupfer und Zucker im Vergleich, mit Schmelztemperatur, Leitfähigkeit und Löslichkeit.
+  en: Table salt, copper and sugar compared by melting temperature, conductivity and solubility.
+competencies: [bindungstypen-vergleichen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Salz, Zucker und Kupferkabel findest du in fast jeder Wohnung. Worin unterscheiden sie sich innen?
+
+        Eine **Bindung** hält Teilchen zusammen. Am Ende kannst du Stoffe nach ihrer Bindung ordnen.
+      en: |
+        You can find salt, sugar and copper cables in almost every home. How do they differ inside?
+
+        A **bond** holds particles together. By the end you can sort substances by their bonding.
+  - type: section
+    id: beobachten
+    title: { de: Das beobachtest du, en: What you observe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Stoff:** Alex aus deiner Laborgruppe nimmt Kochsalz, ein Stück Kupfer und Kandiszucker und schlägt, mit Schutzbrille, darauf. Salz und Zucker
+            zerspringen, das Kupfer wird nur flacher. Zwei Stäbe an einer 6-V-Stromquelle zeigen: Durch das trockene
+            Kupfer leuchtet die Lampe, durch trockenes Salz oder Zucker nicht. Jetzt wird erhitzt. Rate vor jedem
+            Ergebnis, dann tippe auf **Nächster Schritt**.
+          en: |
+            **Substance:** Alex from your lab group takes table salt, a piece of copper and rock sugar and, wearing safety goggles, hits them. Salt and sugar
+            shatter, the copper only gets flatter. Two rods on a 6 V power supply show: through dry copper the lamp
+            lights up, through dry salt or sugar it does not. Now they are heated. Guess before each result, then press
+            **Next step**.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete: [brenner]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Reagenzglas über dem Brenner. Was man sieht, steht im Satz darunter.",
+                en: "Test tube over a burner. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            brennerAn: { de: Brenner an, en: Burner on }
+            brennerAus: { de: Brenner aus, en: Burner off }
+          schritte:
+            - satz:
+                {
+                  de: "Salz im Reagenzglas. Schmilzt es gleich? Rate.",
+                  en: "Salt in a test tube. Will it melt? Guess.",
+                }
+              inhalt: { feststoff: weiss }
+              stand: { brenner: false }
+            - satz: { de: "Das Salz bleibt weiß und fest.", en: "The salt stays white and solid." }
+              inhalt: { feststoff: weiss }
+              stand: { brenner: true }
+            - satz: { de: "Jetzt das Kupfer. Schmilzt es? Rate.", en: "Now the copper. Will it melt? Guess." }
+              inhalt: { feststoff: braun }
+              stand: { brenner: false }
+            - satz:
+                {
+                  de: "Das Kupfer bleibt fest und wird nur außen dunkel.",
+                  en: "The copper stays solid and only darkens outside.",
+                }
+              inhalt: { feststoff: schwarz }
+              stand: { brenner: true }
+            - satz: { de: "Jetzt der Zucker. Was passiert? Rate.", en: "Now the sugar. What happens? Guess." }
+              inhalt: { feststoff: weiss }
+              stand: { brenner: false }
+            - satz:
+                {
+                  de: "Der Zucker schmilzt schon nach kurzer Zeit und wird braun.",
+                  en: "The sugar soon melts and turns brown.",
+                }
+              inhalt: { fluessig: 0.25, farbe: gelb, feststoff: braun }
+              stand: { brenner: true }
+        nojs:
+          de: "Versuch: Salz und Kupfer bleiben über dem Brenner fest. Zucker schmilzt bald und wird braun."
+          en: "Experiment: salt and copper stay solid over the burner. Sugar soon melts and turns brown."
+      - type: text
+        text:
+          de: Zum Schluss kommt jeder Stoff in Wasser. Prüfe, ob er verschwindet und ob die Lampe leuchtet.
+          en: Finally each substance goes into water. Check whether it disappears and whether the lamp lights up.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: [leitfaehigkeit]
+          sicherheit: [schutzbrille]
+          texte:
+            bild:
+              {
+                de: "Becherglas mit Wasser, zwei Stäben und Lampe. Was man sieht, steht im Satz darunter.",
+                en: "Beaker of water with two rods and a lamp. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+            lampeAn: { de: Lampe an, en: Lamp on }
+            lampeAus: { de: Lampe aus, en: Lamp off }
+          schritte:
+            - satz:
+                {
+                  de: "Salz ins Wasser. Löst es sich? Leuchtet die Lampe? Rate.",
+                  en: "Salt goes into water. Does it dissolve? Will the lamp light up? Guess.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser, feststoff: weiss }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Das Salz ist nicht mehr zu sehen. Die Lampe leuchtet.",
+                  en: "The salt can no longer be seen. The lamp lights up.",
+                }
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: true }
+            - satz:
+                {
+                  de: "Kupfer ins Wasser, zwischen die Stäbe, ohne sie zu berühren. Rate.",
+                  en: "Copper goes into water, between the rods without touching them. Guess.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser, feststoff: braun }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Das Kupfer liegt unverändert am Boden. Die Lampe bleibt aus.",
+                  en: "The copper lies unchanged at the bottom. The lamp stays off.",
+                }
+              inhalt: { fluessig: 0.8, farbe: wasser, feststoff: braun }
+              stand: { lampe: false }
+            - satz: { de: "Zucker ins Wasser. Und jetzt? Rate.", en: "Sugar goes into water. And now? Guess." }
+              inhalt: { fluessig: 0.8, farbe: wasser, feststoff: weiss }
+              stand: { lampe: false }
+            - satz:
+                {
+                  de: "Der Zucker ist nicht mehr zu sehen. Die Lampe bleibt aus.",
+                  en: "The sugar can no longer be seen. The lamp stays off.",
+                }
+              inhalt: { fluessig: 0.82, farbe: wasser }
+              stand: { lampe: false }
+        nojs:
+          de: "Versuch: Salz löst sich, die Lampe leuchtet. Kupfer löst sich nicht. Zucker löst sich, die Lampe bleibt aus."
+          en: "Experiment: salt dissolves and the lamp lights up. Copper does not dissolve. Sugar dissolves, the lamp stays off."
+  - type: section
+    id: erklaeren
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: definition
+        term: { de: Löslichkeit, en: Solubility }
+        explanation:
+          de: Wie viel von einem Stoff sich höchstens in einer bestimmten Menge Wasser (oder einer anderen Flüssigkeit) lösen lässt.
+          en: The largest amount of a substance that can be dissolved in a given amount of water (or another liquid).
+      - type: text
+        text:
+          de: |
+            Drei Arten kennst du:
+
+            - **Ionenbindung:** Plus- und Minus-Ionen ziehen sich an.
+            - **Metallbindung:** Elektronengas hält Atomrümpfe zusammen.
+            - **Elektronenpaarbindung:** Atome teilen Paare und bilden **Moleküle**.
+
+            Alex holt den Bindungsbaukasten aus allen drei Abteilungen. Tippe in jedem Bild auf
+            den Knopf darunter und vergleiche: Was hält die Teilchen zusammen? *Zurücksetzen* beginnt neu.
+
+            Zuerst das Salz mit *Ordnen* und *Weiterdenken in 3D*.
+          en: |
+            You know three kinds:
+
+            - **Ionic bonding:** positive and negative ions attract.
+            - **Metallic bonding:** a sea of electrons holds atomic cores together.
+            - **Covalent bond:** atoms share pairs and form **molecules**.
+
+            Alex brings out all three parts of the bonding kit. Press the button under each
+            picture and compare: what holds the particles together? *Reset* starts again.
+
+            First the salt, with *Order them* and *Think in 3D*.
+      - type: vue-component
+        component: IonengitterAnzeige
+        props:
+          ansicht: gitter
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            {
+              de: "Natrium-Ionen und Chlorid-Ionen ordnen sich zum Gitter.",
+              en: "Sodium ions and chloride ions order into a lattice.",
+            }
+          saetze:
+            - {
+                de: Zehn Natrium-Ionen (+) und zehn Chlorid-Ionen (−).,
+                en: Ten sodium ions (+) and ten chloride ions (−).,
+              }
+            - {
+                de: "Jedes Ion hat nur Nachbarn mit der anderen Ladung: ein Ionengitter.",
+                en: "Each ion has only neighbours of the other charge: an ionic lattice.",
+              }
+            - {
+                de: "Davor und dahinter geht es weiter: Jedes Ion hat sechs Nachbarn.",
+                en: "It carries on in front and behind: each ion has six neighbours.",
+              }
+          knoepfe:
+            - { de: Ordnen, en: Order them }
+            - { de: Weiterdenken in 3D, en: Think in 3D }
+          zurueck: { de: Zurücksetzen, en: Reset }
+          davor: { de: davor, en: in front }
+          dahinter: { de: dahinter, en: behind }
+        nojs:
+          de: "Bild: Im Ionengitter wechseln sich Na⁺ und Cl⁻ ab."
+          en: "Picture: in the ionic lattice Na⁺ and Cl⁻ alternate."
+      - type: text
+        text:
+          de: Beim Kupfer lösen sich die Außenelektronen und werden gemeinsam genutzt. Tippe auf *Elektronen lösen*.
+          en: In copper the outer electrons come loose and are shared by all. Press *Release the electrons*.
+      - type: vue-component
+        component: MetallgitterAnzeige
+        props:
+          ansicht: gitter
+          marke: { de: Teilchen, en: Particles }
+          bild:
+            {
+              de: "Metallatome geben ihre Außenelektronen in ein Elektronengas.",
+              en: "Metal atoms release their outer electrons into a sea of electrons.",
+            }
+          saetze:
+            - { de: Metallatome mit je einem Außenelektron., en: Metal atoms with one outer electron each. }
+            - {
+                de: "Die Elektronen (−) bewegen sich frei zwischen den Atomrümpfen (+). Das Elektronengas hält sie zusammen.",
+                en: "The electrons (−) move freely between the atomic cores (+). The sea of electrons holds them together.",
+              }
+          knoepfe: [{ de: Elektronen lösen, en: Release the electrons }]
+          zurueck: { de: Zurücksetzen, en: Reset }
+        nojs:
+          de: "Bild: Positive Atomrümpfe liegen in einem Elektronengas."
+          en: "Picture: positive atomic cores lie in a sea of electrons."
+      - type: text
+        text:
+          de: |
+            Zucker besteht aus Molekülen (C₁₂H₂₂O₁₁). In jedem halten Elektronenpaare die Atome fest zusammen. Zwischen
+            den Molekülen ist die Anziehung viel schwächer. Braun wird Zucker, weil beim Erhitzen auch einige Moleküle
+            zerfallen. Sieh sie dir am kleinen Wasser-Molekül an: *Annähern*.
+          en: |
+            Sugar is made of molecules (C₁₂H₂₂O₁₁). Inside each one, electron pairs hold the atoms tightly together.
+            Between molecules the attraction is much weaker. Sugar turns brown because
+            some molecules break up as well when heated. Look at it with the small water molecule: *Bring closer*.
+      - type: vue-component
+        component: MolekuelAnzeige
+        props:
+          molekuel: h2o
+          ansicht: bruecke
+          marke: { de: Teilchen, en: Particles }
+          bild: { de: "Zwei Wasser-Moleküle nähern sich.", en: "Two water molecules come closer." }
+          saetze:
+            - {
+                de: "Zwei Wasser-Moleküle. In jedem halten Elektronenpaare die Atome zusammen.",
+                en: "Two water molecules. In each, electron pairs hold the atoms together.",
+              }
+            - {
+                de: "Zwischen den Molekülen wirkt nur eine schwächere Anziehung.",
+                en: "Between the molecules there is only a weaker attraction.",
+              }
+          knoepfe: [{ de: Annähern, en: Bring closer }]
+          zurueck: { de: Zurücksetzen, en: Reset }
+          brueckenName: { de: Wasserstoffbrücke, en: hydrogen bond }
+        nojs:
+          de: "Bild: Zwei Wasser-Moleküle ziehen sich schwach an (Wasserstoffbrücke)."
+          en: "Picture: two water molecules attract each other weakly (hydrogen bond)."
+      - type: table
+        caption:
+          {
+            de: "Meist gültig, nicht immer. Strom: leitet? Wasser: löslich? Beispiele: Kochsalz, Kupfer, Zucker.",
+            en: "Mostly true, not always. Solid, molten: conducts? Water: dissolves? Examples: salt, copper, sugar.",
+          }
+        rowHeaders: true
+        header:
+          - { de: Was, en: What }
+          - { de: Ionen, en: Ions }
+          - { de: Metall, en: Metal }
+          - { de: Molekül, en: Molecule }
+        rows:
+          - [{ de: schmilzt, en: melts }, { de: hoch, en: high }, { de: hoch, en: high }, { de: tief, en: low }]
+          - [{ de: Strom fest, en: solid }, { de: nein, en: "no" }, { de: ja, en: "yes" }, { de: nein, en: "no" }]
+          - [{ de: Strom flüssig, en: molten }, { de: ja, en: "yes" }, { de: ja, en: "yes" }, { de: nein, en: "no" }]
+          - [{ de: Schlag, en: blow }, { de: bricht, en: breaks }, { de: biegt, en: bends }, { de: bricht, en: breaks }]
+          - [{ de: Wasser, en: water }, { de: oft gut, en: often }, { de: nein, en: "no" }, { de: teils, en: some }]
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Ordne nach den Teilchen: Metall mit Nichtmetall bildet Ionen. Metall allein bildet ein Metallgitter.
+                Nichtmetalle unter sich bilden meist Moleküle. Eine Eigenschaft allein reicht nicht, weil verschiedene
+                Bindungsarten sie teilen: Auch Kupfer schmilzt erst bei 1085 °C.
+              en: |
+                Sort by the particles: a metal with a non-metal forms ions. A metal on its own forms a metal lattice.
+                Non-metals among themselves mostly form molecules. One property alone is not enough, because different
+                types of bonding share it: copper too melts only at 1085 °C.
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: formel-ordnen
+        text:
+          de: In welchen Stoffen halten Elektronenpaarbindungen die Atome zu Molekülen zusammen?
+          en: In which substances do covalent bonds hold the atoms together as molecules?
+        options:
+          - text: { de: "Kohlenstoffdioxid, CO₂", en: "Carbon dioxide, CO₂" }
+            correct: true
+            info: { de: "Kohlenstoff und Sauerstoff sind Nichtmetalle.", en: "Carbon and oxygen are non-metals." }
+          - text: { de: "Magnesiumoxid, MgO", en: "Magnesium oxide, MgO" }
+            correct: false
+            info: { de: "Prüfe, ob Magnesium ein Metall ist.", en: "Check whether magnesium is a metal." }
+          - text: { de: "Ammoniak, NH₃", en: "Ammonia, NH₃" }
+            correct: true
+            info: { de: "Stickstoff und Wasserstoff sind Nichtmetalle.", en: "Nitrogen and hydrogen are non-metals." }
+          - text: { de: "Aluminium, Al", en: "Aluminium, Al" }
+            correct: false
+            info:
+              {
+                de: "Hier gibt es nur eine Art Atom. Ist es ein Metall?",
+                en: "There is only one kind of atom here. Is it a metal?",
+              }
+          - text: { de: "Kaliumfluorid, KF", en: "Potassium fluoride, KF" }
+            correct: false
+            info:
+              {
+                de: "Kalium gibt Elektronen ab. Was entsteht dann?",
+                en: "Potassium gives electrons away. What forms then?",
+              }
+        explanation:
+          de: Moleküle entstehen meist, wenn nur Nichtmetall-Atome zusammenkommen.
+          en: Molecules usually form when only non-metal atoms come together.
+        links:
+          - title:
+              {
+                de: "Kovalente Bindung (Wikipedia, CC BY-SA 4.0)",
+                en: "Covalent bond (German Wikipedia, CC BY-SA 4.0)",
+              }
+            url: https://de.wikipedia.org/wiki/Kovalente_Bindung
+      - type: number
+        id: ionenstoffe-zaehlen
+        text:
+          de: "MgCl₂, Fe, CO₂, KF, O₂, Zn, H₂O, Na₂O: Wie viele dieser Stoffe bestehen aus Ionen?"
+          en: "MgCl₂, Fe, CO₂, KF, O₂, Zn, H₂O, Na₂O: how many of these substances are made of ions?"
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 5
+            message:
+              {
+                de: "Du zählst vermutlich Metalle allein mit. Braucht ein Ionengitter nur eine Art Atom?",
+                en: "You are probably counting pure metals too. Does an ionic lattice need only one kind of atom?",
+              }
+          - answer: 8
+            message:
+              {
+                de: "Nicht jeder Stoff besteht aus Ionen. Prüfe jede Formel: Metall und Nichtmetall zusammen?",
+                en: "Not every substance is made of ions. Check each formula: a metal and a non-metal together?",
+              }
+          - answer: 6
+            message:
+              {
+                de: "Auch in Verbindungen aus zwei Nichtmetallen gibt es keine Ionen.",
+                en: "Compounds of two non-metals contain no ions either.",
+              }
+          - answer: 2
+            message:
+              {
+                de: "Ein Metall kann auch zu zweit in der Formel stehen. Schau noch einmal hin.",
+                en: "A metal can also appear twice in a formula. Look again.",
+              }
+        hint:
+          {
+            de: "Suche Formeln mit einem Metall und einem Nichtmetall.",
+            en: "Look for formulas with a metal and a non-metal.",
+          }
+        explanation:
+          de: Ionen entstehen, wenn ein Metall Elektronen an ein Nichtmetall abgibt.
+          en: Ions form when a metal gives electrons to a non-metal.
+      - type: single-choice
+        id: hoch-kein-salz
+        text:
+          de: Ein grauer Stoff schmilzt erst bei 1455 °C. Fest leitet er den Strom, und er lässt sich biegen. Wie halten seine Teilchen zusammen?
+          en: A grey substance melts only at 1455 °C. It conducts electricity as a solid and can be bent. How do its particles hold together?
+        options:
+          - text:
+              {
+                de: "Durch Ionenbindung, denn er schmilzt erst sehr heiß.",
+                en: "By ionic bonding, because it only melts when very hot.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Temperatur allein entscheidet nicht. Prüfe, was fest passiert: Leiten Ionen dann?",
+                en: "Temperature alone does not decide it. Check the solid: do ions conduct then?",
+              }
+          - text: { de: "Durch Metallbindung.", en: "By metallic bonding." }
+            correct: true
+            info:
+              {
+                de: "Er leitet fest und lässt sich verformen: Das passt zum Elektronengas.",
+                en: "It conducts as a solid and can be shaped: that fits a sea of electrons.",
+              }
+          - text:
+              { de: "Durch Elektronenpaarbindung in kleinen Molekülen.", en: "By covalent bonds in small molecules." }
+            correct: false
+            info:
+              {
+                de: "Stoffe aus kleinen Molekülen schmelzen meist niedrig und leiten nicht.",
+                en: "Substances made of small molecules mostly melt low and do not conduct.",
+              }
+        explanation:
+          de: Leitfähigkeit im festen Zustand und Verformbarkeit zeigen ein Metall.
+          en: Conducting as a solid and being formable point to a metal.
+      - type: single-choice
+        id: salz-schwer-loeslich
+        text:
+          de: Magnesiumoxid besteht aus Mg²⁺ und O²⁻. Es löst sich kaum in Wasser. Was stimmt?
+          en: Magnesium oxide is made of Mg²⁺ and O²⁻. It hardly dissolves in water. What is true?
+        options:
+          - text:
+              {
+                de: "Es hat keine Ionenbindung, denn Salze lösen sich immer.",
+                en: "It has no ionic bonding, because salts always dissolve.",
+              }
+            correct: false
+            info:
+              {
+                de: "Lies die Teilchen: Aus welchen besteht der Stoff?",
+                en: "Read the particles: what is the substance made of?",
+              }
+          - text:
+              {
+                de: "Es hat Ionenbindung. Das Wasser kann dieses Gitter kaum auflösen.",
+                en: "It has ionic bonding. Water can hardly break up this lattice.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Bindungsart richtet sich nach den Teilchen, nicht danach, ob sich der Stoff löst.",
+                en: "The type of bonding depends on the particles, not on whether the substance dissolves.",
+              }
+          - text:
+              {
+                de: "Es hat Metallbindung, weil Magnesium ein Metall ist.",
+                en: "It has metallic bonding because magnesium is a metal.",
+              }
+            correct: false
+            info:
+              {
+                de: "Im Oxid ist Magnesium kein Metall mehr, sondern ein Ion.",
+                en: "In the oxide, magnesium is no longer a metal but an ion.",
+              }
+          - text:
+              {
+                de: "Es besteht aus MgO-Molekülen, die sich nicht trennen lassen.",
+                en: "It is made of MgO molecules that cannot be separated.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ionen mit verschiedener Ladung bilden ein Gitter, keine Moleküle.",
+                en: "Ions of opposite charge form a lattice, not molecules.",
+              }
+        explanation:
+          de: Viele Salze lösen sich gut, manche kaum. Bei Ionen mit zwei Ladungen ist die Anziehung besonders stark.
+          en: Many salts dissolve well, some hardly at all. Between ions with two charges the attraction is especially strong.
+        links:
+          - title: { de: "Löslichkeit (Wikipedia, CC BY-SA 4.0)", en: "Solubility (German Wikipedia, CC BY-SA 4.0)" }
+            url: https://de.wikipedia.org/wiki/L%C3%B6slichkeit
+          - title:
+              { de: "Magnesiumoxid (Wikipedia, CC BY-SA 4.0)", en: "Magnesium oxide (German Wikipedia, CC BY-SA 4.0)" }
+            url: https://de.wikipedia.org/wiki/Magnesiumoxid
+      - type: matching
+        id: beobachtung-grund
+        text:
+          de: Stoff und Teilchen. Ordne jeder Beobachtung ihren Grund zu.
+          en: Substance and particles. Match each observation with its reason.
+        pairs:
+          - left: { de: Kupfer bringt die Lampe zum Leuchten., en: Copper lights the lamp. }
+            right: { de: Außenelektronen gehören keinem einzelnen Atom., en: Outer electrons belong to no single atom. }
+          - left: { de: Salzwasser bringt die Lampe zum Leuchten., en: Salt water lights the lamp. }
+            right: { de: Geladene Teilchen schwimmen frei., en: Charged particles move about freely. }
+          - left: { de: Zuckerwasser bringt sie nicht zum Leuchten., en: Sugar water does not light it. }
+            right: { de: Die gelösten Teilchen tragen keine Ladung., en: The dissolved particles carry no charge. }
+          - left: { de: Zucker wird früh flüssig., en: Sugar turns liquid early. }
+            right:
+              {
+                de: Von Molekül zu Molekül ist die Anziehung schwach.,
+                en: From molecule to molecule the attraction is weak.,
+              }
+        distractors:
+          - {
+              de: Die Atome in den Molekülen halten schwach zusammen.,
+              en: The atoms inside the molecules hold together weakly.,
+            }
+          - { de: Elektronenpaare wandern zu den Stäben., en: Electron pairs travel to the rods. }
+          - { de: Kupfer besteht aus Plus- und Minus-Ionen., en: Copper is made of positive and negative ions. }
+        hint:
+          de: "Prüfe: Was löst sich beim Schmelzen von Zucker voneinander? Verlassen Elektronenpaare ihre Moleküle? Gibt es in einem Metall Minus-Ionen?"
+          en: "Check: what comes apart when sugar melts? Do electron pairs leave their molecules? Are there negative ions in a metal?"
+        explanation:
+          de: "Beim Schmelzen von Zucker müssen vor allem Moleküle voneinander los, die Atome darin halten fest. Elektronenpaare wandern nicht zu den Stäben. Kupfer hat keine Minus-Ionen, sondern Atomrümpfe und Elektronengas."
+          en: "Melting sugar mainly means that molecules come apart; the atoms inside hold tightly. Electron pairs do not travel to the rods. Copper has no negative ions, but atomic cores and a sea of electrons."
+        links:
+          - title: { de: "Ionen und Salze (Wikibooks)", en: "Ions and salts (German Wikibooks)" }
+            url: https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Ionen,_Salze,_F%C3%A4llungsreaktionen_und_Ionenbindung
+          - title: { de: "Intermolekulare Kräfte (Serlo)", en: "Intermolecular forces (Serlo, German)" }
+            url: https://de.serlo.org/chemie/128636/intermolekulare-kraefte
+      - type: text
+        text:
+          de: Kannst du auch andersherum schließen, vom Bau auf die Eigenschaften? Das probierst du an einem unbekannten Stoff.
+          en: Can you also work the other way round, from structure to properties? You will try that with an unknown substance.
